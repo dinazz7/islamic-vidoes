@@ -1,0 +1,113 @@
+{
+  "channel": {
+    "name_en": "Islam Videos",
+    "name_ar": "فيديوهات إسلامية",
+    "closing_line_en": "May Allah make it easy for us.",
+    "closing_line_ar": "يسّر الله لنا ولكم"
+  },
+  "palette": {
+    "beige": "#E8DCC4",
+    "sandstone": "#C9A97E",
+    "emerald": "#0F4D3A",
+    "gold": "#B8955A",
+    "midnight": "#141E3C",
+    "soft_white": "#F7F3EA"
+  },
+  "fonts": {
+    "arabic_quran": "/usr/share/fonts/opentype/fonts-hosny-amiri/AmiriQuran.ttf",
+    "arabic": "/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Regular.ttf",
+    "arabic_bold": "/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Bold.ttf",
+    "english": "/usr/share/fonts/truetype/noto/NotoSerif-Regular.ttf",
+    "english_bold": "/usr/share/fonts/truetype/noto/NotoSerif-Bold.ttf",
+    "english_sans": "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
+  },
+  "formats": {
+    "youtube": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "export_dir": "exports/youtube",
+      "safe": {
+        "top": 0.07,
+        "bottom": 0.1,
+        "left": 0.07,
+        "right": 0.07
+      }
+    },
+    "shorts": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "export_dir": "exports/shorts",
+      "safe": {
+        "top": 0.12,
+        "bottom": 0.2,
+        "left": 0.08,
+        "right": 0.14
+      }
+    },
+    "square": {
+      "width": 1080,
+      "height": 1080,
+      "fps": 30,
+      "export_dir": "exports/reels",
+      "safe": {
+        "top": 0.08,
+        "bottom": 0.1,
+        "left": 0.08,
+        "right": 0.08
+      }
+    }
+  },
+  "render_presets": {
+    "preview": {
+      "scale": 0.25,
+      "render_fps": 6,
+      "samples": 6,
+      "max_bounces": 3
+    },
+    "standard": {
+      "scale": 0.5,
+      "render_fps": 8,
+      "samples": 10,
+      "max_bounces": 3
+    },
+    "high": {
+      "scale": 1.0,
+      "render_fps": 30,
+      "samples": 64,
+      "max_bounces": 8
+    }
+  },
+  "render": {
+    "blender_binary": "blender",
+    "device": "CPU",
+    "threads": 0,
+    "default_preset": "standard"
+  },
+  "timing": {
+    "segment_padding_s": 0.5,
+    "crossfade_s": 1.0,
+    "caption_fade_s": 0.35,
+    "min_caption_s": 1.6,
+    "max_caption_chars_en": 70
+  },
+  "audio": {
+    "narration_lufs": -16,
+    "ambience_db": -30,
+    "use_music": false,
+    "default_ambience": "soft_wind",
+    "voice_polish": true
+  },
+  "sources": {
+    "quran_arabic_primary": "alquran_cloud:quran-uthmani",
+    "quran_arabic_secondary": "quran_com:text_uthmani",
+    "quran_translation": {
+      "id": "en.sahih",
+      "name": "Saheeh International",
+      "quran_com_id": 20
+    },
+    "hadith_primary": "fawazahmed0_hadith_api",
+    "hadith_secondary": "ummahapi"
+  }
+}

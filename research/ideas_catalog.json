@@ -1,0 +1,568 @@
+[
+ {
+  "id": "ayyub-patience",
+  "title_en": "The Patience of Prophet Ayyub",
+  "title_ar": "صبر أيوب عليه السلام",
+  "category": "Stories of the Prophets",
+  "audience": "All ages",
+  "lesson": "Turning to Allah in hardship with patience and hope.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "21:83-84"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "patience",
+   "sabr",
+   "illness",
+   "hardship",
+   "prophet",
+   "ayyub",
+   "job"
+  ]
+ },
+ {
+  "id": "yunus-dua",
+  "title_en": "The Dua of Prophet Yunus",
+  "title_ar": "دعاء يونس عليه السلام",
+  "category": "Stories of the Prophets",
+  "audience": "All ages",
+  "lesson": "Admitting our mistakes and calling on Allah in the darkest moments.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "21:87-88"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "dua",
+   "whale",
+   "yunus",
+   "jonah",
+   "forgiveness",
+   "darkness",
+   "prophet"
+  ]
+ },
+ {
+  "id": "ibrahim-fire",
+  "title_en": "When the Fire Became Cool",
+  "title_ar": "يا نار كوني بردا وسلاما",
+  "category": "Stories of the Prophets",
+  "audience": "Children and teens",
+  "lesson": "Allah protects those who stand firm on tawhid.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "21:68-69"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "ibrahim",
+   "abraham",
+   "fire",
+   "courage",
+   "tawhid",
+   "prophet"
+  ]
+ },
+ {
+  "id": "yusuf-beautiful-patience",
+  "title_en": "Beautiful Patience",
+  "title_ar": "فصبر جميل",
+  "category": "Stories from the Quran",
+  "audience": "All ages",
+  "lesson": "Patience without complaint, trusting Allah's plan.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "12:18"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "yusuf",
+   "joseph",
+   "yaqub",
+   "patience",
+   "sabr",
+   "family"
+  ]
+ },
+ {
+  "id": "cave-youths",
+  "title_en": "The Youths of the Cave",
+  "title_ar": "فتية الكهف",
+  "category": "Stories from the Quran",
+  "audience": "Teens",
+  "lesson": "Young people who held on to faith and asked Allah for mercy and guidance.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "18:10"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "kahf",
+   "cave",
+   "youth",
+   "teens",
+   "faith",
+   "dua",
+   "story"
+  ]
+ },
+ {
+  "id": "musa-sea",
+  "title_en": "Indeed, My Lord Is With Me",
+  "title_ar": "إن معي ربي سيهدين",
+  "category": "Stories of the Prophets",
+  "audience": "All ages",
+  "lesson": "Certainty in Allah when there seems to be no way out.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "26:61-63"
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "musa",
+   "moses",
+   "sea",
+   "pharaoh",
+   "trust",
+   "tawakkul",
+   "prophet"
+  ]
+ },
+ {
+  "id": "intentions",
+  "title_en": "Actions Are by Intentions",
+  "title_ar": "إنما الأعمال بالنيات",
+  "category": "Authentic Hadith",
+  "audience": "All ages",
+  "lesson": "Why the intention behind a deed matters.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 1
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "intention",
+   "niyyah",
+   "sincerity",
+   "deeds",
+   "hadith"
+  ]
+ },
+ {
+  "id": "do-not-be-angry",
+  "title_en": "Do Not Become Angry",
+  "title_ar": "لا تغضب",
+  "category": "Islamic manners and character",
+  "audience": "All ages",
+  "lesson": "The short advice the Prophet repeated: do not become angry.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 6116
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "anger",
+   "advice",
+   "character",
+   "manners",
+   "calm"
+  ]
+ },
+ {
+  "id": "true-strength",
+  "title_en": "True Strength",
+  "title_ar": "القوة الحقيقية",
+  "category": "Islamic manners and character",
+  "audience": "All ages",
+  "lesson": "Real strength is self-control when angry.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 6114
+   },
+   {
+    "type": "quran",
+    "ref": "3:134"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "anger",
+   "strength",
+   "self-control",
+   "character",
+   "forgive"
+  ]
+ },
+ {
+  "id": "speak-good",
+  "title_en": "Speak Good or Stay Silent",
+  "title_ar": "فليقل خيرا أو ليصمت",
+  "category": "Islamic manners and character",
+  "audience": "Children and teens",
+  "lesson": "Guarding the tongue, honouring neighbours and guests.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 6018
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "speech",
+   "tongue",
+   "silence",
+   "neighbour",
+   "guest",
+   "manners"
+  ]
+ },
+ {
+  "id": "parents",
+  "title_en": "Kindness to Parents",
+  "title_ar": "وبالوالدين إحسانا",
+  "category": "Islamic manners and character",
+  "audience": "Children and teens",
+  "lesson": "Honouring parents, speaking gently, and praying for them.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "17:23-24"
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "parents",
+   "mother",
+   "father",
+   "family",
+   "respect",
+   "kindness"
+  ]
+ },
+ {
+  "id": "sleep-dua",
+  "title_en": "The Dua Before Sleeping",
+  "title_ar": "دعاء النوم",
+  "category": "Daily duas",
+  "audience": "Children",
+  "lesson": "A short dua to say every night before sleeping.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 6312
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "dua",
+   "sleep",
+   "night",
+   "bedtime",
+   "children",
+   "daily"
+  ]
+ },
+ {
+  "id": "ayat-kursi",
+  "title_en": "The Meaning of Ayat al-Kursi",
+  "title_ar": "معاني آية الكرسي",
+  "category": "The meaning of Quranic verses",
+  "audience": "All ages",
+  "lesson": "Understanding the greatest verse of the Quran, line by line.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "2:255"
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "ayat al kursi",
+   "throne",
+   "allah",
+   "tawhid",
+   "protection",
+   "meaning"
+  ]
+ },
+ {
+  "id": "ikhlas-kids",
+  "title_en": "Allah Is One: Surah Al-Ikhlas",
+  "title_ar": "قل هو الله أحد",
+  "category": "Islamic knowledge for children",
+  "audience": "Children",
+  "lesson": "Who is Allah? The four verses every child learns.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "112:1-4"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "ikhlas",
+   "tawhid",
+   "children",
+   "kids",
+   "allah",
+   "one",
+   "surah"
+  ]
+ },
+ {
+  "id": "hijrah-two",
+  "title_en": "The Second of Two in the Cave",
+  "title_ar": "ثاني اثنين إذ هما في الغار",
+  "category": "Stories of the Sahabah",
+  "audience": "Teens and adults",
+  "lesson": "Trust in Allah during the Hijrah: do not grieve, Allah is with us.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "9:40"
+   },
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 3653
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "hijrah",
+   "history",
+   "abu bakr",
+   "cave",
+   "sahabah",
+   "trust",
+   "migration"
+  ]
+ },
+ {
+  "id": "gratitude-increase",
+  "title_en": "If You Are Grateful",
+  "title_ar": "لئن شكرتم لأزيدنكم",
+  "category": "Patience, gratitude and forgiveness",
+  "audience": "All ages",
+  "lesson": "Gratitude brings increase from Allah.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "14:7"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "gratitude",
+   "shukr",
+   "thankful",
+   "blessings"
+  ]
+ },
+ {
+  "id": "pardon-overlook",
+  "title_en": "Would You Not Love to Be Forgiven?",
+  "title_ar": "ألا تحبون أن يغفر الله لكم",
+  "category": "Patience, gratitude and forgiveness",
+  "audience": "Teens and adults",
+  "lesson": "Forgiving others as we hope Allah forgives us.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "24:22"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "forgiveness",
+   "pardon",
+   "mercy",
+   "relationships"
+  ]
+ },
+ {
+  "id": "patience-prayer",
+  "title_en": "Seek Help Through Patience and Prayer",
+  "title_ar": "واستعينوا بالصبر والصلاة",
+  "category": "Patience, gratitude and forgiveness",
+  "audience": "All ages",
+  "lesson": "Two tools for every difficulty.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "2:45"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "patience",
+   "prayer",
+   "salah",
+   "stress",
+   "hardship"
+  ]
+ },
+ {
+  "id": "five-pillars",
+  "title_en": "Islam Is Built on Five",
+  "title_ar": "بني الإسلام على خمس",
+  "category": "The Five Pillars of Islam",
+  "audience": "Children and new Muslims",
+  "lesson": "A simple introduction to the five pillars.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 8
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "pillars",
+   "shahada",
+   "salah",
+   "zakat",
+   "fasting",
+   "hajj",
+   "basics",
+   "new muslim"
+  ]
+ },
+ {
+  "id": "fasting-taqwa",
+  "title_en": "Why Do Muslims Fast?",
+  "title_ar": "لعلكم تتقون",
+  "category": "The Five Pillars of Islam",
+  "audience": "All ages",
+  "lesson": "Fasting was prescribed so that we may become mindful of Allah.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "2:183"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "fasting",
+   "ramadan",
+   "sawm",
+   "taqwa",
+   "pillars"
+  ]
+ },
+ {
+  "id": "charity-grain",
+  "title_en": "The Seed That Became Seven Hundred",
+  "title_ar": "كمثل حبة أنبتت سبع سنابل",
+  "category": "The Five Pillars of Islam",
+  "audience": "All ages",
+  "lesson": "How Allah multiplies charity.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "2:261"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "charity",
+   "sadaqah",
+   "zakat",
+   "giving",
+   "reward"
+  ]
+ },
+ {
+  "id": "every-soul",
+  "title_en": "Every Soul Will Taste Death",
+  "title_ar": "كل نفس ذائقة الموت",
+  "category": "Reminders about life and the Hereafter",
+  "audience": "Teens and adults",
+  "lesson": "This life is short; the real success is in the Hereafter.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "3:185"
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "death",
+   "hereafter",
+   "akhirah",
+   "reminder",
+   "life",
+   "jannah"
+  ]
+ },
+ {
+  "id": "dog-water",
+  "title_en": "Kindness to a Thirsty Dog",
+  "title_ar": "الرحمة بالحيوان",
+  "category": "Authentic Hadith",
+  "audience": "Children",
+  "lesson": "Mercy to animals is rewarded by Allah.",
+  "sources": [
+   {
+    "type": "hadith",
+    "collection": "bukhari",
+    "number": 2363
+   }
+  ],
+  "duration": "shorts",
+  "keywords": [
+   "animals",
+   "mercy",
+   "kindness",
+   "dog",
+   "water",
+   "children"
+  ]
+ },
+ {
+  "id": "badr-few",
+  "title_en": "Victory at Badr",
+  "title_ar": "ولقد نصركم الله ببدر",
+  "category": "Islamic history",
+  "audience": "Teens and adults",
+  "lesson": "Victory comes from Allah, even when the believers are few.",
+  "sources": [
+   {
+    "type": "quran",
+    "ref": "3:123"
+   }
+  ],
+  "duration": "youtube",
+  "keywords": [
+   "badr",
+   "history",
+   "battle",
+   "victory",
+   "seerah",
+   "trust"
+  ]
+ }
+]

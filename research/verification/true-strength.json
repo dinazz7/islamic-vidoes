@@ -1,0 +1,94 @@
+{
+  "video_id": "true-strength",
+  "checked_at": "2026-11-27 07:01:30",
+  "sources_hash": "a4480a53a7480799",
+  "sources": [
+    {
+      "id": "h1",
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6114",
+      "arabic": "لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ",
+      "english": "The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger",
+      "translation_name": "",
+      "grade": "Sahih (authentic) - recorded in Sahih al-Bukhari | UmmahAPI grade: Sahih",
+      "attribution_en": "Narrated by Abu Hurairah",
+      "surah": null,
+      "ayah": null,
+      "collection": "bukhari",
+      "number": 6114,
+      "also_in": [
+        "Sahih Muslim 2609a"
+      ],
+      "checks": [
+        {
+          "name": "two_sources_match",
+          "passed": true,
+          "detail": "hadith-api vs UmmahAPI full text"
+        },
+        {
+          "name": "arabic_excerpt_verbatim",
+          "passed": true,
+          "detail": "excerpt found verbatim (with diacritics)"
+        },
+        {
+          "name": "english_excerpt_verbatim",
+          "passed": true,
+          "detail": "excerpt found in source translation"
+        },
+        {
+          "name": "authentic_grade",
+          "passed": true,
+          "detail": "sahih: Sahih (authentic) - recorded in Sahih al-Bukhari | UmmahAPI grade: Sahih"
+        }
+      ],
+      "provenance": [
+        "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari/6114.min.json",
+        "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari/6114.min.json",
+        "https://ummahapi.com/api/hadith/bukhari/6114"
+      ],
+      "passed": true
+    },
+    {
+      "id": "q1",
+      "type": "quran",
+      "reference": "Surah Aal-i-Imraan 3:134",
+      "arabic": "ٱلَّذِينَ يُنفِقُونَ فِى ٱلسَّرَّآءِ وَٱلضَّرَّآءِ وَٱلْكَٰظِمِينَ ٱلْغَيْظَ وَٱلْعَافِينَ عَنِ ٱلنَّاسِ ۗ وَٱللَّهُ يُحِبُّ ٱلْمُحْسِنِينَ",
+      "english": "Who spend [in the cause of Allah] during ease and hardship and who restrain anger and who pardon the people - and Allah loves the doers of good;",
+      "translation_name": "Saheeh International",
+      "grade": "Quran",
+      "attribution_en": "",
+      "surah": 3,
+      "ayah": 134,
+      "collection": "",
+      "number": null,
+      "also_in": [],
+      "checks": [
+        {
+          "name": "arabic_two_sources_match",
+          "passed": true,
+          "detail": "Tanzil Uthmani (alquran.cloud) == Quran.com Uthmani"
+        },
+        {
+          "name": "translation_two_sources_match",
+          "passed": true,
+          "detail": "Saheeh International via alquran.cloud vs Quran.com similarity=1.000"
+        },
+        {
+          "name": "surah_ayah_exists",
+          "passed": true,
+          "detail": "3:134"
+        }
+      ],
+      "provenance": [
+        "https://api.alquran.cloud/v1/ayah/3:134/editions/quran-uthmani,en.sahih",
+        "https://api.quran.com/api/v4/verses/by_key/3:134?fields=text_uthmani&translations=20"
+      ],
+      "passed": true
+    }
+  ],
+  "content_issues": [],
+  "auto_passed": true,
+  "approved": true,
+  "approved_by": "Channel owner (approved in Claude Code session, 2026-11-27)",
+  "approved_at": "2026-11-27 07:05:45"
+}

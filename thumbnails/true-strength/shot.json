@@ -1,0 +1,16 @@
+{
+ "environment": "courtyard",
+ "camera_move": "still",
+ "duration_s": 1,
+ "render_fps": 10,
+ "width": 1080,
+ "height": 1920,
+ "samples": 64,
+ "max_bounces": 6,
+ "seed": 5,
+ "still": true,
+ "still_name": "thumb_bg.png",
+ "assets_dir": "/home/user/islamic_video_studio/blender/assets",
+ "out_dir": "/home/user/islamic_video_studio/thumbnails/true-strength",
+ "resume": true
+}

@@ -1,0 +1,254 @@
+{% extends "base.html" %}
+{% block title %}{{ sb.title_en }} · Studio{% endblock %}
+{% block body %}
+<div class="row" style="justify-content:space-between">
+  <div class="title-block"><h1>{{ sb.title_en }}</h1><div class="ar" style="font-size:26px">{{ sb.title_ar }}</div>
+    <div class="muted">{{ sb.topic }} · {{ sb.audience }} · lesson: {{ sb.lesson }}</div></div>
+  <div><label>Format</label><select id="fmt" onchange="refresh()">{% for f in formats %}<option {{ 'selected' if f==sb.format }}>{{ f }}</option>{% endfor %}</select></div>
+</div>
+
+<div class="card" id="jobcard" style="display:none">
+  <div class="row" style="justify-content:space-between"><b id="jobname"></b><span class="muted" id="jobtime"></span></div>
+  <div class="progress" style="margin-top:8px"><div id="jobbar"></div></div>
+  <div class="status" id="jobmsg"></div><div class="error" id="joberr"></div>
+</div>
+
+<!-- 1. Script -->
+<div class="card">
+  <h2><span class="num">1</span>Script &amp; scenes</h2>
+  <p class="muted">Narration lines are yours to write (English + Arabic translation). Quran text is never typed: it is fetched by reference.
+  Hadith excerpts must be copied <b>verbatim</b> from the source text (use "Show source text").</p>
+  <div id="editor"></div>
+  <details style="margin-top:10px"><summary class="muted">Advanced: edit raw storyboard JSON</summary>
+    <textarea id="raw" rows="18">{{ sb_json }}</textarea>
+    <button class="secondary" onclick="saveRaw()">Save JSON</button></details>
+  <div class="row" style="margin-top:12px"><button onclick="saveForm()">Save script</button><span class="status" id="savemsg"></span></div>
+</div>
+
+<!-- 2. Sources -->
+<div class="card">
+  <h2><span class="num">2</span>Source verification &amp; approval</h2>
+  <div class="row"><button onclick="verify()">Verify sources</button><span id="verifybadge"></span></div>
+  <div id="report" style="margin-top:12px"></div>
+  <div id="approvebox" style="margin-top:12px; display:none">
+    <label>Reviewer name</label>
+    <div class="row"><input type="text" id="approver" style="max-width:320px" placeholder="Your name">
+      <button class="gold" onclick="approve()">I have reviewed these sources - approve</button></div>
+  </div>
+</div>
+
+<!-- 3. Voices -->
+<div class="card">
+  <h2><span class="num">3</span>Voices</h2>
+  <div id="voicebox" class="grid g2"><span class="muted">Loading voices…</span></div>
+  <p class="muted">Quranic verses always use the human recitation of {{ 'Mishary Rashid Alafasy' }} (verse by verse, unaltered). AI voices never recite the Quran.</p>
+</div>
+
+<!-- 4. Narration -->
+<div class="card">
+  <h2><span class="num">4</span>Narration</h2>
+  <div class="row"><button onclick="job('/voice')">Generate narration</button><span class="muted" id="usage"></span></div>
+  <div id="clips" style="margin-top:12px"></div>
+</div>
+
+<!-- 5. Scenes -->
+<div class="card">
+  <h2><span class="num">5</span>Scene previews</h2>
+  <p class="muted">Quick low-resolution stills of each scene's environment (about 10-20 seconds each).</p>
+  <div id="scenes" class="grid g3"></div>
+</div>
+
+<!-- 6. Render -->
+<div class="card">
+  <h2><span class="num">6</span>Render &amp; export</h2>
+  <div class="row">
+    <div><label>Quality</label><select id="preset">{% for k, p in presets.items() %}<option value="{{ k }}" {{ 'selected' if k=='standard' }}>{{ k }} ({{ (p.scale*100)|int }}% res, {{ p.render_fps }} fps render, {{ p.samples }} samples)</option>{% endfor %}</select></div>
+    <div style="align-self:flex-end"><label style="text-transform:none;font-size:13px"><input type="checkbox" id="reuse"> Reuse rendered scenes (fast, after narration-only changes)</label></div>
+    <div style="align-self:flex-end"><button onclick="job('/produce', {format: fmt.value, preset: preset.value, reuse_shots: reuse.checked})">Render, check &amp; export</button></div>
+  </div>
+  <p class="muted">Runs: timeline → Blender → captions → audio mix → thumbnail → quality control → export. Export only happens if every QC check passes.</p>
+  <div id="qc"></div>
+</div>
+
+<!-- 7. Result -->
+<div class="card" id="resultcard" style="display:none">
+  <h2><span class="num">7</span>Latest render <span id="exportbadge"></span></h2>
+  <div class="grid g2"><div><video id="final" controls preload="metadata"></video></div>
+    <div><div class="thumbs"><img id="thumb" alt="thumbnail"></div><div id="pkg" style="margin-top:10px"></div></div></div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const VID = {{ sb.id|tojson }};
+const ENVS = {{ environments|tojson }}, CAMS = {{ cameras|tojson }};
+let SB = {{ sb|tojson }}, DATA = null, polling = null;
+
+function opt(list, v) { return list.map(x => `<option ${x === v ? 'selected' : ''}>${x}</option>`).join(''); }
+function inp(path, val, cls, ph) { return `<input type="text" data-path="${path}" class="${cls || ''}" value="${esc(val)}" placeholder="${esc(ph || '')}">`; }
+
+function renderEditor() {
+  let h = '<div class="grid g2">' +
+    `<div><label>Title (English)</label>${inp('title_en', SB.title_en)}</div><div><label>Title (Arabic)</label>${inp('title_ar', SB.title_ar, 'ar-in')}</div>` +
+    `<div><label>Subtitle line</label>${inp('kicker_en', SB.kicker_en || '')}</div><div><label>Lesson</label>${inp('lesson', SB.lesson || '')}</div></div>`;
+  h += '<h3 style="margin-top:16px">Sources</h3>';
+  SB.sources.forEach((s, i) => {
+    if (s.type === 'quran') h += `<div class="seg"><span class="kind">Quran · ${s.id}</span><div class="row"><div style="flex:1"><label>Reference (surah:ayah or range)</label>${inp(`sources.${i}.ref`, s.ref)}</div></div></div>`;
+    else h += `<div class="seg"><span class="kind">Hadith · ${s.id} · ${esc(s.collection)} ${s.number}</span>
+      <div class="row"><button class="secondary" onclick="showSource('${s.id}', this)">Show source text</button></div><div id="src-${s.id}"></div>
+      <label>Attribution</label>${inp(`sources.${i}.attribution_en`, s.attribution_en, '', 'Narrated by …')}
+      <label>Arabic excerpt (verbatim)</label><textarea class="ar-in" data-path="sources.${i}.excerpt_ar" rows="2">${esc(s.excerpt_ar)}</textarea>
+      <label>English excerpt (verbatim)</label><textarea data-path="sources.${i}.excerpt_en" rows="2" style="font-family:inherit">${esc(s.excerpt_en)}</textarea></div>`;
+  });
+  h += '<h3 style="margin-top:16px">Scenes</h3>';
+  SB.segments.forEach((g, i) => {
+    h += `<div class="seg"><span class="kind">${g.id} · ${g.kind}${g.source ? ' · ' + g.source : ''}</span>
+      <div class="grid g3"><div><label>Environment</label><select data-path="segments.${i}.environment">${opt(ENVS, g.environment)}</select></div>
+      <div><label>Camera</label><select data-path="segments.${i}.camera">${opt(CAMS, g.camera)}</select></div>
+      <div><label>Visual note</label>${inp(`segments.${i}.visual`, g.visual || '')}</div></div>`;
+    if (g.kind === 'quran' || g.kind === 'hadith')
+      h += `<div class="grid g2"><div><label>Intro line (English)</label>${inp(`segments.${i}.intro_en`, g.intro_en || '')}</div>
+            <div><label>Intro line (Arabic)</label>${inp(`segments.${i}.intro_ar`, g.intro_ar || '', 'ar-in')}</div></div>`;
+    (g.lines || []).forEach((ln, j) => {
+      h += `<div class="grid g2"><div><label>Line ${j + 1} English</label>${inp(`segments.${i}.lines.${j}.en`, ln.en)}</div>
+            <div><label>Line ${j + 1} Arabic</label>${inp(`segments.${i}.lines.${j}.ar`, ln.ar, 'ar-in')}</div></div>`;
+    });
+    if (g.lines) h += `<div class="row" style="margin-top:6px"><button class="secondary" onclick="addLine(${i})">+ line</button>${g.lines.length > 1 ? `<button class="secondary" onclick="delLine(${i})">− last line</button>` : ''}</div>`;
+    h += '</div>';
+  });
+  editor.innerHTML = h;
+}
+function collect() {
+  document.querySelectorAll('#editor [data-path]').forEach(el => {
+    const parts = el.dataset.path.split('.'); let o = SB;
+    for (let k = 0; k < parts.length - 1; k++) o = o[isNaN(parts[k]) ? parts[k] : +parts[k]];
+    o[parts.at(-1)] = el.value;
+  });
+}
+function addLine(i) { collect(); SB.segments[i].lines.push({en: '', ar: ''}); renderEditor(); }
+function delLine(i) { collect(); SB.segments[i].lines.pop(); renderEditor(); }
+async function saveForm() {
+  collect();
+  try { await api(`/api/video/${VID}/storyboard`, SB); savemsg.textContent = 'Saved. Verify the sources again before producing.'; raw.value = JSON.stringify(SB, null, 2); }
+  catch (e) { savemsg.textContent = e.message; }
+}
+async function saveRaw() {
+  try { SB = JSON.parse(raw.value); await api(`/api/video/${VID}/storyboard`, SB); renderEditor(); savemsg.textContent = 'Saved JSON.'; }
+  catch (e) { savemsg.textContent = e.message; }
+}
+async function showSource(sid, b) {
+  b.disabled = true;
+  try { const d = await api(`/api/video/${VID}/source_text/${sid}`);
+    document.getElementById('src-' + sid).innerHTML = `<div class="ar" style="font-size:18px">${esc(d.arabic)}</div><p>${esc(d.english)}</p>`; }
+  catch (e) { alert(e.message); } b.disabled = false;
+}
+
+function renderReport(r) {
+  if (!r) { report.innerHTML = '<p class="muted">Not verified yet.</p>'; verifybadge.innerHTML = ''; return; }
+  verifybadge.innerHTML = (r.auto_passed ? '<span class="pill ok">automatic checks passed</span>' : '<span class="pill bad">verification failed</span>') + ' ' +
+    (r.approved ? `<span class="pill ok">approved by ${esc(r.approved_by)}</span>` : '<span class="pill warn">awaiting your approval</span>');
+  let h = '';
+  for (const s of r.sources) {
+    const q = s.type === 'quran';
+    h += `<div class="seg"><span class="kind">${esc(s.reference)} · ${esc(s.grade)}</span>
+      <div class="${q ? 'ar-q' : 'ar'}">${esc(s.arabic)}</div><p>“${esc(s.english)}”<br><span class="muted">${esc(s.translation_name || 'translation from the source collection')}${s.also_in?.length ? ' · also in ' + esc(s.also_in.join(', ')) : ''}</span></p>
+      ${s.checks.map(c => `<div class="check ${c.passed ? '' : 'fail'}">${c.passed ? '✓' : '✗'} ${esc(c.name)} — ${esc(c.detail)}</div>`).join('')}</div>`;
+  }
+  for (const i of r.content_issues) h += `<div class="check fail">✗ ${esc(i.segment)}: ${esc(i.problem)}</div>`;
+  report.innerHTML = h;
+  approvebox.style.display = r.auto_passed && !r.approved ? '' : 'none';
+}
+async function verify() { report.innerHTML = '<p class="muted">Checking against independent sources…</p>';
+  try { renderReport(await api(`/api/video/${VID}/verify`, {})); } catch (e) { report.innerHTML = `<p class="error">${esc(e.message)}</p>`; } }
+async function approve() { try { renderReport(await api(`/api/video/${VID}/approve`, {by: approver.value})); } catch (e) { alert(e.message); } }
+
+async function loadVoices() {
+  const d = await api('/api/voices');
+  usage.textContent = `Studio API usage: ${d.usage.requests} requests, ${d.usage.characters} characters` +
+    (d.subscription ? ` · account: ${d.subscription.character_count}/${d.subscription.character_limit} chars` : '');
+  let h = '';
+  for (const role of ['english_narration', 'arabic_narration']) {
+    const c = d.config[role];
+    const list = d.voices.length ? `<select id="v-${role}">${d.voices.map(v => `<option value="${v.voice_id}" ${v.voice_id === c.voice_id ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}</select>`
+      : `<input type="text" id="v-${role}" value="${esc(c.voice_id || '')}" placeholder="voice id">`;
+    h += `<div class="seg"><span class="kind">${role.replace('_', ' ')}</span><div class="muted">Current: ${esc(c.voice_name || 'none')}</div>
+      <label>Voice</label>${list}
+      <div class="grid g3"><div><label>Speed ${c.speed}</label><input type="range" min="0.7" max="1.2" step="0.01" value="${c.speed}" id="s-${role}"></div>
+      <div><label>Stability ${c.stability}</label><input type="range" min="0" max="1" step="0.01" value="${c.stability}" id="st-${role}"></div>
+      <div><label>Similarity ${c.similarity_boost}</label><input type="range" min="0" max="1" step="0.01" value="${c.similarity_boost}" id="sm-${role}"></div></div>
+      <div class="row" style="margin-top:8px"><button class="secondary" onclick="saveVoice('${role}')">Save</button><button class="secondary" onclick="previewVoice('${role}', this)">Preview</button></div>
+      <div id="pv-${role}"></div></div>`;
+  }
+  if (d.api_error) h = `<div class="error">ElevenLabs: ${esc(d.api_error)}</div>` + h;
+  voicebox.innerHTML = h;
+  window.VOICES = d.voices;
+}
+async function saveVoice(role) {
+  const id = document.getElementById('v-' + role).value, v = (window.VOICES || []).find(x => x.voice_id === id);
+  const body = {}; body[role] = {voice_id: id, speed: +document.getElementById('s-' + role).value,
+    stability: +document.getElementById('st-' + role).value, similarity_boost: +document.getElementById('sm-' + role).value};
+  if (v) body[role].voice_name = v.name;
+  try { await api('/api/voices', body); loadVoices(); } catch (e) { alert(e.message); }
+}
+async function previewVoice(role, b) {
+  b.disabled = true;
+  try { const d = await api('/api/voices/preview/' + role, {}); document.getElementById('pv-' + role).innerHTML = `<audio controls autoplay src="${d.url}"></audio>`; }
+  catch (e) { document.getElementById('pv-' + role).innerHTML = `<div class="error">${esc(e.message)}</div>`; } b.disabled = false;
+}
+
+function renderClips(vp) {
+  if (!vp) { clips.innerHTML = '<p class="muted">No narration yet.</p>'; return; }
+  let h = '<table><tr><th>Clip</th><th>Text</th><th>Audio</th></tr>';
+  for (const s of vp) for (const c of s.clips) {
+    h += `<tr><td>${c.id}<div class="muted">${c.role.replace('_', ' ')} · ${c.duration}s</div><div class="muted">${esc(c.provenance || '')}</div></td>
+      <td class="${c.role === 'english_narration' ? '' : 'ar'}">${esc(c.text || ('Quran ' + c.surah + ':' + c.ayah + ' (recitation)'))}</td>
+      <td><audio controls preload="none" src="/files/${c.file}"></audio></td></tr>`;
+  }
+  clips.innerHTML = h + '</table>';
+}
+function renderScenes() {
+  scenes.innerHTML = SB.segments.map(g => `<div class="idea"><b>${g.id}</b> <span class="muted">${g.environment} · ${g.camera}</span>
+    <div style="margin:8px 0">${DATA && DATA.previews[g.id] ? `<img src="${DATA.previews[g.id]}" style="width:100%;border-radius:6px">` : '<div class="muted">no preview yet</div>'}</div>
+    <button class="secondary" onclick="job('/preview/${g.id}', {format: fmt.value})">Preview</button></div>`).join('');
+}
+function renderQC(qc) {
+  if (!qc) { document.getElementById('qc').innerHTML = ''; return; }
+  document.getElementById('qc').innerHTML = `<h3>Quality control ${qc.passed ? '<span class="pill ok">passed</span>' : '<span class="pill bad">failed</span>'}</h3>` +
+    qc.checks.map(c => `<div class="check ${c.passed ? '' : 'fail'}">${c.passed ? '✓' : '✗'} ${esc(c.name)} — ${esc(c.detail)}</div>`).join('');
+}
+async function renderPkg() {
+  try { const files = await api(`/api/video/${VID}/package`);
+    pkg.innerHTML = '<b>Export package</b>' + files.map(f => `<div class="muted"><a href="${f.url}" download>${esc(f.name)}</a> (${Math.round(f.size / 1024)} KB)</div>`).join(''); }
+  catch (e) { pkg.innerHTML = ''; }
+}
+async function refresh() {
+  DATA = await api(`/api/video/${VID}?format=${fmt.value}`);
+  renderReport(DATA.report); renderClips(DATA.voice_plan); renderScenes(); renderQC(DATA.qc);
+  if (DATA.final) { resultcard.style.display = ''; exportbadge.innerHTML = DATA.exported ? '<span class="pill ok">exported</span>' : '<span class="pill warn">not exported - QC must pass</span>'; final.src = DATA.final; thumb.src = DATA.thumbnail || ''; renderPkg(); }
+  else resultcard.style.display = 'none';
+  showJob(DATA.job, DATA.state);
+}
+function showJob(j, st) {
+  if (!j) { jobcard.style.display = 'none'; return; }
+  jobcard.style.display = '';
+  jobname.textContent = j.name + (j.running ? ' — running' : j.error ? ' — failed' : ' — finished');
+  let p = j.progress;
+  if (j.running && st && j.name.startsWith('produce')) p = st.render_progress != null && st.render_progress < 1 ? st.render_progress : (st.compose_progress || p);
+  jobbar.style.width = Math.round(p * 100) + '%';
+  jobmsg.textContent = (st && j.running && j.name.startsWith('produce') ? (st.render_status || '') + ' · ' : '') + j.message;
+  joberr.textContent = j.error || '';
+  jobtime.textContent = Math.round(((j.finished || Date.now() / 1000) - j.started)) + 's';
+}
+async function job(path, body) {
+  try { await api(`/api/video/${VID}${path}`, body || {}); poll(); } catch (e) { alert(e.message); }
+}
+function poll() {
+  clearInterval(polling);
+  polling = setInterval(async () => {
+    const d = await api(`/api/job/${VID}`); showJob(d.job, d.state);
+    if (d.job && !d.job.running) { clearInterval(polling); refresh(); }
+  }, 2000);
+}
+renderEditor(); refresh().then(() => { if (DATA.job && DATA.job.running) poll(); }); loadVoices();
+</script>
+{% endblock %}

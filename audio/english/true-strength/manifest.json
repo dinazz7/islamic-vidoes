@@ -1,0 +1,62 @@
+{
+ "s2_l1": {
+  "text_sha1": "1dc107f952167b1aea67b2c4e89fcd8db9378a4d",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:47"
+ },
+ "s2_l2": {
+  "text_sha1": "0b591690bba3ebc27ae3af047d0f3e7a4f173af8",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:48"
+ },
+ "s3_intro": {
+  "text_sha1": "9510cb1d4c9eb984166ff3975a3e1efda866d1e4",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:49"
+ },
+ "s3_en1": {
+  "text_sha1": "e3b0f90a8fedb81d2d73fd07c0c3a7b44c7ac0e4",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:51"
+ },
+ "s4_l1": {
+  "text_sha1": "3a9d94fbc98ad833f432fadb4ca9ad2d4da1ca23",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:51"
+ },
+ "s4_l2": {
+  "text_sha1": "8ffce9cffe3b31d4bc6ba05d33cb406b6594c3ef",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:52"
+ },
+ "s5_intro": {
+  "text_sha1": "f1267e9826e9e39164ba704ad07e38ece89a201f",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:53"
+ },
+ "s5_en1": {
+  "text_sha1": "db60a8c2b56e2a8e8bdfeb75ab148a774dd6fead",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:55"
+ },
+ "s6_l1": {
+  "text_sha1": "e9bc75adfa0a5b1c2ac4f3577572986151da586f",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:56"
+ },
+ "s6_l2": {
+  "text_sha1": "c26ebc4b0d259a735ecd375238ac8e5c2702f55a",
+  "source": "ElevenLabs API (studio.tts)",
+  "voice_id": "nPczCjzI2devNBz1zQrb",
+  "imported": "2026-11-27T10:13:57"
+ }
+}

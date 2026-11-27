@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Videos</h1>
+<p class="muted">Every video must pass source verification and your approval before narration, rendering or export.</p>
+<div class="card">
+  {% if videos %}
+  <table>
+    <tr><th>Title</th><th></th><th>Format</th><th>Sources</th><th>Approved</th><th>Exported</th></tr>
+    {% for v in videos %}
+    <tr>
+      <td><a href="/video/{{ v.id }}"><b>{{ v.title_en }}</b></a><div class="muted">{{ v.id }}</div></td>
+      <td class="ar">{{ v.title_ar }}</td>
+      <td>{{ v.format }}</td>
+      <td>{% if v.verified %}<span class="pill ok">verified</span>{% elif v.verified is sameas false %}<span class="pill bad">failed</span>{% else %}<span class="pill muted">not checked</span>{% endif %}</td>
+      <td>{% if v.approved %}<span class="pill ok">approved</span>{% else %}<span class="pill warn">pending</span>{% endif %}</td>
+      <td>{% if v.exported %}<a href="/files/{{ v.exported }}">{{ v.exported.split('/')[-1] }}</a>{% else %}<span class="muted">-</span>{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}<p class="muted">No videos yet.</p>{% endif %}
+</div>
+
+<h1 id="new">New video</h1>
+<div class="card">
+  <div class="grid g3">
+    <div><label>Topic</label><input type="text" id="topic" placeholder="e.g. patience, parents, sleep dua"></div>
+    <div><label>Category</label><select id="category"><option value="">Any</option>{% for c in categories %}<option>{{ c }}</option>{% endfor %}</select></div>
+    <div><label>Audience</label><select id="audience"><option value="">Any</option><option>Children</option><option>Teens</option><option>Adults</option></select></div>
+  </div>
+  <div class="row" style="margin-top:12px">
+    <button onclick="findIdeas()">Generate ideas</button>
+    <button class="secondary" onclick="verifyCatalog(this)">Re-check all references</button>
+    <span class="muted" id="ideas-status"></span>
+  </div>
+  <div id="ideas" class="grid g2" style="margin-top:14px"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+async function findIdeas() {
+  const list = await api('/api/ideas', {topic: topic.value, category: category.value, audience: audience.value});
+  ideas.innerHTML = list.length ? '' : '<p class="muted">No matching ideas. Try another word or category.</p>';
+  for (const i of list) {
+    const refs = i.sources.map(s => s.ref ? 'Quran ' + s.ref : `${s.collection} ${s.number}`).join(', ');
+    const badge = i.verified ? '<span class="pill ok">references verified</span>' :
+      i.verified === false ? '<span class="pill bad">needs review</span>' : '<span class="pill muted">unchecked</span>';
+    const el = document.createElement('div'); el.className = 'idea';
+    el.innerHTML = `<h3>${esc(i.title_en)}</h3><div class="ar">${esc(i.title_ar)}</div>
+      <div class="muted">${esc(i.category)} · ${esc(i.audience)} · ${esc(i.duration)}</div>
+      <p>${esc(i.lesson)}</p><div class="muted">Sources: ${esc(refs)} ${badge}</div>
+      ${i.verified === false ? `<div class="muted">${esc(i.verification_notes.join(' | '))}</div>` : ''}
+      <div class="row" style="margin-top:8px"><select id="fmt-${i.id}">{% for f in formats %}<option {{ 'selected' if f=='shorts' }}>{{ f }}</option>{% endfor %}</select>
+      <button onclick="create('${i.id}')">Create storyboard</button></div>`;
+    ideas.appendChild(el);
+  }
+}
+async function create(id) {
+  try { const r = await api('/api/new', {idea_id: id, format: document.getElementById('fmt-' + id).value}); location = '/video/' + r.id; }
+  catch (e) { alert(e.message); }
+}
+async function verifyCatalog(b) {
+  b.disabled = true; document.getElementById('ideas-status').textContent = 'Checking every reference against the sources...';
+  try { await api('/api/ideas/verify', {}); document.getElementById('ideas-status').textContent = 'Done.'; findIdeas(); }
+  catch (e) { document.getElementById('ideas-status').textContent = e.message; }
+  b.disabled = false;
+}
+findIdeas();
+</script>
+{% endblock %}

@@ -1,0 +1,66 @@
+{
+  "_note": "voice_id values are filled from YOUR ElevenLabs account (dashboard > Voices, or `python main.py voices`). Never hardcode the API key here: set ELEVENLABS_API_KEY in the environment.",
+  "english_narration": {
+    "voice_id": "nPczCjzI2devNBz1zQrb",
+    "voice_name": "Brian - Deep, Resonant and Comforting",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "en",
+    "speed": 1.0,
+    "stability": 0.62,
+    "similarity_boost": 0.78,
+    "style": 0.0,
+    "use_speaker_boost": false,
+    "prefer": {
+      "gender": "male",
+      "age": [
+        "middle_aged",
+        "middle aged",
+        "old"
+      ],
+      "use_case": [
+        "narration",
+        "narrative_story",
+        "informative_educational"
+      ],
+      "descriptive": [
+        "calm",
+        "warm",
+        "soft",
+        "deep",
+        "mature"
+      ]
+    }
+  },
+  "arabic_narration": {
+    "voice_id": "UFdQlwhVL1IF48QYW8qF",
+    "voice_name": "Mousa - Deep and calm (Modern Standard Arabic)",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "ar",
+    "speed": 1.0,
+    "stability": 0.7,
+    "similarity_boost": 0.8,
+    "style": 0.0,
+    "use_speaker_boost": false,
+    "prefer": {
+      "gender": "male",
+      "language": [
+        "ar"
+      ],
+      "accent": [
+        "arabic",
+        "standard"
+      ],
+      "descriptive": [
+        "calm",
+        "warm",
+        "deep"
+      ]
+    }
+  },
+  "quran_recitation": {
+    "_note": "Quranic verses are NEVER synthesised. They use verified human recitation recordings, verse by verse, unaltered.",
+    "provider": "everyayah",
+    "reciter_folder": "Alafasy_128kbps",
+    "reciter_name": "Mishary Rashid Alafasy"
+  }
+}

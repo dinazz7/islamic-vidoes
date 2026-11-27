@@ -1,0 +1,4 @@
+requests>=2.31
+numpy>=1.26
+Pillow>=10.0   # must be built with RAQM (libraqm) for correct Arabic shaping - `python main.py doctor` checks this
+flask>=3.0

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+logs/
+renders/
+exports/**/*.mp4
+exports/**/*_package/
+blender/scenes/
+thumbnails/**/thumb_bg.png
+audio/.tts_cache/
+audio/previews/
+audio/recitation/
+research/sources/*.json
+.env
+exports/**/audio_check/
+*.blend1
+# third-party Quran recitations are fetched at runtime, not stored in the repo
+audio/**/*_recite*.mp3

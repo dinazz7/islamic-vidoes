@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Islamic Video Studio{% endblock %}</title>
+<link rel="stylesheet" href="/static/studio.css">
+</head>
+<body>
+<header class="top">
+  <svg class="star" viewBox="-12 -12 24 24"><polygon points="11,0 7.1,2.9 7.8,7.8 2.9,7.1 0,11 -2.9,7.1 -7.8,7.8 -7.1,2.9 -11,0 -7.1,-2.9 -7.8,-7.8 -2.9,-7.1 0,-11 2.9,-7.1 7.8,-7.8 7.1,-2.9"/></svg>
+  <span class="brand">{{ channel.name_en }} Studio</span><span class="brand-ar">{{ channel.name_ar }}</span>
+  <nav><a href="/">Videos</a><a href="/#new">New video</a></nav>
+</header>
+<main>{% block body %}{% endblock %}</main>
+<script>
+async function api(url, body, method) {
+  const r = await fetch(url, {method: method || (body === undefined ? 'GET' : 'POST'),
+    headers: {'Content-Type': 'application/json'}, body: body === undefined ? undefined : JSON.stringify(body)});
+  const d = await r.json().catch(() => ({error: 'Bad response from server'}));
+  if (!r.ok || d.error) throw new Error(d.error || r.statusText);
+  return d;
+}
+function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,72 @@
+"""Fast tests for the parts that protect content accuracy (network tests are marked)."""
+import os
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from studio.sources import _grade_class, norm_ar, norm_en, parse_ayah_ref  # noqa: E402
+from studio.verify import content_checks  # noqa: E402
+
+NET = pytest.mark.skipif(os.environ.get("STUDIO_OFFLINE") == "1", reason="offline")
+
+
+def test_parse_refs():
+    assert parse_ayah_ref("3:134") == [(3, 134)]
+    assert parse_ayah_ref("112:1-4") == [(112, 1), (112, 2), (112, 3), (112, 4)]
+    with pytest.raises(Exception):
+        parse_ayah_ref("115:1")
+
+
+def test_norm_ar_only_removes_tatweel_and_marks():
+    assert norm_ar("ٱلْكَـٰظِمِينَ") == norm_ar("ٱلْكَٰظِمِينَ")
+    assert norm_ar("ٱلْكَٰظِمِينَ") != norm_ar("ٱلْكَاظِمِينَ")  # a different letter must not match
+
+
+def test_norm_en():
+    assert norm_en("Allāh") == "allah"
+
+
+def test_grades():
+    assert _grade_class([], "bukhari")[0] == "sahih"
+    assert _grade_class([{"name": "Al-Albani", "grade": "Da'if"}], "tirmidhi")[0] == "weak"
+    assert _grade_class([{"name": "Al-Albani", "grade": "Mawdu'"}], "ibnmajah")[0] == "fabricated"
+    assert _grade_class([{"name": "Al-Albani", "grade": "Hasan Sahih"}], "tirmidhi")[0] == "hasan"
+    assert _grade_class([], "tirmidhi")[0] == "unknown"
+
+
+def test_content_checks_block_depictions():
+    sb = {"sources": [], "segments": [
+        {"id": "s1", "kind": "narration", "visual": "the Prophet riding a camel", "lines": [{"en": "x", "ar": "س"}]}]}
+    assert any("never depicted" in i["problem"] for i in content_checks(sb))
+
+
+def test_content_checks_block_typed_sacred_text():
+    sb = {"sources": [], "segments": [{"id": "s1", "kind": "narration", "visual": "",
+                                       "lines": [{"en": "x", "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"}]}]}
+    assert any("fully-vowelled" in i["problem"] for i in content_checks(sb))
+
+
+@NET
+def test_quran_cross_source():
+    from studio.sources import verify_quran
+    v = verify_quran("q", "3:134")[0]
+    assert v.passed and norm_ar(v.arabic).startswith(norm_ar("ٱلَّذِينَ"))
+
+
+@NET
+def test_fake_hadith_excerpt_rejected():
+    from studio.sources import verify_hadith
+    v = verify_hadith("h", "bukhari", 6114, "لَيْسَ الشَّدِيدُ بِالْقُوَّةِ الْكَبِيرَةِ", "The strong is the one who lifts heavy things easily")
+    assert not v.passed
+
+
+@NET
+def test_weak_hadith_rejected():
+    from studio.sources import verify_hadith
+    v = verify_hadith("h", "ibnmajah", 224, "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+                      "Seeking knowledge is a duty upon every Muslim")
+    assert not v.passed
+    assert any(c.name == "authentic_grade" and not c.passed for c in v.checks)

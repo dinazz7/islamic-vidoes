@@ -1,0 +1,148 @@
+{
+ "ayyub-patience": {
+  "ok": true,
+  "notes": [
+   "Quran 21:83-84: verified"
+  ]
+ },
+ "yunus-dua": {
+  "ok": true,
+  "notes": [
+   "Quran 21:87-88: verified"
+  ]
+ },
+ "ibrahim-fire": {
+  "ok": false,
+  "notes": [
+   "Quran 21:68-69: FAILED"
+  ]
+ },
+ "yusuf-beautiful-patience": {
+  "ok": true,
+  "notes": [
+   "Quran 12:18: verified"
+  ]
+ },
+ "cave-youths": {
+  "ok": true,
+  "notes": [
+   "Quran 18:10: verified"
+  ]
+ },
+ "musa-sea": {
+  "ok": true,
+  "notes": [
+   "Quran 26:61-63: verified"
+  ]
+ },
+ "intentions": {
+  "ok": true,
+  "notes": [
+   "bukhari 1: sahih - Narrated 'Umar bin Al-Khattab: I heard Allah's Messenger (ﷺ) saying, \"The reward of deeds depends upon the int..."
+  ]
+ },
+ "do-not-be-angry": {
+  "ok": true,
+  "notes": [
+   "bukhari 6116: sahih - Narrated Abu Huraira:A man said to the Prophet (ﷺ) , \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry a..."
+  ]
+ },
+ "true-strength": {
+  "ok": true,
+  "notes": [
+   "bukhari 6114: sahih - Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his st...",
+   "Quran 3:134: verified"
+  ]
+ },
+ "speak-good": {
+  "ok": true,
+  "notes": [
+   "bukhari 6018: sahih - Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"Anybody who believes in Allah and the Last Day should not ha..."
+  ]
+ },
+ "parents": {
+  "ok": true,
+  "notes": [
+   "Quran 17:23-24: verified"
+  ]
+ },
+ "sleep-dua": {
+  "ok": true,
+  "notes": [
+   "bukhari 6312: sahih - Narrated Hudhaifa:When the Prophet (ﷺ) went to bed, he would say: \"Bismika amutu wa ahya.\" and when he got up ..."
+  ]
+ },
+ "ayat-kursi": {
+  "ok": true,
+  "notes": [
+   "Quran 2:255: verified"
+  ]
+ },
+ "ikhlas-kids": {
+  "ok": true,
+  "notes": [
+   "Quran 112:1-4: verified"
+  ]
+ },
+ "hijrah-two": {
+  "ok": false,
+  "notes": [
+   "Quran 9:40: FAILED",
+   "bukhari 3653: sahih - Narrated Abu Bakr:I said to the Prophet (ﷺ) while I was in the Cave. \"If any of them should look under his fee..."
+  ]
+ },
+ "gratitude-increase": {
+  "ok": true,
+  "notes": [
+   "Quran 14:7: verified"
+  ]
+ },
+ "pardon-overlook": {
+  "ok": true,
+  "notes": [
+   "Quran 24:22: verified"
+  ]
+ },
+ "patience-prayer": {
+  "ok": true,
+  "notes": [
+   "Quran 2:45: verified"
+  ]
+ },
+ "five-pillars": {
+  "ok": true,
+  "notes": [
+   "bukhari 8: sahih - Narrated Ibn 'Umar: Allah's Messenger (ﷺ) said: Islam is based on (the following) five (principles): 1. To tes..."
+  ]
+ },
+ "fasting-taqwa": {
+  "ok": true,
+  "notes": [
+   "Quran 2:183: verified"
+  ]
+ },
+ "charity-grain": {
+  "ok": true,
+  "notes": [
+   "Quran 2:261: verified"
+  ]
+ },
+ "every-soul": {
+  "ok": true,
+  "notes": [
+   "Quran 3:185: verified"
+  ]
+ },
+ "dog-water": {
+  "ok": true,
+  "notes": [
+   "bukhari 2363: sahih - Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"While a man was walking he felt thirsty and went down a well..."
+  ]
+ },
+ "badr-few": {
+  "ok": true,
+  "notes": [
+   "Quran 3:123: verified"
+  ]
+ }
+}
