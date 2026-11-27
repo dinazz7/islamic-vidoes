@@ -1,5 +1,16 @@
 {
- "done": [],
+ "done": [
+  1,
+  18,
+  32,
+  36,
+  55,
+  56,
+  67,
+  112,
+  113,
+  114
+ ],
  "batches": {
   "2026-11-27": {
    "surahs": [
@@ -14,7 +25,69 @@
     114,
     32
    ],
-   "status": "approved"
+   "status": "produced",
+   "results": [
+    {
+     "surah": 1,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/001_al-faatiha_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 36,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/036_yaseen_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 67,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/067_al-mulk_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 55,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/055_ar-rahmaan_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 18,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/018_al-kahf_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 56,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/056_al-waaqia_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 112,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/112_al-ikhlaas_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 113,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/113_al-falaq_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 114,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/114_an-naas_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 32,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-27/032_as-sajda_shorts.mp4",
+     "failed": []
+    }
+   ]
   }
  }
 }

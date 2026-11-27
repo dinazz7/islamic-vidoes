@@ -23,7 +23,7 @@ import time
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 from .core import ROOT, StudioError, download, ffprobe_duration, ffprobe_streams, http_json, log, run, settings
 from .sources import BISMILLAH_PREFIX, TAJWEED_ANNOTATIONS, norm_ar, norm_en, similarity
@@ -249,6 +249,19 @@ def _verse_layout(fmt: str, arabic: str, english: str):
     return None
 
 
+def _soft_plate(shadow: Image.Image, boxes, k: float, alpha: int = 165):
+    """Feathered dark patch behind small text lines (drawn into the card's shadow layer)."""
+    x0 = min(b[0] for b in boxes) - int(60 * k); x1 = max(b[2] for b in boxes) + int(60 * k)
+    y0 = min(b[1] for b in boxes) - int(26 * k); y1 = max(b[3] for b in boxes) + int(26 * k)
+    r = int(28 * k)
+    patch = Image.new("L", shadow.size, 0)
+    ImageDraw.Draw(patch).rounded_rectangle((x0, y0, x1, y1), radius=r * 2, fill=alpha)
+    patch = patch.filter(ImageFilter.GaussianBlur(r))
+    plate = Image.new("RGBA", shadow.size, ty._rgb(settings()["palette"]["midnight"])[:3] + (0,))
+    plate.putalpha(patch)
+    shadow.alpha_composite(plate)
+
+
 def verse_card(fmt: str, surah: dict, arabic: str, english: str, ayah_no: int, part: str = "",
                end_marker: bool = True) -> ty.Card:
     pal = settings()["palette"]
@@ -292,6 +305,7 @@ def verse_card(fmt: str, surah: dict, arabic: str, english: str, ayah_no: int, p
         hdr = f"{surah['name_en']} \u00b7 recited by {RECITER['name']}"
         d.text((cx, hy), hdr, font=fh, fill=ty._rgb(pal["beige"], 220), anchor="ma")
         boxes.append(d.textbbox((cx, hy), hdr, font=fh, anchor="ma"))
+        _soft_plate(shadow, boxes[-3:], k)   # keeps the small lines legible over bright scenery (lit windows)
         return (top, hy + int(36 * k)), boxes
 
     return ty._compose(fmt, build)
