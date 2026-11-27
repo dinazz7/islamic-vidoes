@@ -8,6 +8,7 @@ so quality control can confirm nothing leaves the platform-safe area.
 from __future__ import annotations
 
 import math
+import re
 from dataclasses import dataclass
 from functools import lru_cache
 
@@ -42,8 +43,19 @@ def safe_rect(fmt: str) -> tuple[int, int, int, int]:
     return int(w * s["left"]), int(h * s["top"]), int(w * (1 - s["right"])), int(h * (1 - s["bottom"]))
 
 
+PAUSE_MARK_TOKEN = re.compile(r" ([\u06d6-\u06ed]+)(?= |$)")
+
+
+def bind_pause_marks(text: str) -> str:
+    """Quranic pause (waqf) marks are separate tokens after a space; bind them to the previous word
+    with a no-break space so a line can never start with a bare mark (shown as a dotted circle)."""
+    return PAUSE_MARK_TOKEN.sub("\u00a0\\1", text)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, fnt, max_w: int, rtl: bool) -> list[str]:
-    words, lines, cur = text.split(), [], ""
+    if rtl:
+        text = bind_pause_marks(text)
+    words, lines, cur = [w for w in text.split(" ") if w], [], ""
     kw = dict(direction="rtl", language="ar") if rtl else dict(language="en")
     for w in words:
         trial = f"{cur} {w}".strip()

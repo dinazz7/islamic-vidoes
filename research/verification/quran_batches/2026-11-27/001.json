@@ -1,0 +1,283 @@
+{
+ "surah": 1,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Faatiha",
+ "name_ar": "سُورَةُ ٱلْفَاتِحَةِ",
+ "meaning_en": "The Opening",
+ "ayah_count": 7,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/001.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/1.mp3",
+ "audio_duration": 46.497959,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "english": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+   "words": [
+    "بِسْمِ",
+    "ٱللَّهِ",
+    "ٱلرَّحْمَـٰنِ",
+    "ٱلرَّحِيمِ"
+   ],
+   "from": 0.0,
+   "to": 6.09,
+   "segments": [
+    [
+     1,
+     0,
+     580
+    ],
+    [
+     2,
+     580,
+     1409
+    ],
+    [
+     3,
+     1409,
+     2502
+    ],
+    [
+     4,
+     2502,
+     5840
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "english": "[All] praise is [due] to Allah, Lord of the worlds -",
+   "words": [
+    "ٱلْحَمْدُ",
+    "لِلَّهِ",
+    "رَبِّ",
+    "ٱلْعَـٰلَمِينَ"
+   ],
+   "from": 6.09,
+   "to": 11.68,
+   "segments": [
+    [
+     1,
+     6025,
+     7025
+    ],
+    [
+     2,
+     7025,
+     7885
+    ],
+    [
+     3,
+     7885,
+     8515
+    ],
+    [
+     4,
+     8515,
+     11550
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "english": "The Entirely Merciful, the Especially Merciful,",
+   "words": [
+    "ٱلرَّحْمَـٰنِ",
+    "ٱلرَّحِيمِ"
+   ],
+   "from": 11.68,
+   "to": 16.3,
+   "segments": [
+    [
+     1,
+     11615,
+     12855
+    ],
+    [
+     1
+    ],
+    [
+     2,
+     12855,
+     16180
+    ],
+    [
+     2
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+   "english": "Sovereign of the Day of Recompense.",
+   "words": [
+    "مَـٰلِكِ",
+    "يَوْمِ",
+    "ٱلدِّينِ"
+   ],
+   "from": 16.3,
+   "to": 20.95,
+   "segments": [
+    [
+     1,
+     16245,
+     17065
+    ],
+    [
+     2,
+     17065,
+     17665
+    ],
+    [
+     3,
+     17665,
+     20830
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+   "english": "It is You we worship and You we ask for help.",
+   "words": [
+    "إِيَّاكَ",
+    "نَعْبُدُ",
+    "وَإِيَّاكَ",
+    "نَسْتَعِينُ"
+   ],
+   "from": 20.95,
+   "to": 27.66,
+   "segments": [
+    [
+     1,
+     20885,
+     21875
+    ],
+    [
+     2,
+     21875,
+     22645
+    ],
+    [
+     3,
+     22645,
+     23765
+    ],
+    [
+     4,
+     23765,
+     27520
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+   "english": "Guide us to the straight path -",
+   "words": [
+    "ٱهْدِنَا",
+    "ٱلصِّرَٰطَ",
+    "ٱلْمُسْتَقِيمَ"
+   ],
+   "from": 27.66,
+   "to": 33.25,
+   "segments": [
+    [
+     1,
+     27585,
+     28325
+    ],
+    [
+     2,
+     28325,
+     29225
+    ],
+    [
+     3,
+     29225,
+     33110
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+   "english": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+   "words": [
+    "صِرَٰطَ",
+    "ٱلَّذِينَ",
+    "أَنْعَمْتَ",
+    "عَلَيْهِمْ",
+    "غَيْرِ",
+    "ٱلْمَغْضُوبِ",
+    "عَلَيْهِمْ",
+    "وَلَا",
+    "ٱلضَّآلِّينَ"
+   ],
+   "from": 33.25,
+   "to": 46.49,
+   "segments": [
+    [
+     1,
+     33185,
+     33935
+    ],
+    [
+     2,
+     33935,
+     34855
+    ],
+    [
+     3,
+     34855,
+     35875
+    ],
+    [
+     4,
+     35875,
+     36805
+    ],
+    [
+     5,
+     36805,
+     37395
+    ],
+    [
+     6,
+     37395,
+     38565
+    ],
+    [
+     7,
+     38565,
+     39565
+    ],
+    [
+     8,
+     39565,
+     39855
+    ],
+    [
+     9,
+     39855,
+     46360
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/1/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=1",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=1",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/1.mp3"
+ ]
+}

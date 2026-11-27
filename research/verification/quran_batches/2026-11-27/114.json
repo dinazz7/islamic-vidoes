@@ -1,0 +1,209 @@
+{
+ "surah": 114,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "An-Naas",
+ "name_ar": "سُورَةُ النَّاسِ",
+ "meaning_en": "Mankind",
+ "ayah_count": 6,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/114.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/114.mp3",
+ "audio_duration": 40.907755,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+   "english": "Say, \"I seek refuge in the Lord of mankind,",
+   "words": [
+    "قُلْ",
+    "أَعُوذُ",
+    "بِرَبِّ",
+    "ٱلنَّاسِ"
+   ],
+   "from": 0.0,
+   "to": 6.11,
+   "segments": [
+    [
+     1,
+     0,
+     330
+    ],
+    [
+     2,
+     330,
+     1230
+    ],
+    [
+     3,
+     1230,
+     2050
+    ],
+    [
+     4,
+     2050,
+     6085
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "مَلِكِ ٱلنَّاسِ",
+   "english": "The Sovereign of mankind.",
+   "words": [
+    "مَلِكِ",
+    "ٱلنَّاسِ"
+   ],
+   "from": 6.11,
+   "to": 11.39,
+   "segments": [
+    [
+     1,
+     6085,
+     6725
+    ],
+    [
+     2,
+     6725,
+     11290
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "إِلَٰهِ ٱلنَّاسِ",
+   "english": "The God of mankind,",
+   "words": [
+    "إِلَـٰهِ",
+    "ٱلنَّاسِ"
+   ],
+   "from": 11.39,
+   "to": 16.75,
+   "segments": [
+    [
+     1,
+     11315,
+     12155
+    ],
+    [
+     2,
+     12155,
+     16610
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+   "english": "From the evil of the retreating whisperer -",
+   "words": [
+    "مِن",
+    "شَرِّ",
+    "ٱلْوَسْوَاسِ",
+    "ٱلْخَنَّاسِ"
+   ],
+   "from": 16.75,
+   "to": 24.74,
+   "segments": [
+    [
+     1,
+     16685,
+     17085
+    ],
+    [
+     2,
+     17086,
+     18805
+    ],
+    [
+     3,
+     18805,
+     20075
+    ],
+    [
+     4,
+     20075,
+     24600
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+   "english": "Who whispers [evil] into the breasts of mankind -",
+   "words": [
+    "ٱلَّذِى",
+    "يُوَسْوِسُ",
+    "فِى",
+    "صُدُورِ",
+    "ٱلنَّاسِ"
+   ],
+   "from": 24.74,
+   "to": 32.66,
+   "segments": [
+    [
+     1,
+     24665,
+     25805
+    ],
+    [
+     2,
+     25805,
+     26795
+    ],
+    [
+     3,
+     26795,
+     27175
+    ],
+    [
+     4,
+     27175,
+     28085
+    ],
+    [
+     5,
+     28085,
+     32530
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+   "english": "From among the jinn and mankind.\"",
+   "words": [
+    "مِنَ",
+    "ٱلْجِنَّةِ",
+    "وَٱلنَّاسِ"
+   ],
+   "from": 32.66,
+   "to": 40.91,
+   "segments": [
+    [
+     1,
+     32605,
+     32985
+    ],
+    [
+     2,
+     32985,
+     35215
+    ],
+    [
+     3,
+     35215,
+     40790
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/114/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=114",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=114",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/114.mp3"
+ ]
+}

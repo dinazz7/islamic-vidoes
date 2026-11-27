@@ -221,6 +221,59 @@ def create_app() -> Flask:
         st = load_state(vid)
         return jsonify({"job": j, "state": st})
 
+    # ------------------------------------------------------------- daily Quran recitation series
+    @app.get("/quran")
+    def quran_page():
+        return render_template("quran.html", channel=settings()["channel"], today=time.strftime("%Y-%m-%d"))
+
+    @app.get("/api/quran/<day>")
+    def quran_batch(day):
+        from studio import quran_series as Q
+        st = Q.state()
+        out = {"state": {"done": st["done"], "next": Q.next_surahs(10)}, "batch": None, "notes": {}, "exports": [],
+               "job": JOBS.get(f"quran-{day}")}
+        try:
+            b = Q.load_batch(day)
+            out["batch"] = b
+            for i in b["items"]:
+                out["notes"][i["surah"]] = Q.load_surah(day, i["surah"])["warnings"]
+        except StudioError:
+            pass
+        exp = ROOT / settings()["formats"]["shorts"]["export_dir"] / "quran" / day
+        if exp.exists():
+            out["exports"] = [{"name": p.name, "url": f"/files/{p.relative_to(ROOT)}"} for p in sorted(exp.glob("*.mp4"))]
+        prev = ROOT / "renders" / "quran" / "preview"
+        out["previews"] = {int(p.parent.name): f"/files/{p.relative_to(ROOT)}?t={int(p.stat().st_mtime)}"
+                           for p in prev.glob("*/*.mp4")} if prev.exists() else {}
+        return jsonify(out)
+
+    @app.post("/api/quran/<day>/prepare")
+    def quran_prepare(day):
+        from studio import quran_series as Q
+        n = int((request.json or {}).get("count", 10))
+        start_job(f"quran-{day}", "verify batch", lambda prog: (prog("verifying", 0, 1, ""), Q.prepare_batch(n, day))[1]["day"])
+        return jsonify({"ok": True})
+
+    @app.post("/api/quran/<day>/approve")
+    def quran_approve(day):
+        from studio import quran_series as Q
+        return jsonify(Q.approve_batch(day, (request.json or {}).get("by", "")))
+
+    @app.post("/api/quran/<day>/preview/<int:s>")
+    def quran_preview(day, s):
+        from studio import quran_series as Q
+        start_job(f"quran-{day}", f"preview surah {s}",
+                  lambda prog: Q.produce_surah(day, s, "shorts", progress=lambda i, n, d: prog("preview", i, n, d),
+                                               preview_seconds=40).name)
+        return jsonify({"ok": True})
+
+    @app.post("/api/quran/<day>/produce")
+    def quran_produce(day):
+        from studio import quran_series as Q
+        start_job(f"quran-{day}", "produce batch",
+                  lambda prog: f"{sum(r['passed'] for r in Q.produce_batch(day, 'shorts', progress=prog))} videos exported")
+        return jsonify({"ok": True})
+
     # ------------------------------------------------------------- files (project folder only)
     @app.get("/files/<path:rel>")
     def files(rel):

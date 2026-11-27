@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-27",
+ "surahs": [
+  1,
+  36,
+  67,
+  55,
+  18,
+  56,
+  112,
+  113,
+  114,
+  32
+ ],
+ "items": [
+  {
+   "surah": 1,
+   "name_en": "Al-Faatiha",
+   "name_ar": "سُورَةُ ٱلْفَاتِحَةِ",
+   "ayahs": 7,
+   "minutes": 0.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "a1d1861c779bf2ee"
+  },
+  {
+   "surah": 36,
+   "name_en": "Yaseen",
+   "name_ar": "سُورَةُ يسٓ",
+   "ayahs": 83,
+   "minutes": 17.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "a9bb99a2603f9d8f"
+  },
+  {
+   "surah": 67,
+   "name_en": "Al-Mulk",
+   "name_ar": "سُورَةُ المُلۡكِ",
+   "ayahs": 30,
+   "minutes": 7.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "bcde0736ecc6fac6"
+  },
+  {
+   "surah": 55,
+   "name_en": "Ar-Rahmaan",
+   "name_ar": "سُورَةُ الرَّحۡمَٰن",
+   "ayahs": 78,
+   "minutes": 11.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 3,
+   "hash": "9b574bf74a751a71"
+  },
+  {
+   "surah": 18,
+   "name_en": "Al-Kahf",
+   "name_ar": "سُورَةُ الكَهۡفِ",
+   "ayahs": 110,
+   "minutes": 33.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 7,
+   "hash": "87ab1f5c6decf846"
+  },
+  {
+   "surah": 56,
+   "name_en": "Al-Waaqia",
+   "name_ar": "سُورَةُ الوَاقِعَةِ",
+   "ayahs": 96,
+   "minutes": 12.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 5,
+   "hash": "20457c95746110df"
+  },
+  {
+   "surah": 112,
+   "name_en": "Al-Ikhlaas",
+   "name_ar": "سُورَةُ الإِخۡلَاصِ",
+   "ayahs": 4,
+   "minutes": 0.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "2e66916cd089e79e"
+  },
+  {
+   "surah": 113,
+   "name_en": "Al-Falaq",
+   "name_ar": "سُورَةُ الفَلَقِ",
+   "ayahs": 5,
+   "minutes": 0.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "df7bc3d9d8918655"
+  },
+  {
+   "surah": 114,
+   "name_en": "An-Naas",
+   "name_ar": "سُورَةُ النَّاسِ",
+   "ayahs": 6,
+   "minutes": 0.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "6fae51b5b29b16e8"
+  },
+  {
+   "surah": 32,
+   "name_en": "As-Sajda",
+   "name_ar": "سُورَةُ السَّجۡدَةِ",
+   "ayahs": 30,
+   "minutes": 7.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "636f20eb33dc99ea"
+  }
+ ],
+ "approved": true,
+ "approved_by": "Channel owner (approved in chat, 2026-11-27)",
+ "approved_at": "2026-11-27 15:44:44",
+ "prepared_at": "2026-11-27 15:35:17"
+}

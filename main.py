@@ -11,6 +11,7 @@
   python main.py preview <video_id> <segment>   quick still of one scene
   python main.py produce <video_id> --format shorts --preset standard
   python main.py qc <video_id> --format shorts
+  python main.py quran prepare|status|approve --by NAME|preview --surahs 36|produce   daily recitation series
   python main.py dashboard [--port 8765]        web dashboard
 """
 from __future__ import annotations
@@ -18,6 +19,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import time
 
 from studio.core import StudioError, load_storyboard, run, settings, which
 
@@ -146,6 +148,47 @@ def cmd_qc(a):
     return 0 if r["passed"] else 1
 
 
+def cmd_quran(a):
+    from studio import quran_series as Q
+    day = a.day or time.strftime("%Y-%m-%d")
+    if a.action == "prepare":
+        b = Q.prepare_batch(a.count, day, [int(x) for x in a.surahs.split(",")] if a.surahs else None)
+        _print_batch(b)
+    elif a.action == "status":
+        st = Q.state()
+        print(f"done: {len(st['done'])}/114 surahs  next: {Q.next_surahs(10)}")
+        for d, info in sorted(st["batches"].items()):
+            print(f"  {d}: {info['status']}  {info['surahs']}")
+        try:
+            _print_batch(Q.load_batch(day))
+        except StudioError:
+            pass
+    elif a.action == "approve":
+        if not a.by:
+            raise StudioError("--by NAME is required")
+        b = Q.approve_batch(day, a.by)
+        print(f"Batch {day} approved by {b['approved_by']}")
+    elif a.action == "preview":
+        s = int(a.surahs.split(",")[0])
+        print(Q.produce_surah(day, s, a.format, preview_seconds=a.seconds))
+    elif a.action == "produce":
+        res = Q.produce_batch(day, a.format, progress=lambda st, i, n, d: print(f"  {st} {d} {100 * i // max(1, n)}%", flush=True))
+        for r in res:
+            print(f"{r['surah']:3}  {'EXPORTED ' + r['file'] if r['passed'] else 'FAILED ' + str(r['failed'])}")
+    elif a.action == "loops":
+        from studio.loops import render_loops
+        for p in render_loops(a.format):
+            print(p)
+
+
+def _print_batch(b):
+    print(f"Batch {b['day']}  approved: {b['approved']} {b.get('approved_by') or ''}")
+    for i in b["items"]:
+        print(f"  {i['surah']:3} {i['name_en']:15} {i['ayahs']:3} ayahs {i['minutes']:5.1f} min  "
+              f"{'verified' if i['passed'] else 'FAILED ' + str(i['errors'][:2])}"
+              + (f"  ({i['warnings']} translation-edition notes)" if i["warnings"] else ""))
+
+
 def cmd_dashboard(a):
     from dashboard.app import create_app
     create_app().run(host=a.host, port=a.port, debug=False, threaded=True)
@@ -172,6 +215,12 @@ def main(argv=None):
                    help="reuse rendered scenes (trim / slightly slow them) instead of re-rendering after narration changes")
     s.set_defaults(fn=cmd_produce)
     s = sp.add_parser("qc"); s.add_argument("video_id"); s.add_argument("--format", default="shorts"); s.set_defaults(fn=cmd_qc)
+    s = sp.add_parser("quran", help="daily Quran recitation series")
+    s.add_argument("action", choices=["prepare", "status", "approve", "preview", "produce", "loops"])
+    s.add_argument("--day"); s.add_argument("--by"); s.add_argument("--count", type=int, default=10)
+    s.add_argument("--surahs", help="comma list, e.g. 1,36,67 (prepare) or one surah (preview)")
+    s.add_argument("--format", default="shorts"); s.add_argument("--seconds", type=float, default=30)
+    s.set_defaults(fn=cmd_quran)
     s = sp.add_parser("dashboard"); s.add_argument("--port", type=int, default=8765); s.add_argument("--host", default="127.0.0.1")
     s.set_defaults(fn=cmd_dashboard)
     a = p.parse_args(argv)

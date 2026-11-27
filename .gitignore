@@ -15,3 +15,5 @@ exports/**/audio_check/
 *.blend1
 # third-party Quran recitations are fetched at runtime, not stored in the repo
 audio/**/*_recite*.mp3
+blender/loops/
+run_day.log

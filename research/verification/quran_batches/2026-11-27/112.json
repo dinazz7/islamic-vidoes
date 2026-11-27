@@ -1,0 +1,157 @@
+{
+ "surah": 112,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Ikhlaas",
+ "name_ar": "سُورَةُ الإِخۡلَاصِ",
+ "meaning_en": "Sincerity",
+ "ayah_count": 4,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/112.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/112.mp3",
+ "audio_duration": 13.348571,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+   "english": "Say, \"He is Allah, [who is] One,",
+   "words": [
+    "قُلْ",
+    "هُوَ",
+    "ٱللَّهُ",
+    "أَحَدٌ"
+   ],
+   "from": 0.0,
+   "to": 2.98,
+   "segments": [
+    [
+     1,
+     0,
+     430
+    ],
+    [
+     2,
+     430,
+     700
+    ],
+    [
+     3,
+     700,
+     1680
+    ],
+    [
+     4,
+     1680,
+     2915
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+   "english": "Allah, the Eternal Refuge.",
+   "words": [
+    "ٱللَّهُ",
+    "ٱلصَّمَدُ"
+   ],
+   "from": 2.98,
+   "to": 5.51,
+   "segments": [
+    [
+     1,
+     2915,
+     3965
+    ],
+    [
+     2,
+     3965,
+     5400
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+   "english": "He neither begets nor is born,",
+   "words": [
+    "لَمْ",
+    "يَلِدْ",
+    "وَلَمْ",
+    "يُولَدْ"
+   ],
+   "from": 5.51,
+   "to": 8.49,
+   "segments": [
+    [
+     1,
+     5465,
+     5895
+    ],
+    [
+     2,
+     5895,
+     6515
+    ],
+    [
+     3,
+     6515,
+     7205
+    ],
+    [
+     4,
+     7205,
+     8380
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+   "english": "Nor is there to Him any equivalent.\"",
+   "words": [
+    "وَلَمْ",
+    "يَكُن",
+    "لَّهُۥ",
+    "كُفُوًا",
+    "أَحَدٌۢ"
+   ],
+   "from": 8.49,
+   "to": 13.35,
+   "segments": [
+    [
+     1,
+     8425,
+     8955
+    ],
+    [
+     2,
+     8955,
+     9675
+    ],
+    [
+     3,
+     9675,
+     10505
+    ],
+    [
+     4,
+     10505,
+     11425
+    ],
+    [
+     5,
+     11425,
+     13120
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/112/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=112",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=112",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/112.mp3"
+ ]
+}

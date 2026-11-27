@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}Daily Quran · Studio{% endblock %}
+{% block body %}
+<div class="row" style="justify-content:space-between">
+  <div><h1>Daily Quran recitation</h1>
+    <div class="muted">One full surah per video · Mishary Rashid Alafasy · Arabic with Saheeh International translation · 10 videos per day</div></div>
+  <div><label>Day</label><input type="text" id="day" value="{{ today }}" style="width:140px" onchange="refresh()"></div>
+</div>
+<div class="card" id="jobcard" style="display:none">
+  <b id="jobname"></b><div class="progress" style="margin-top:8px"><div id="jobbar"></div></div>
+  <div class="status" id="jobmsg"></div><div class="error" id="joberr"></div>
+</div>
+<div class="card">
+  <h2><span class="num">1</span>Today's batch</h2>
+  <div id="stateline" class="muted"></div>
+  <div class="row" style="margin-top:10px"><button onclick="job('/prepare', {count: 10})">Pick &amp; verify the next 10 surahs</button></div>
+  <div id="batch" style="margin-top:14px"></div>
+</div>
+<div class="card" id="approvecard" style="display:none">
+  <h2><span class="num">2</span>Approve</h2>
+  <p class="muted">Every ayah passed the two-source check. Review the translation-edition notes above (where two editions of
+  Saheeh International word a verse differently; the first wording is the one shown in the video). Then approve the batch.</p>
+  <div class="row"><input type="text" id="approver" placeholder="Your name" style="max-width:280px">
+    <button class="gold" onclick="approve()">I have reviewed this batch - approve all</button></div>
+</div>
+<div class="card">
+  <h2><span class="num">3</span>Produce &amp; export</h2>
+  <div class="row"><button id="producebtn" onclick="job('/produce', {})">Produce all approved videos</button></div>
+  <p class="muted">Each video is checked (every ayah shown, timing, safe area, audio) before it is exported. Long surahs take longer.</p>
+  <div id="exports"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+let D = null, timer = null;
+async function refresh() {
+  D = await api('/api/quran/' + day.value);
+  stateline.textContent = `Series progress: ${D.state.done.length}/114 surahs exported · next up: ${D.state.next.join(', ')}`;
+  const b = D.batch;
+  if (!b) { batch.innerHTML = '<p class="muted">No batch for this day yet.</p>'; approvecard.style.display = 'none'; }
+  else {
+    let h = `<div>${b.approved ? `<span class="pill ok">approved by ${esc(b.approved_by)}</span>` : '<span class="pill warn">awaiting approval</span>'}</div><table>
+      <tr><th>Surah</th><th></th><th>Ayahs</th><th>Length</th><th>Verification</th><th>Preview</th></tr>`;
+    for (const i of b.items) {
+      const notes = D.notes[i.surah] || [];
+      h += `<tr><td><b>${i.surah}. ${esc(i.name_en)}</b></td><td class="ar">${esc(i.name_ar)}</td><td>${i.ayahs}</td><td>${i.minutes} min${i.minutes > 2.9 ? ' <span class="pill muted">long video</span>' : ' <span class="pill ok">Shorts</span>'}</td>
+        <td>${i.passed ? '<span class="pill ok">all ayahs verified</span>' : '<span class="pill bad">failed</span> ' + esc(i.errors.join('; '))}
+        ${notes.length ? `<details><summary class="muted">${notes.length} translation-edition notes</summary>${notes.map(n => `<div class="check">${i.surah}:${n.ayah} — shown: “${esc(n.displayed)}”<br><span class="muted">other edition: “${esc(n.other_edition)}”</span></div>`).join('')}</details>` : ''}</td>
+        <td>${D.previews[i.surah] ? `<a href="${D.previews[i.surah]}" target="_blank">watch</a> · ` : ''}<button class="secondary" onclick="job('/preview/${i.surah}', {})">40 s preview</button></td></tr>`;
+    }
+    batch.innerHTML = h + '</table>';
+    approvecard.style.display = b.approved || b.items.some(i => !i.passed) ? 'none' : '';
+  }
+  producebtn.disabled = !(b && b.approved);
+  exports.innerHTML = D.exports.length ? '<h3>Exported</h3>' + D.exports.map(e => `<div><a href="${e.url}" download>${esc(e.name)}</a></div>`).join('') : '';
+  show(D.job);
+}
+function show(j) {
+  if (!j) { jobcard.style.display = 'none'; return; }
+  jobcard.style.display = ''; jobname.textContent = j.name + (j.running ? ' — running' : j.error ? ' — failed' : ' — finished');
+  jobbar.style.width = Math.round(j.progress * 100) + '%'; jobmsg.textContent = j.message; joberr.textContent = j.error || '';
+}
+async function job(path, body) {
+  try { await api('/api/quran/' + day.value + path, body); poll(); } catch (e) { alert(e.message); }
+}
+function poll() { clearInterval(timer); timer = setInterval(async () => { const d = await api('/api/quran/' + day.value); show(d.job); if (d.job && !d.job.running) { clearInterval(timer); refresh(); } }, 2500); }
+async function approve() { try { await api('/api/quran/' + day.value + '/approve', {by: approver.value}); refresh(); } catch (e) { alert(e.message); } }
+refresh().then(() => { if (D.job && D.job.running) poll(); });
+</script>
+{% endblock %}

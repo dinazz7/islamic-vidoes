@@ -23,7 +23,8 @@ TATWEEL = "ـ"
 # tanween/noon (e.g. iqlab) and are not letters or harakat, so they are the ONLY characters a
 # cross-source comparison may disregard. Any other difference fails verification.
 TAJWEED_ANNOTATIONS = "\u06e2\u06ed"
-BIDI_MARKS = re.compile("[‎‏‪-‮⁦-⁩]")
+BIDI_MARKS = re.compile("[‎‏‪-‮⁦-⁩\ufeff]")
+HAMZA_ON_TATWEEL = re.compile("\u0640([\u064b-\u0652]*)\u0654")
 AR_DIACRITICS = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭ]")
 BISMILLAH_PREFIX = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
 
@@ -39,7 +40,10 @@ SURAH_NAMES: dict[int, tuple[str, str]] = {}
 
 def norm_ar(text: str, strip_diacritics: bool = False) -> str:
     t = unicodedata.normalize("NFC", text)
-    t = BIDI_MARKS.sub("", t).replace(TATWEEL, "")
+    t = BIDI_MARKS.sub("", t)
+    # same hamza, two Unicode spellings: standalone hamza (Tanzil) vs hamza above a tatweel (Quran.com)
+    t = HAMZA_ON_TATWEEL.sub("\u0621\\1", t)
+    t = t.replace(TATWEEL, "")
     t = re.sub(r"[\"“”«»‏.،,:؛]", " ", t)
     if strip_diacritics:
         t = AR_DIACRITICS.sub("", t)
@@ -146,7 +150,7 @@ def verify_quran(src_id: str, ref: str) -> list[VerifiedSource]:
             ar1 = ar1[len(BISMILLAH_PREFIX):].strip()
         strict = norm_ar(ar1) == norm_ar(ar2)
         strip = str.maketrans("", "", TAJWEED_ANNOTATIONS)
-        same_ar = strict or norm_ar(ar1).translate(strip) == norm_ar(ar2).translate(strip)
+        same_ar = strict or norm_ar(ar1.translate(strip)) == norm_ar(ar2.translate(strip))
         vs.checks.append(Check("arabic_two_sources_match", same_ar,
                                ("Tanzil Uthmani (alquran.cloud) == Quran.com Uthmani" if strict else
                                 "identical letters and harakat; editions differ only in tajweed annotation marks (iqlab meem)")

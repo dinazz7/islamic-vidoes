@@ -70,3 +70,9 @@ def test_weak_hadith_rejected():
                       "Seeking knowledge is a duty upon every Muslim")
     assert not v.passed
     assert any(c.name == "authentic_grade" and not c.passed for c in v.checks)
+
+
+def test_hamza_spelling_variant_only():
+    assert norm_ar("لِءَابَآئِهِمْ") == norm_ar("لِـَٔابَآئِهِمْ")
+    assert norm_ar("لِءَابَآئِهِمْ") != norm_ar("لِأَبَآئِهِمْ")
+    assert norm_ar("﻿بِسْمِ") == norm_ar("بِسْمِ")

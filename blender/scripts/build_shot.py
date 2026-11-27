@@ -656,7 +656,9 @@ def setup_camera(framing, move, frames, portrait, square):
     con.track_axis = "TRACK_NEGATIVE_Z"
     con.up_axis = "UP_Y"
 
-    f0, f1 = 1, max(2, frames)
+    loop = bool(ARGS.get("loop"))
+    # loop mode: move out to the half-way frame and back, so the last frame equals the first
+    f0, f1 = 1, (max(2, frames // 2) if loop else max(2, frames))
     fwd = (target - cam_pos).normalized()
     right = fwd.cross(Vector((0, 0, 1))).normalized()
     dist = (target - cam_pos).length
@@ -694,11 +696,17 @@ def setup_camera(framing, move, frames, portrait, square):
     # "still": no keys
     for ob in (cam, tgt):
         if ob.animation_data and ob.animation_data.action:
+            if loop:
+                for fc in ob.animation_data.action.fcurves:
+                    first = fc.keyframe_points[0].co[1]
+                    fc.keyframe_points.insert(frames, first)
             for fc in ob.animation_data.action.fcurves:
                 for kp in fc.keyframe_points:
                     # constant speed: shot starts/ends are hidden by crossfades, and an
-                    # eased move would look frozen near its ends on long shots
-                    kp.interpolation = "LINEAR"
+                    # eased move would look frozen near its ends on long shots.
+                    # Loops ease in/out so the turnarounds are smooth and the seam invisible.
+                    kp.interpolation = "SINE" if loop else "LINEAR"
+                    kp.easing = "EASE_IN_OUT"
     return cam
 
 
