@@ -124,8 +124,8 @@
    "hash": "bbed42227255b9ba"
   }
  ],
- "approved": false,
- "approved_by": null,
- "approved_at": null,
+ "approved": true,
+ "approved_by": "dinazz",
+ "approved_at": "2026-11-28 20:42:29",
  "prepared_at": "2026-11-28 19:18:50"
 }
