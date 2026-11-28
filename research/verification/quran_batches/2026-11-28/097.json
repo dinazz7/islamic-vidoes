@@ -1,0 +1,271 @@
+{
+ "surah": 97,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Qadr",
+ "name_ar": "سُورَةُ القَدۡرِ",
+ "meaning_en": "The Power, Fate",
+ "ayah_count": 5,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/097.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/97.mp3",
+ "audio_duration": 35.813878,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+   "english": "Indeed, We sent the Qur'an down during the Night of Decree.",
+   "words": [
+    "إِنَّآ",
+    "أَنزَلْنَـٰهُ",
+    "فِى",
+    "لَيْلَةِ",
+    "ٱلْقَدْرِ"
+   ],
+   "from": 0.0,
+   "to": 7.97,
+   "segments": [
+    [
+     1,
+     0,
+     2949
+    ],
+    [
+     2,
+     2950,
+     5470
+    ],
+    [
+     3,
+     5470,
+     5940
+    ],
+    [
+     4,
+     5940,
+     6760
+    ],
+    [
+     5,
+     6760,
+     7885
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا لَيْلَةُ ٱلْقَدْرِ",
+   "english": "And what can make you know what is the Night of Decree?",
+   "words": [
+    "وَمَآ",
+    "أَدْرَىٰكَ",
+    "مَا",
+    "لَيْلَةُ",
+    "ٱلْقَدْرِ"
+   ],
+   "from": 7.97,
+   "to": 13.98,
+   "segments": [
+    [
+     1,
+     7885,
+     10015
+    ],
+    [
+     2,
+     10015,
+     11145
+    ],
+    [
+     3,
+     11145,
+     11555
+    ],
+    [
+     4,
+     11555,
+     12365
+    ],
+    [
+     5,
+     12365,
+     13830
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "لَيْلَةُ ٱلْقَدْرِ خَيْرٌۭ مِّنْ أَلْفِ شَهْرٍۢ",
+   "english": "The Night of Decree is better than a thousand months.",
+   "words": [
+    "لَيْلَةُ",
+    "ٱلْقَدْرِ",
+    "خَيْرٌۭ",
+    "مِّنْ",
+    "أَلْفِ",
+    "شَهْرٍۢ"
+   ],
+   "from": 13.98,
+   "to": 19.52,
+   "segments": [
+    [
+     1,
+     13915,
+     14805
+    ],
+    [
+     2,
+     14805,
+     15615
+    ],
+    [
+     3,
+     15615,
+     16295
+    ],
+    [
+     4,
+     16295,
+     17655
+    ],
+    [
+     5,
+     17655,
+     18215
+    ],
+    [
+     6,
+     18215,
+     19380
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
+   "english": "The angels and the Spirit descend therein by permission of their Lord for every matter.",
+   "words": [
+    "تَنَزَّلُ",
+    "ٱلْمَلَـٰٓئِكَةُ",
+    "وَٱلرُّوحُ",
+    "فِيهَا",
+    "بِإِذْنِ",
+    "رَبِّهِم",
+    "مِّن",
+    "كُلِّ",
+    "أَمْرٍۢ"
+   ],
+   "from": 19.52,
+   "to": 30.6,
+   "segments": [
+    [
+     1,
+     19445,
+     20475
+    ],
+    [
+     2,
+     20475,
+     23515
+    ],
+    [
+     3,
+     23515,
+     24445
+    ],
+    [
+     4,
+     24445,
+     25345
+    ],
+    [
+     5,
+     25345,
+     26045
+    ],
+    [
+     6,
+     26045,
+     27055
+    ],
+    [
+     7,
+     27055,
+     28965
+    ],
+    [
+     8,
+     28965,
+     29555
+    ],
+    [
+     9,
+     29555,
+     30160
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ",
+   "english": "Peace it is until the emergence of dawn.",
+   "words": [
+    "سَلَـٰمٌ",
+    "هِىَ",
+    "حَتَّىٰ",
+    "مَطْلَعِ",
+    "ٱلْفَجْرِ"
+   ],
+   "from": 30.6,
+   "to": 35.82,
+   "segments": [
+    [
+     1,
+     30235,
+     31395
+    ],
+    [
+     2,
+     31395,
+     31815
+    ],
+    [
+     3,
+     31815,
+     32715
+    ],
+    [
+     4,
+     32715,
+     33625
+    ],
+    [
+     5,
+     33625,
+     35320
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 1,
+   "similarity": 0.949,
+   "displayed": "Indeed, We sent the Qur'an down during the Night of Decree.",
+   "other_edition": "Indeed, We sent it [i.e., the Qur’ān] down during the Night of Decree."
+  },
+  {
+   "ayah": 4,
+   "similarity": 0.94,
+   "displayed": "The angels and the Spirit descend therein by permission of their Lord for every matter.",
+   "other_edition": "The angels and the Spirit [i.e., Gabriel] descend therein by permission of their Lord for every matter."
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/97/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=97",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=97",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/97.mp3"
+ ]
+}

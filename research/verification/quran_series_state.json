@@ -7,6 +7,15 @@
   55,
   56,
   67,
+  76,
+  78,
+  87,
+  88,
+  93,
+  94,
+  97,
+  103,
+  108,
   112,
   113,
   114
@@ -87,6 +96,102 @@
      "file": "exports/shorts/quran/2026-11-27/032_as-sajda_shorts.mp4",
      "failed": []
     }
+   ]
+  },
+  "2026-11-28": {
+   "surahs": [
+    76,
+    78,
+    87,
+    88,
+    93,
+    94,
+    97,
+    103,
+    108,
+    110
+   ],
+   "status": "partly produced",
+   "note": "Produced, QC-passed and sent on 2026-11-28 by the scheduled session cse_01C9By4NmmTJrCqiSnWB3R6t (approved in that session; its commits could not be pushed). 110 failed QC (text 4 px past the safe area) and is not done; the layout was fixed afterwards.",
+   "results": [
+    {
+     "surah": 76,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 78,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 87,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 88,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 93,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 94,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 97,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 103,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 108,
+     "passed": true,
+     "file": null,
+     "failed": []
+    },
+    {
+     "surah": 110,
+     "passed": false,
+     "file": null,
+     "failed": [
+      "text_inside_safe_area"
+     ]
+    }
+   ]
+  }
+ },
+ "needs_review": {
+  "12": {
+   "day": "2026-11-28",
+   "errors": [
+    "12:39 Arabic differs between Tanzil and Quran.com",
+    "12:41 Arabic differs between Tanzil and Quran.com",
+    "12:51 Arabic differs between Tanzil and Quran.com"
+   ]
+  },
+  "19": {
+   "day": "2026-11-28",
+   "errors": [
+    "19:58 Arabic differs between Tanzil and Quran.com"
    ]
   }
  }

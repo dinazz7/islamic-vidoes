@@ -1,0 +1,280 @@
+{
+ "surah": 94,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Ash-Sharh",
+ "name_ar": "سُورَةُ الشَّرۡحِ",
+ "meaning_en": "The Consolation",
+ "ayah_count": 8,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/094.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/94.mp3",
+ "audio_duration": 34.115918,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+   "english": "Did We not expand for you, [O Muhammad], your breast?",
+   "words": [
+    "أَلَمْ",
+    "نَشْرَحْ",
+    "لَكَ",
+    "صَدْرَكَ"
+   ],
+   "from": 0.0,
+   "to": 3.58,
+   "segments": [
+    [
+     1,
+     0,
+     750
+    ],
+    [
+     2,
+     750,
+     1500
+    ],
+    [
+     3,
+     1500,
+     1960
+    ],
+    [
+     4,
+     1960,
+     3515
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَوَضَعْنَا عَنكَ وِزْرَكَ",
+   "english": "And We removed from you your burden",
+   "words": [
+    "وَوَضَعْنَا",
+    "عَنكَ",
+    "وِزْرَكَ"
+   ],
+   "from": 3.58,
+   "to": 7.97,
+   "segments": [
+    [
+     1,
+     3515,
+     4865
+    ],
+    [
+     2,
+     4865,
+     6485
+    ],
+    [
+     3,
+     6485,
+     7830
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "ٱلَّذِىٓ أَنقَضَ ظَهْرَكَ",
+   "english": "Which had weighed upon your back",
+   "words": [
+    "ٱلَّذِىٓ",
+    "أَنقَضَ",
+    "ظَهْرَكَ"
+   ],
+   "from": 7.97,
+   "to": 13.51,
+   "segments": [
+    [
+     1,
+     7895,
+     10595
+    ],
+    [
+     2,
+     10595,
+     12035
+    ],
+    [
+     3,
+     12035,
+     13360
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "وَرَفَعْنَا لَكَ ذِكْرَكَ",
+   "english": "And raised high for you your repute.",
+   "words": [
+    "وَرَفَعْنَا",
+    "لَكَ",
+    "ذِكْرَكَ"
+   ],
+   "from": 13.51,
+   "to": 17.06,
+   "segments": [
+    [
+     1,
+     13435,
+     14845
+    ],
+    [
+     2,
+     14845,
+     15265
+    ],
+    [
+     3,
+     15265,
+     16900
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+   "english": "For indeed, with hardship [will be] ease.",
+   "words": [
+    "فَإِنَّ",
+    "مَعَ",
+    "ٱلْعُسْرِ",
+    "يُسْرًا"
+   ],
+   "from": 17.06,
+   "to": 21.53,
+   "segments": [
+    [
+     1,
+     16975,
+     18615
+    ],
+    [
+     2,
+     18615,
+     18985
+    ],
+    [
+     3,
+     18985,
+     19825
+    ],
+    [
+     4,
+     19825,
+     21420
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا",
+   "english": "Indeed, with hardship [will be] ease.",
+   "words": [
+    "إِنَّ",
+    "مَعَ",
+    "ٱلْعُسْرِ",
+    "يُسْرًۭا"
+   ],
+   "from": 21.53,
+   "to": 25.68,
+   "segments": [
+    [
+     1,
+     21505,
+     22905
+    ],
+    [
+     2,
+     22905,
+     23285
+    ],
+    [
+     3,
+     23285,
+     24155
+    ],
+    [
+     4,
+     24155,
+     25630
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "فَإِذَا فَرَغْتَ فَٱنصَبْ",
+   "english": "So when you have finished [your duties], then stand up [for worship].",
+   "words": [
+    "فَإِذَا",
+    "فَرَغْتَ",
+    "فَٱنصَبْ"
+   ],
+   "from": 25.68,
+   "to": 29.89,
+   "segments": [
+    [
+     1,
+     25655,
+     26505
+    ],
+    [
+     2,
+     26505,
+     27385
+    ],
+    [
+     3,
+     27385,
+     29220
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "وَإِلَىٰ رَبِّكَ فَٱرْغَب",
+   "english": "And to your Lord direct [your] longing.",
+   "words": [
+    "وَإِلَىٰ",
+    "رَبِّكَ",
+    "فَٱرْغَب"
+   ],
+   "from": 29.89,
+   "to": 34.12,
+   "segments": [
+    [
+     1,
+     29245,
+     30105
+    ],
+    [
+     2,
+     30105,
+     30985
+    ],
+    [
+     3,
+     30985,
+     33370
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 5,
+   "similarity": 0.881,
+   "displayed": "For indeed, with hardship [will be] ease.",
+   "other_edition": "For indeed, with hardship [will be] ease [i.e., relief]."
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/94/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=94",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=94",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/94.mp3"
+ ]
+}

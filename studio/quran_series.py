@@ -59,7 +59,9 @@ def save_state(st: dict) -> None:
 
 def next_surahs(n: int = 10) -> list[int]:
     st = state()
-    planned = {s for b in st["batches"].values() for s in b["surahs"]}
+    # surahs waiting in a prepared batch are taken; once a batch has been produced, any that did not pass
+    # (not in "done") go back into the pool and come up again the next day
+    planned = {s for b in st["batches"].values() if b.get("status") == "prepared" for s in b["surahs"]}
     held = {int(k) for k in st.get("needs_review", {})}
     return [s for s in series_order() if s not in st["done"] and s not in planned and s not in held][:n]
 
@@ -264,7 +266,12 @@ def _verse_layout(fmt: str, arabic: str, english: str):
         gap = int(32 * k)
         h = ty._block_height(probe, ar_lines, far, True, 1.1) + gap * 2 + \
             ty._block_height(probe, en_lines, fen, False, 1.3) + gap + int(30 * k)
-        if h <= avail and len(ar_lines) <= 6 and len(en_lines) <= 7:
+        cx = (sx0 + sx1) // 2
+        inside = all(sx0 <= b[0] and b[2] <= sx1 for b in
+                     [probe.textbbox((cx, 0), l, font=far, anchor="ma", direction="rtl", language="ar") for l in ar_lines] +
+                     [probe.textbbox((cx, 0), l, font=fen, anchor="ma", language="en") for l in en_lines])
+        # glyph ink (marks, the ayah-end ornament) can reach past the advance width that wrapping measures
+        if h <= avail and len(ar_lines) <= 6 and len(en_lines) <= 7 and inside:
             return {"far": far, "fen": fen, "ar_lines": ar_lines, "en_lines": en_lines, "height": h, "gap": gap}
     return None
 

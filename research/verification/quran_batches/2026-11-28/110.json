@@ -1,0 +1,170 @@
+{
+ "surah": 110,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "An-Nasr",
+ "name_ar": "سُورَةُ النَّصۡرِ",
+ "meaning_en": "Divine Support",
+ "ayah_count": 3,
+ "revelation": "Medinan",
+ "audio": "audio/recitation/qdc_afasy/110.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/110.mp3",
+ "audio_duration": 25.155918,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+   "english": "When the victory of Allah has come and the conquest,",
+   "words": [
+    "إِذَا",
+    "جَآءَ",
+    "نَصْرُ",
+    "ٱللَّهِ",
+    "وَٱلْفَتْحُ"
+   ],
+   "from": 0.0,
+   "to": 6.92,
+   "segments": [
+    [
+     1,
+     0,
+     720
+    ],
+    [
+     2,
+     720,
+     3630
+    ],
+    [
+     3,
+     3630,
+     4190
+    ],
+    [
+     4,
+     4190,
+     5170
+    ],
+    [
+     5,
+     5170,
+     6795
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا",
+   "english": "And you see the people entering into the religion of Allah in multitudes,",
+   "words": [
+    "وَرَأَيْتَ",
+    "ٱلنَّاسَ",
+    "يَدْخُلُونَ",
+    "فِى",
+    "دِينِ",
+    "ٱللَّهِ",
+    "أَفْوَاجًۭا"
+   ],
+   "from": 6.92,
+   "to": 15.1,
+   "segments": [
+    [
+     1,
+     6795,
+     7825
+    ],
+    [
+     2,
+     7825,
+     9515
+    ],
+    [
+     3,
+     9515,
+     10725
+    ],
+    [
+     4,
+     10725,
+     11195
+    ],
+    [
+     5,
+     11195,
+     12135
+    ],
+    [
+     6,
+     12135,
+     12765
+    ],
+    [
+     7,
+     12765,
+     14280
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+   "english": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+   "words": [
+    "فَسَبِّحْ",
+    "بِحَمْدِ",
+    "رَبِّكَ",
+    "وَٱسْتَغْفِرْهُ ۚ",
+    "إِنَّهُۥ",
+    "كَانَ",
+    "تَوَّابًۢا"
+   ],
+   "from": 15.1,
+   "to": 25.16,
+   "segments": [
+    [
+     1,
+     14405,
+     15455
+    ],
+    [
+     2,
+     15455,
+     16255
+    ],
+    [
+     3,
+     16255,
+     17255
+    ],
+    [
+     4,
+     17255,
+     19015
+    ],
+    [
+     5,
+     19015,
+     20795
+    ],
+    [
+     6,
+     20795,
+     21545
+    ],
+    [
+     7,
+     21545,
+     23190
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/110/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=110",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=110",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/110.mp3"
+ ]
+}

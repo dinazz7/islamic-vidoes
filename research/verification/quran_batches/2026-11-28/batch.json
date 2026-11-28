@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-28",
+ "surahs": [
+  76,
+  78,
+  87,
+  88,
+  93,
+  94,
+  97,
+  103,
+  108,
+  110
+ ],
+ "items": [
+  {
+   "surah": 76,
+   "name_en": "Al-Insaan",
+   "name_ar": "سُورَةُ الإِنسَانِ",
+   "ayahs": 31,
+   "minutes": 5.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 3,
+   "hash": "0fd67cbf3f3d79f7"
+  },
+  {
+   "surah": 78,
+   "name_en": "An-Naba",
+   "name_ar": "سُورَةُ النَّبَإِ",
+   "ayahs": 40,
+   "minutes": 4.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "081b8477939f031b"
+  },
+  {
+   "surah": 87,
+   "name_en": "Al-A'laa",
+   "name_ar": "سُورَةُ الأَعۡلَىٰ",
+   "ayahs": 19,
+   "minutes": 1.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "b6e5d975d5be4ce4"
+  },
+  {
+   "surah": 88,
+   "name_en": "Al-Ghaashiya",
+   "name_ar": "سُورَةُ الغَاشِيَةِ",
+   "ayahs": 26,
+   "minutes": 2.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "c8a5b04cbc33a3cc"
+  },
+  {
+   "surah": 93,
+   "name_en": "Ad-Dhuhaa",
+   "name_ar": "سُورَةُ الضُّحَىٰ",
+   "ayahs": 11,
+   "minutes": 0.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "a989b8c01a8420da"
+  },
+  {
+   "surah": 94,
+   "name_en": "Ash-Sharh",
+   "name_ar": "سُورَةُ الشَّرۡحِ",
+   "ayahs": 8,
+   "minutes": 0.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "7d23549177cdd669"
+  },
+  {
+   "surah": 97,
+   "name_en": "Al-Qadr",
+   "name_ar": "سُورَةُ القَدۡرِ",
+   "ayahs": 5,
+   "minutes": 0.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "b5ae92627364c58e"
+  },
+  {
+   "surah": 103,
+   "name_en": "Al-Asr",
+   "name_ar": "سُورَةُ العَصۡرِ",
+   "ayahs": 3,
+   "minutes": 0.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "64c40f9578d1736a"
+  },
+  {
+   "surah": 108,
+   "name_en": "Al-Kawthar",
+   "name_ar": "سُورَةُ الكَوۡثَرِ",
+   "ayahs": 3,
+   "minutes": 0.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "7f1b6188c580edf7"
+  },
+  {
+   "surah": 110,
+   "name_en": "An-Nasr",
+   "name_ar": "سُورَةُ النَّصۡرِ",
+   "ayahs": 3,
+   "minutes": 0.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "bbed42227255b9ba"
+  }
+ ],
+ "approved": false,
+ "approved_by": null,
+ "approved_at": null,
+ "prepared_at": "2026-11-28 19:18:50"
+}

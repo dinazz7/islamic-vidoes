@@ -1,0 +1,140 @@
+{
+ "surah": 103,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Asr",
+ "name_ar": "سُورَةُ العَصۡرِ",
+ "meaning_en": "The Declining Day, Epoch",
+ "ayah_count": 3,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/103.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/103.mp3",
+ "audio_duration": 20.114286,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "وَٱلْعَصْرِ",
+   "english": "By time,",
+   "words": [
+    "وَٱلْعَصْرِ"
+   ],
+   "from": 0.0,
+   "to": 1.78,
+   "segments": [
+    [
+     1,
+     0,
+     1715
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+   "english": "Indeed, mankind is in loss,",
+   "words": [
+    "إِنَّ",
+    "ٱلْإِنسَـٰنَ",
+    "لَفِى",
+    "خُسْرٍ"
+   ],
+   "from": 1.78,
+   "to": 7.58,
+   "segments": [
+    [
+     1,
+     1715,
+     2965
+    ],
+    [
+     2,
+     2965,
+     5615
+    ],
+    [
+     3,
+     5615,
+     6195
+    ],
+    [
+     4,
+     6195,
+     7260
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+   "english": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+   "words": [
+    "إِلَّا",
+    "ٱلَّذِينَ",
+    "ءَامَنُوا۟",
+    "وَعَمِلُوا۟",
+    "ٱلصَّـٰلِحَـٰتِ",
+    "وَتَوَاصَوْا۟",
+    "بِٱلْحَقِّ",
+    "وَتَوَاصَوْا۟",
+    "بِٱلصَّبْرِ"
+   ],
+   "from": 7.58,
+   "to": 20.12,
+   "segments": [
+    [
+     1,
+     7325,
+     8005
+    ],
+    [
+     2,
+     8005,
+     9015
+    ],
+    [
+     3,
+     9015,
+     10295
+    ],
+    [
+     4,
+     10295,
+     11115
+    ],
+    [
+     5,
+     11115,
+     12735
+    ],
+    [
+     6,
+     12735,
+     13995
+    ],
+    [
+     7,
+     13995,
+     15055
+    ],
+    [
+     8,
+     15055,
+     16445
+    ],
+    [
+     9,
+     16445,
+     19580
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/103/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=103",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=103",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/103.mp3"
+ ]
+}
