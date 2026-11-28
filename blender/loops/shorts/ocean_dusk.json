@@ -1,0 +1,16 @@
+{
+ "segment": "loop_ocean_dusk",
+ "environment": "ocean_dusk",
+ "camera_move": "drift",
+ "loop": true,
+ "duration_s": 24.0,
+ "render_fps": 8,
+ "width": 540,
+ "height": 960,
+ "samples": 10,
+ "max_bounces": 3,
+ "seed": 23,
+ "device": "CPU",
+ "threads": 0,
+ "assets_dir": "/home/user/islamic_video_studio/blender/assets"
+}

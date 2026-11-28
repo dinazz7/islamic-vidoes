@@ -1,0 +1,16 @@
+{
+ "segment": "loop_mountains_dawn",
+ "environment": "mountains_dawn",
+ "camera_move": "pan_right",
+ "loop": true,
+ "duration_s": 24.0,
+ "render_fps": 8,
+ "width": 540,
+ "height": 960,
+ "samples": 10,
+ "max_bounces": 3,
+ "seed": 24,
+ "device": "CPU",
+ "threads": 0,
+ "assets_dir": "/home/user/islamic_video_studio/blender/assets"
+}

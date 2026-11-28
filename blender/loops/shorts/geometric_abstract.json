@@ -1,0 +1,16 @@
+{
+ "segment": "loop_geometric_abstract",
+ "environment": "geometric_abstract",
+ "camera_move": "push_in",
+ "loop": true,
+ "duration_s": 24.0,
+ "render_fps": 8,
+ "width": 540,
+ "height": 960,
+ "samples": 10,
+ "max_bounces": 3,
+ "seed": 26,
+ "device": "CPU",
+ "threads": 0,
+ "assets_dir": "/home/user/islamic_video_studio/blender/assets"
+}
