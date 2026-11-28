@@ -18,3 +18,4 @@ audio/**/*_recite*.mp3
 blender/loops/*/*_frames/
 run_day.log
 exports/*.zip
+exports/downloads/

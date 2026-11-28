@@ -26,7 +26,10 @@ Background scenery comes from the six pre-rendered loops in `blender/loops/short
    `mkdir -p logs; setsid nohup ./run_day.sh YYYY-MM-DD > logs/run_day.log 2>&1 &`
    Watch `logs/run_day.log` and `exports/shorts/quran/YYYY-MM-DD/`. If it stops before every surah is
    exported, start it again the same way - finished surahs are skipped.
-5. Every exported video has passed QC. Send each mp4 from `exports/shorts/quran/YYYY-MM-DD/`
-   to the owner. Never upload or publish anywhere.
+5. Every exported video has passed QC. Pack the day for download and send the zips to the owner:
+   `python3 scripts/bundle_day.py YYYY-MM-DD` writes `exports/downloads/YYYY-MM-DD/*.zip`, each under
+   450 MB (files over 500 MB cannot be sent). A video too large on its own is cut, without re-encoding,
+   into playable pieces (`..._piece1of3.mp4`); tell the owner when that happens.
+   Never upload or publish anywhere.
 6. Commit the updated state (`research/verification/`) and push, so the next day continues
    where this one stopped.
