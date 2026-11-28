@@ -157,6 +157,8 @@ def cmd_quran(a):
     elif a.action == "status":
         st = Q.state()
         print(f"done: {len(st['done'])}/114 surahs  next: {Q.next_surahs(10)}")
+        for s, info in sorted(st.get("needs_review", {}).items(), key=lambda kv: int(kv[0])):
+            print(f"  held for review: surah {s}  {info['errors'][:2]}")
         for d, info in sorted(st["batches"].items()):
             print(f"  {d}: {info['status']}  {info['surahs']}")
         try:

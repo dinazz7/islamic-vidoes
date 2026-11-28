@@ -76,3 +76,10 @@ def test_hamza_spelling_variant_only():
     assert norm_ar("لِءَابَآئِهِمْ") == norm_ar("لِـَٔابَآئِهِمْ")
     assert norm_ar("لِءَابَآئِهِمْ") != norm_ar("لِأَبَآئِهِمْ")
     assert norm_ar("﻿بِسْمِ") == norm_ar("بِسْمِ")
+
+
+def test_basmala_recognised_with_idgham_shadda():
+    from studio.quran_series import _starts_with_basmala
+    assert _starts_with_basmala("بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ")
+    assert _starts_with_basmala("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ")
+    assert not _starts_with_basmala("إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ")

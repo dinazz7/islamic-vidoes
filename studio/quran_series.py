@@ -60,7 +60,15 @@ def save_state(st: dict) -> None:
 def next_surahs(n: int = 10) -> list[int]:
     st = state()
     planned = {s for b in st["batches"].values() for s in b["surahs"]}
-    return [s for s in series_order() if s not in st["done"] and s not in planned][:n]
+    held = {int(k) for k in st.get("needs_review", {})}
+    return [s for s in series_order() if s not in st["done"] and s not in planned and s not in held][:n]
+
+
+def _starts_with_basmala(text: str) -> bool:
+    """Tanzil prefixes ayah 1 with the basmala, sometimes with an idgham shadda on its first letter (e.g. 97:1).
+    Shadda is ignored only to *recognise* those four words; the ayah itself is still compared in full."""
+    head = " ".join(text.split()[:4])
+    return norm_ar(head).replace("\u0651", "") == norm_ar(BISMILLAH_PREFIX).replace("\u0651", "")
 
 
 # ------------------------------------------------------------------ fetching + verification
@@ -91,8 +99,8 @@ def fetch_surah(s: int) -> dict:
     for i in range(min(n, len(q_ar), len(q_en), len(words))):
         num = i + 1
         ar1 = ar_ed["ayahs"][i]["text"].replace("\ufeff", "")
-        if num == 1 and s not in (1, 9) and norm_ar(ar1).startswith(norm_ar(BISMILLAH_PREFIX)):
-            ar1 = ar1[len(BISMILLAH_PREFIX):].strip()
+        if num == 1 and s not in (1, 9) and _starts_with_basmala(ar1):
+            ar1 = " ".join(ar1.split()[4:])       # the basmala is shown on its own card, not as part of ayah 1
         ar2 = q_ar[i]["text_uthmani"].strip()
         same = norm_ar(ar1) == norm_ar(ar2) or norm_ar(ar1.translate(strip)) == norm_ar(ar2.translate(strip))
         if not same:
@@ -134,12 +142,23 @@ def surah_hash(d: dict) -> str:
 
 def prepare_batch(n: int = 10, day: str | None = None, surahs: list[int] | None = None) -> dict:
     day = day or time.strftime("%Y-%m-%d")
-    surahs = surahs or next_surahs(n)
-    if not surahs:
+    auto = not surahs
+    candidates = surahs or next_surahs(len(series_order()))
+    if not candidates:
         raise StudioError("The series list is finished - add surahs to config/quran_series.json")
-    items = []
-    for s in surahs:
+    items, surahs = [], []
+    st = state()
+    for s in candidates:
+        if auto and len(surahs) >= n:
+            break
         d = fetch_surah(s)
+        if auto and not d["passed"]:
+            # never produced; set aside for a person to review, and take the next surah instead
+            st.setdefault("needs_review", {})[str(s)] = {"day": day, "errors": d["errors"]}
+            save_state(st)
+            log.warning("Surah %d held for review: %s", s, d["errors"][:3])
+            continue
+        surahs.append(s)
         p = BATCH_DIR / day / f"{s:03d}.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
@@ -150,6 +169,7 @@ def prepare_batch(n: int = 10, day: str | None = None, surahs: list[int] | None 
                  "PASS" if d["passed"] else "FAIL", len(d["warnings"]))
     batch = {"day": day, "surahs": surahs, "items": items, "approved": False, "approved_by": None,
              "approved_at": None, "prepared_at": time.strftime("%Y-%m-%d %H:%M:%S")}
+    (BATCH_DIR / day).mkdir(parents=True, exist_ok=True)
     (BATCH_DIR / day / "batch.json").write_text(json.dumps(batch, ensure_ascii=False, indent=1))
     st = state()
     st["batches"][day] = {"surahs": surahs, "status": "prepared"}
