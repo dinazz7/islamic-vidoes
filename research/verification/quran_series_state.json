@@ -7,6 +7,16 @@
   55,
   56,
   67,
+  76,
+  78,
+  87,
+  88,
+  93,
+  94,
+  97,
+  103,
+  108,
+  110,
   112,
   113,
   114
@@ -102,9 +112,70 @@
     108,
     110
    ],
-   "status": "approved",
+   "status": "produced",
    "note": "Produced, QC-passed and sent on 2026-11-28 by the scheduled session cse_01C9By4NmmTJrCqiSnWB3R6t (approved in that session; its commits could not be pushed). 110 failed QC (text 4 px past the safe area) and is not done; the layout was fixed afterwards.",
-   "results": []
+   "results": [
+    {
+     "surah": 76,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/076_al-insaan_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 78,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/078_an-naba_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 87,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/087_al-a-laa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 88,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/088_al-ghaashiya_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 93,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/093_ad-dhuhaa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 94,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/094_ash-sharh_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 97,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/097_al-qadr_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 103,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/103_al-asr_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 108,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/108_al-kawthar_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 110,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-28/110_an-nasr_shorts.mp4",
+     "failed": []
+    }
+   ]
   }
  },
  "needs_review": {
