@@ -27,6 +27,7 @@
   27,
   28,
   29,
+  30,
   32,
   36,
   55,
@@ -406,6 +407,12 @@
      "surah": 29,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b03/029_al-ankaboot_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 30,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b03/030_ar-room_shorts.mp4",
      "failed": []
     }
    ]
