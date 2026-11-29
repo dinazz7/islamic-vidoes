@@ -49,14 +49,18 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("day")
     ap.add_argument("--limit-mb", type=int, default=450)
+    ap.add_argument("--surah", type=int, help="pack only this surah (sent as soon as it is exported)")
     a = ap.parse_args()
     src = ROOT / "exports" / "shorts" / "quran" / a.day
     dest = ROOT / "exports" / "downloads" / a.day
+    if a.surah:
+        dest = dest / f"{a.surah:03d}"
     dest.mkdir(parents=True, exist_ok=True)
     for old in dest.glob("*"):
-        old.unlink()
+        if old.is_file():
+            old.unlink()
     limit = a.limit_mb * 1024 * 1024
-    videos = sorted(src.glob("*.mp4"))
+    videos = sorted(src.glob(f"{a.surah:03d}_*.mp4" if a.surah else "*.mp4"))
     if not videos:
         sys.exit(f"no videos in {src}")
 
@@ -82,7 +86,8 @@ def main():
             bundles.append(files)
     report = []
     for i, files in enumerate(bundles, 1):
-        z = dest / f"Islam_Videos_{a.day}_part{i}.zip"
+        z = dest / (f"Islam_Videos_{a.surah:03d}_{videos[0].stem.split('_')[1]}_part{i}.zip" if a.surah
+                    else f"Islam_Videos_{a.day}_part{i}.zip")
         with zipfile.ZipFile(z, "w", compression=zipfile.ZIP_STORED) as zf:
             for f in files:
                 zf.write(f, f.name)
