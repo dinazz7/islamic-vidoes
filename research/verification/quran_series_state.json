@@ -10,6 +10,7 @@
   9,
   10,
   11,
+  13,
   18,
   19,
   32,
@@ -284,6 +285,12 @@
      "surah": 11,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b02/011_hud_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 13,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b02/013_ar-ra-d_shorts.mp4",
      "failed": []
     }
    ]
