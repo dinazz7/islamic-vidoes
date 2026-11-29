@@ -75,6 +75,28 @@ def _starts_with_basmala(text: str) -> bool:
 
 # ------------------------------------------------------------------ fetching + verification
 
+_MARK = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]+")
+
+
+def _sorted_marks(t: str) -> str:
+    """Same marks on the same letter, in any stored order, compare equal."""
+    return _MARK.sub(lambda m: "".join(sorted(m.group())), t)
+
+
+def _same_quran_text(ar1: str, ar2: str, strip) -> tuple[bool, bool]:
+    """(same, show_quran_com_text). Only encoding/ordering/word-joining differences are accepted;
+    any difference in letters or marks is not."""
+    a, b = norm_ar(ar1), norm_ar(ar2)
+    if a == b:
+        return True, False
+    a, b = norm_ar(ar1.translate(strip)), norm_ar(ar2.translate(strip))   # tajweed annotation marks
+    if a == b or _sorted_marks(a) == _sorted_marks(b):
+        return True, False
+    if _sorted_marks(a).replace(" ", "") == _sorted_marks(b).replace(" ", ""):
+        return True, True
+    return False, False
+
+
 def fetch_surah(s: int) -> dict:
     """Verified text, translation, recitation audio and timings for one surah."""
     a = http_json(f"https://api.alquran.cloud/v1/surah/{s}/editions/quran-uthmani,en.sahih")["data"]
@@ -104,9 +126,15 @@ def fetch_surah(s: int) -> dict:
         if num == 1 and s not in (1, 9) and _starts_with_basmala(ar1):
             ar1 = " ".join(ar1.split()[4:])       # the basmala is shown on its own card, not as part of ayah 1
         ar2 = q_ar[i]["text_uthmani"].strip()
-        same = norm_ar(ar1) == norm_ar(ar2) or norm_ar(ar1.translate(strip)) == norm_ar(ar2.translate(strip))
+        same, use_qcom = _same_quran_text(ar1, ar2, strip)
         if not same:
             errors.append(f"{s}:{num} Arabic differs between Tanzil and Quran.com")
+        elif use_qcom:
+            # identical letters and marks; only the joining of two words differs (e.g. بَعْدَمَا / بَعْدَ مَا).
+            # Quran.com's spacing matches its word-by-word recitation timings, so it is shown.
+            warnings.append({"ayah": num, "similarity": 1.0, "displayed": ar2, "other_edition": ar1,
+                             "note": "word joining differs between the Arabic sources; Quran.com spacing shown"})
+            ar1 = ar2
         en1 = en_ed["ayahs"][i]["text"].strip()
         en2 = re.sub(r"<sup[^>]*>.*?</sup>", "", q_en[i]["text"]).strip()
         sim = similarity(re.sub(r"[^\w\s]", "", norm_en(en1)), re.sub(r"[^\w\s]", "", norm_en(en2)))

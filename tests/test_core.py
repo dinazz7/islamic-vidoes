@@ -83,3 +83,20 @@ def test_basmala_recognised_with_idgham_shadda():
     assert _starts_with_basmala("بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ")
     assert _starts_with_basmala("بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ")
     assert not _starts_with_basmala("إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ")
+
+
+def test_small_yaa_sign_and_hamza_with_dagger_alef():
+    assert norm_ar("ٱلنَّبِيِّۦنَ") == norm_ar("ٱلنَّبِيِّۧنَ")          # small yeh vs small high yeh
+    assert norm_ar("ٱلنَّبِيِّۦنَ") != norm_ar("ٱلنَّبِيِّنَ")           # dropping the sign still differs
+    assert norm_ar("ٱلْـَٰٔنَ") == norm_ar("ٱلْءَٰنَ")                    # hamza above tatweel, dagger alef between
+    assert norm_ar("يَٰصَىٰحِبَىِ") != norm_ar("يَٰصَٰحِبَىِ")             # a real extra letter is still a difference
+
+
+def test_same_quran_text_rules():
+    from studio.quran_series import _same_quran_text
+    from studio.sources import TAJWEED_ANNOTATIONS
+    strip = str.maketrans("", "", TAJWEED_ANNOTATIONS)
+    assert _same_quran_text("يُحْۦِىَ", "يُحِْۦىَ", strip) == (True, False)          # marks in another order
+    assert _same_quran_text("مِنۢ بَعْدَمَا", "مِنۢ بَعْدَ مَا", strip) == (True, True)  # word joining only
+    assert _same_quran_text("يَٰصَىٰحِبَىِ", "يَٰصَٰحِبَىِ", strip)[0] is False       # extra letter
+    assert _same_quran_text("يُحْيِى", "يُحْيِي", strip)[0] is False                 # different letter

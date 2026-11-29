@@ -24,7 +24,7 @@ TATWEEL = "ـ"
 # cross-source comparison may disregard. Any other difference fails verification.
 TAJWEED_ANNOTATIONS = "\u06e2\u06ed"
 BIDI_MARKS = re.compile("[‎‏‪-‮⁦-⁩\ufeff]")
-HAMZA_ON_TATWEEL = re.compile("\u0640([\u064b-\u0652]*)\u0654")
+HAMZA_ON_TATWEEL = re.compile("\u0640([\u064b-\u0652\u0670]*)\u0654")
 AR_DIACRITICS = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭ]")
 BISMILLAH_PREFIX = "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ"
 
@@ -44,6 +44,9 @@ def norm_ar(text: str, strip_diacritics: bool = False) -> str:
     # same hamza, two Unicode spellings: standalone hamza (Tanzil) vs hamza above a tatweel (Quran.com)
     t = HAMZA_ON_TATWEEL.sub("\u0621\\1", t)
     t = t.replace(TATWEEL, "")
+    # the small yaa sign (long yaa that is read but not written) is encoded as SMALL YEH by Tanzil and
+    # SMALL HIGH YEH by Quran.com: one sign, two code points
+    t = t.replace("\u06e7", "\u06e6")
     t = re.sub(r"[\"“”«»‏.،,:؛]", " ", t)
     if strip_diacritics:
         t = AR_DIACRITICS.sub("", t)
