@@ -16,6 +16,7 @@
   17,
   18,
   19,
+  20,
   32,
   36,
   55,
@@ -312,6 +313,12 @@
      "surah": 17,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b02/017_al-israa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 20,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b02/020_taa-haa_shorts.mp4",
      "failed": []
     }
    ]
