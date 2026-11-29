@@ -26,6 +26,7 @@
   26,
   27,
   28,
+  29,
   32,
   36,
   55,
@@ -399,6 +400,12 @@
      "surah": 28,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b03/028_al-qasas_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 29,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b03/029_al-ankaboot_shorts.mp4",
      "failed": []
     }
    ]
