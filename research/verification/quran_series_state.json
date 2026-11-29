@@ -3,6 +3,7 @@
   1,
   3,
   4,
+  5,
   18,
   19,
   32,
@@ -218,6 +219,12 @@
      "surah": 4,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b01/004_an-nisaa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 5,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b01/005_al-maaida_shorts.mp4",
      "failed": []
     }
    ]
