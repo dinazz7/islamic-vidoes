@@ -24,6 +24,7 @@
   24,
   25,
   26,
+  27,
   32,
   36,
   55,
@@ -385,6 +386,12 @@
      "surah": 26,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b03/026_ash-shu-araa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 27,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b03/027_an-naml_shorts.mp4",
      "failed": []
     }
    ]
