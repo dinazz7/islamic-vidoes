@@ -1,6 +1,7 @@
 {
  "done": [
   1,
+  3,
   18,
   19,
   32,
@@ -204,6 +205,12 @@
      "surah": 109,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b01/109_al-kaafiroon_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 3,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b01/003_aal-i-imraan_shorts.mp4",
      "failed": []
     }
    ]
