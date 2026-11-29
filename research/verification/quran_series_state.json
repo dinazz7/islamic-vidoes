@@ -7,6 +7,7 @@
   6,
   7,
   8,
+  9,
   18,
   19,
   32,
@@ -246,6 +247,12 @@
      "surah": 8,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b01/008_al-anfaal_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 9,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b01/009_at-tawba_shorts.mp4",
      "failed": []
     }
    ]
