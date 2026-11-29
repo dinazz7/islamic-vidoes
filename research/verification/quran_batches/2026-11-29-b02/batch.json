@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b02",
+ "surahs": [
+  11,
+  13,
+  15,
+  16,
+  17,
+  20,
+  21,
+  22,
+  23,
+  24
+ ],
+ "items": [
+  {
+   "surah": 11,
+   "name_en": "Hud",
+   "name_ar": "سُورَةُ هُودٍ",
+   "ayahs": 123,
+   "minutes": 46.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 7,
+   "hash": "30a66c1aff3bdd5a"
+  },
+  {
+   "surah": 13,
+   "name_en": "Ar-Ra'd",
+   "name_ar": "سُورَةُ الرَّعۡدِ",
+   "ayahs": 43,
+   "minutes": 20.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "6f60c9c5af8015de"
+  },
+  {
+   "surah": 15,
+   "name_en": "Al-Hijr",
+   "name_ar": "سُورَةُ الحِجۡرِ",
+   "ayahs": 99,
+   "minutes": 15.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 9,
+   "hash": "f5b2c5c554ba707d"
+  },
+  {
+   "surah": 16,
+   "name_en": "An-Nahl",
+   "name_ar": "سُورَةُ النَّحۡلِ",
+   "ayahs": 128,
+   "minutes": 42.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 11,
+   "hash": "207747d0fd1b5ee2"
+  },
+  {
+   "surah": 17,
+   "name_en": "Al-Israa",
+   "name_ar": "سُورَةُ الإِسۡرَاءِ",
+   "ayahs": 111,
+   "minutes": 33.1,
+   "passed": true,
+   "errors": [],
+   "warnings": 10,
+   "hash": "8b0bf41536807421"
+  },
+  {
+   "surah": 20,
+   "name_en": "Taa-Haa",
+   "name_ar": "سُورَةُ طه",
+   "ayahs": 135,
+   "minutes": 27.1,
+   "passed": true,
+   "errors": [],
+   "warnings": 13,
+   "hash": "74bdaf21509c7de7"
+  },
+  {
+   "surah": 21,
+   "name_en": "Al-Anbiyaa",
+   "name_ar": "سُورَةُ الأَنبِيَاءِ",
+   "ayahs": 112,
+   "minutes": 26.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 15,
+   "hash": "1c3563246fc24b86"
+  },
+  {
+   "surah": 22,
+   "name_en": "Al-Hajj",
+   "name_ar": "سُورَةُ الحَجِّ",
+   "ayahs": 78,
+   "minutes": 29.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 7,
+   "hash": "907b0ebf08715a52"
+  },
+  {
+   "surah": 23,
+   "name_en": "Al-Muminoon",
+   "name_ar": "سُورَةُ المُؤۡمِنُونَ",
+   "ayahs": 118,
+   "minutes": 24.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "3eb8accabb9d07f3"
+  },
+  {
+   "surah": 24,
+   "name_en": "An-Noor",
+   "name_ar": "سُورَةُ النُّورِ",
+   "ayahs": 64,
+   "minutes": 32.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 8,
+   "hash": "4e5195d51df7f0f8"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-29 15:29:50",
+ "prepared_at": "2026-11-29 15:29:50"
+}

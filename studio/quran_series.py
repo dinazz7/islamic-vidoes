@@ -152,7 +152,16 @@ def fetch_surah(s: int) -> dict:
     audio = download(rec["audio_url"], ROOT / "audio" / "recitation" / "qdc_afasy" / f"{s:03d}.mp3")
     dur = ffprobe_duration(audio)
     if ayahs and ayahs[-1]["to"] and ayahs[-1]["to"] > dur + 1.0:
-        errors.append(f"timestamps run past the audio ({ayahs[-1]['to']:.1f}s > {dur:.1f}s)")
+        # Quran.com sometimes pads the last ayah's end past the file. That is harmless when every
+        # recited word still ends inside the audio, so clamp it; otherwise the recitation is cut off.
+        segs = ayahs[-1]["segments"]
+        last_word = max((sg[2] for sg in segs if len(sg) >= 3), default=None)
+        if last_word is not None and last_word / 1000 <= dur:
+            warnings.append({"ayah": ayahs[-1]["n"], "note": f"end time clamped from {ayahs[-1]['to']:.1f}s "
+                             f"to the audio end {dur:.1f}s (last word ends at {last_word / 1000:.1f}s)"})
+            ayahs[-1]["to"] = dur
+        else:
+            errors.append(f"timestamps run past the audio ({ayahs[-1]['to']:.1f}s > {dur:.1f}s)")
     basmala_en = http_json("https://api.alquran.cloud/v1/ayah/1:1/en.sahih")["data"]["text"].strip()
     return {"surah": s, "basmala_en": basmala_en, "name_en": ar_ed["englishName"], "name_ar": ar_ed["name"],
             "meaning_en": ar_ed.get("englishNameTranslation", ""), "ayah_count": n,

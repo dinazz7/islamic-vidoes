@@ -8,7 +8,6 @@ review and never made), record the owner's approval, produce + QC + export, pack
 intermediate render files. Progress lines go to stdout ("BATCH_READY <day>" when its zips exist).
 """
 import argparse
-import subprocess
 import sys
 import time
 from pathlib import Path
@@ -54,9 +53,7 @@ def main():
             if r["passed"] and d.exists():          # exported copy is kept; drop the big intermediates
                 for p in d.glob("*.mp4"):
                     p.unlink()
-        subprocess.run([sys.executable, str(ROOT / "scripts" / "bundle_day.py"), day], check=True,
-                       stdout=subprocess.DEVNULL)
-        say("BATCH_READY", day)
+        say("BATCH_READY", day)   # each surah is packed on its own with bundle_day.py --surah N
         n += 1
 
 
