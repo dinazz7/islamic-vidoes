@@ -30,6 +30,7 @@
   30,
   31,
   32,
+  33,
   36,
   55,
   56,
@@ -420,6 +421,12 @@
      "surah": 31,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b03/031_luqman_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 33,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b03/033_al-ahzaab_shorts.mp4",
      "failed": []
     }
    ]
