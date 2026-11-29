@@ -17,6 +17,7 @@
   97,
   103,
   108,
+  109,
   110,
   112,
   113,
@@ -197,6 +198,12 @@
      "surah": 19,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b01/019_maryam_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 109,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b01/109_al-kaafiroon_shorts.mp4",
      "failed": []
     }
    ]
