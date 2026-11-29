@@ -12,6 +12,7 @@
   11,
   13,
   15,
+  16,
   18,
   19,
   32,
@@ -298,6 +299,12 @@
      "surah": 15,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b02/015_al-hijr_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 16,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b02/016_an-nahl_shorts.mp4",
      "failed": []
     }
    ]
