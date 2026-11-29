@@ -28,7 +28,7 @@ Background scenery comes from the six pre-rendered loops in `blender/loops/short
    exported, start it again the same way - finished surahs are skipped.
 5. Every exported video has passed QC. Pack the day for download and send the zips to the owner:
    `python3 scripts/bundle_day.py YYYY-MM-DD` writes `exports/downloads/YYYY-MM-DD/*.zip`, each under
-   450 MB (files over 500 MB cannot be sent). A video too large on its own is cut, without re-encoding,
+   350 MB (a 428 MiB file was refused by the send limit). A video too large on its own is cut, without re-encoding,
    into playable pieces (`..._piece1of3.mp4`); tell the owner when that happens.
    Never upload or publish anywhere.
 6. Commit the updated state (`research/verification/`) and push, so the next day continues

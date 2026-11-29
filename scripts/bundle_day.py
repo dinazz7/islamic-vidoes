@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Pack one day's exported videos into downloads under the 500 MB per-file send limit.
+"""Pack one day's exported videos into downloads under the per-file send limit (a 428 MiB file was refused, 395 MiB went through).
 
-  python3 scripts/bundle_day.py YYYY-MM-DD [--limit-mb 450]
+  python3 scripts/bundle_day.py YYYY-MM-DD [--limit-mb 350]
 
 Whole videos (with their .srt subtitles and metadata) are packed into Islam_Videos_<day>_partN.zip.
 A video that is larger than the limit by itself is cut, without re-encoding, into playable pieces
@@ -48,7 +48,7 @@ def split_video(mp4: Path, limit: int, work: Path) -> list[Path]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("day")
-    ap.add_argument("--limit-mb", type=int, default=450)
+    ap.add_argument("--limit-mb", type=int, default=350)
     ap.add_argument("--surah", type=int, help="pack only this surah (sent as soon as it is exported)")
     a = ap.parse_args()
     src = ROOT / "exports" / "shorts" / "quran" / a.day
