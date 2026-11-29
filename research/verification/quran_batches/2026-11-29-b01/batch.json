@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b01",
+ "surahs": [
+  19,
+  109,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "items": [
+  {
+   "surah": 19,
+   "name_en": "Maryam",
+   "name_ar": "سُورَةُ مَرۡيَمَ",
+   "ayahs": 98,
+   "minutes": 21.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 11,
+   "hash": "4e515e1840e98798"
+  },
+  {
+   "surah": 109,
+   "name_en": "Al-Kaafiroon",
+   "name_ar": "سُورَةُ الكَافِرُونَ",
+   "ayahs": 6,
+   "minutes": 0.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "2b30c46e7fd183d5"
+  },
+  {
+   "surah": 3,
+   "name_en": "Aal-i-Imraan",
+   "name_ar": "سُورَةُ آلِ عِمۡرَانَ",
+   "ayahs": 200,
+   "minutes": 79.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 13,
+   "hash": "646172e91312b9cf"
+  },
+  {
+   "surah": 4,
+   "name_en": "An-Nisaa",
+   "name_ar": "سُورَةُ النِّسَاءِ",
+   "ayahs": 176,
+   "minutes": 79.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 11,
+   "hash": "9640e8d6913e40d3"
+  },
+  {
+   "surah": 5,
+   "name_en": "Al-Maaida",
+   "name_ar": "سُورَةُ المَائـِدَةِ",
+   "ayahs": 120,
+   "minutes": 62.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 10,
+   "hash": "40c188f67878934c"
+  },
+  {
+   "surah": 6,
+   "name_en": "Al-An'aam",
+   "name_ar": "سُورَةُ الأَنۡعَامِ",
+   "ayahs": 165,
+   "minutes": 72.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 17,
+   "hash": "d77d444d96da0741"
+  },
+  {
+   "surah": 7,
+   "name_en": "Al-A'raaf",
+   "name_ar": "سُورَةُ الأَعۡرَافِ",
+   "ayahs": 206,
+   "minutes": 79.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 12,
+   "hash": "92fc373126e14f73"
+  },
+  {
+   "surah": 8,
+   "name_en": "Al-Anfaal",
+   "name_ar": "سُورَةُ الأَنفَالِ",
+   "ayahs": 75,
+   "minutes": 30.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 8,
+   "hash": "e6365f630d13c7d7"
+  },
+  {
+   "surah": 9,
+   "name_en": "At-Tawba",
+   "name_ar": "سُورَةُ التَّوۡبَةِ",
+   "ayahs": 129,
+   "minutes": 60.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 9,
+   "hash": "54d6b2c405ce8f64"
+  },
+  {
+   "surah": 10,
+   "name_en": "Yunus",
+   "name_ar": "سُورَةُ يُونُسَ",
+   "ayahs": 109,
+   "minutes": 44.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 11,
+   "hash": "b379c312c6f99753"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-29 06:47:04",
+ "prepared_at": "2026-11-29 06:47:03"
+}

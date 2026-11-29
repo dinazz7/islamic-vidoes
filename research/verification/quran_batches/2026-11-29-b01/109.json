@@ -1,0 +1,245 @@
+{
+ "surah": 109,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Kaafiroon",
+ "name_ar": "سُورَةُ الكَافِرُونَ",
+ "meaning_en": "The Disbelievers",
+ "ayah_count": 6,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/109.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/109.mp3",
+ "audio_duration": 44.538776,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ",
+   "english": "Say, \"O disbelievers,",
+   "words": [
+    "قُلْ",
+    "يَـٰٓأَيُّهَا",
+    "ٱلْكَـٰفِرُونَ"
+   ],
+   "from": 0.0,
+   "to": 7.52,
+   "segments": [
+    [
+     1,
+     0,
+     400
+    ],
+    [
+     2,
+     400,
+     3370
+    ],
+    [
+     3,
+     3370,
+     7425
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "لَآ أَعْبُدُ مَا تَعْبُدُونَ",
+   "english": "I do not worship what you worship.",
+   "words": [
+    "لَآ",
+    "أَعْبُدُ",
+    "مَا",
+    "تَعْبُدُونَ"
+   ],
+   "from": 7.52,
+   "to": 14.96,
+   "segments": [
+    [
+     1,
+     7425,
+     10015
+    ],
+    [
+     2,
+     10015,
+     10885
+    ],
+    [
+     3,
+     10885,
+     11265
+    ],
+    [
+     4,
+     11265,
+     14790
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+   "english": "Nor are you worshippers of what I worship.",
+   "words": [
+    "وَلَآ",
+    "أَنتُمْ",
+    "عَـٰبِدُونَ",
+    "مَآ",
+    "أَعْبُدُ"
+   ],
+   "from": 14.96,
+   "to": 23.19,
+   "segments": [
+    [
+     1,
+     14875,
+     17255
+    ],
+    [
+     2,
+     17255,
+     18635
+    ],
+    [
+     3,
+     18635,
+     19965
+    ],
+    [
+     4,
+     19965,
+     21795
+    ],
+    [
+     5,
+     21795,
+     23030
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "وَلَآ أَنَا۠ عَابِدٌۭ مَّا عَبَدتُّمْ",
+   "english": "Nor will I be a worshipper of what you worship.",
+   "words": [
+    "وَلَآ",
+    "أَنَا۠",
+    "عَابِدٌۭ",
+    "مَّا",
+    "عَبَدتُّمْ"
+   ],
+   "from": 23.19,
+   "to": 29.85,
+   "segments": [
+    [
+     1,
+     23115,
+     25435
+    ],
+    [
+     2,
+     25435,
+     25815
+    ],
+    [
+     3,
+     25815,
+     26745
+    ],
+    [
+     4,
+     26745,
+     28105
+    ],
+    [
+     5,
+     28105,
+     29440
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
+   "english": "Nor will you be worshippers of what I worship.",
+   "words": [
+    "وَلَآ",
+    "أَنتُمْ",
+    "عَـٰبِدُونَ",
+    "مَآ",
+    "أَعْبُدُ"
+   ],
+   "from": 29.85,
+   "to": 38.29,
+   "segments": [
+    [
+     1,
+     29515,
+     31635
+    ],
+    [
+     2,
+     31635,
+     33295
+    ],
+    [
+     3,
+     33295,
+     34745
+    ],
+    [
+     4,
+     34745,
+     36585
+    ],
+    [
+     5,
+     36585,
+     37880
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "لَكُمْ دِينُكُمْ وَلِىَ دِينِ",
+   "english": "For you is your religion, and for me is my religion.\"",
+   "words": [
+    "لَكُمْ",
+    "دِينُكُمْ",
+    "وَلِىَ",
+    "دِينِ"
+   ],
+   "from": 38.29,
+   "to": 44.53,
+   "segments": [
+    [
+     1,
+     38215,
+     38805
+    ],
+    [
+     2,
+     38805,
+     39935
+    ],
+    [
+     3,
+     39935,
+     40725
+    ],
+    [
+     4,
+     40725,
+     43680
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/109/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=109",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=109",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/109.mp3"
+ ]
+}
