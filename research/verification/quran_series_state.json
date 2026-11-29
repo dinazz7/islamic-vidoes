@@ -18,6 +18,7 @@
   19,
   20,
   21,
+  22,
   32,
   36,
   55,
@@ -326,6 +327,12 @@
      "surah": 21,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b02/021_al-anbiyaa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 22,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b02/022_al-hajj_shorts.mp4",
      "failed": []
     }
    ]
