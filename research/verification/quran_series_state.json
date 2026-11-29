@@ -20,6 +20,7 @@
   21,
   22,
   23,
+  24,
   32,
   36,
   55,
@@ -286,7 +287,7 @@
     23,
     24
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 11,
@@ -341,8 +342,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b02/023_al-muminoon_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 24,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b02/024_an-noor_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b03": {
+   "surahs": [
+    14,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    34
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {
