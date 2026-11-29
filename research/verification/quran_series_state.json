@@ -4,6 +4,7 @@
   3,
   4,
   5,
+  6,
   18,
   19,
   32,
@@ -225,6 +226,12 @@
      "surah": 5,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b01/005_al-maaida_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 6,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b01/006_al-an-aam_shorts.mp4",
      "failed": []
     }
    ]
