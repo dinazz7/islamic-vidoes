@@ -31,6 +31,7 @@
   31,
   32,
   33,
+  34,
   36,
   55,
   56,
@@ -373,7 +374,7 @@
     33,
     34
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 14,
@@ -427,6 +428,12 @@
      "surah": 33,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b03/033_al-ahzaab_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 34,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b03/034_saba_shorts.mp4",
      "failed": []
     }
    ]
