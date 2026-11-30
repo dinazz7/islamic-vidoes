@@ -59,6 +59,7 @@
   59,
   60,
   61,
+  62,
   67,
   76,
   78,
@@ -653,6 +654,12 @@
      "surah": 61,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/061_as-saff_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 62,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/062_al-jumu-a_shorts.mp4",
      "failed": []
     }
    ]
