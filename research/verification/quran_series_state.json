@@ -45,6 +45,7 @@
   45,
   46,
   47,
+  48,
   55,
   56,
   67,
@@ -552,6 +553,12 @@
      "surah": 47,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b05/047_muhammad_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 48,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b05/048_al-fath_shorts.mp4",
      "failed": []
     }
    ]
