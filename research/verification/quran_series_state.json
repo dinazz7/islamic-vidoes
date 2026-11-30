@@ -47,6 +47,7 @@
   47,
   48,
   49,
+  50,
   55,
   56,
   67,
@@ -566,6 +567,12 @@
      "surah": 49,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b05/049_al-hujuraat_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 50,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b05/050_qaaf_shorts.mp4",
      "failed": []
     }
    ]
