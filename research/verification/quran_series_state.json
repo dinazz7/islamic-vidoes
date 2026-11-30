@@ -61,6 +61,7 @@
   61,
   62,
   63,
+  64,
   67,
   76,
   78,
@@ -667,6 +668,12 @@
      "surah": 63,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/063_al-munaafiqoon_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 64,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/064_at-taghaabun_shorts.mp4",
      "failed": []
     }
    ]
