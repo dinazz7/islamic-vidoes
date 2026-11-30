@@ -87,6 +87,7 @@
   87,
   88,
   89,
+  90,
   93,
   94,
   97,
@@ -848,6 +849,12 @@
      "surah": 89,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/089_al-fajr_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 90,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/090_al-balad_shorts.mp4",
      "failed": []
     }
    ]
