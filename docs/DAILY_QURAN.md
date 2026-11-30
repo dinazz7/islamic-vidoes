@@ -30,6 +30,10 @@ Background scenery comes from the six pre-rendered loops in `blender/loops/short
    `python3 scripts/bundle_day.py YYYY-MM-DD` writes `exports/downloads/YYYY-MM-DD/*.zip`, each under
    350 MB (a 428 MiB file was refused by the send limit). A video too large on its own is cut, without re-encoding,
    into playable pieces (`..._piece1of3.mp4`); tell the owner when that happens.
+   Simpler: `python3 scripts/library.py` puts every exported surah in `exports/downloads/library/` as
+   plain .mp4 files (hard links, or lossless pieces for videos over 350 MB) and prints the paths to send.
+   **Never delete a file after sending it**: the app fetches a sent file from this workspace when the
+   owner opens it, so a deleted file leaves a broken card (on 2026-11-30 only 10 of 112 videos still opened).
    Never upload or publish anywhere.
 6. Commit the updated state (`research/verification/`) and push, so the next day continues
    where this one stopped.
