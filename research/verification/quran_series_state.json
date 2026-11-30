@@ -58,6 +58,7 @@
   58,
   59,
   60,
+  61,
   67,
   76,
   78,
@@ -646,6 +647,12 @@
      "surah": 60,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/060_al-mumtahana_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 61,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/061_as-saff_shorts.mp4",
      "failed": []
     }
    ]
