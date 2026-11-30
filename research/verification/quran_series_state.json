@@ -104,9 +104,11 @@
   104,
   105,
   106,
+  107,
   108,
   109,
   110,
+  111,
   112,
   113,
   114
@@ -965,7 +967,21 @@
     107,
     111
    ],
-   "status": "approved"
+   "status": "produced",
+   "results": [
+    {
+     "surah": 107,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b10/107_al-maa-un_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 111,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b10/111_al-masad_shorts.mp4",
+     "failed": []
+    }
+   ]
   }
  },
  "needs_review": {
