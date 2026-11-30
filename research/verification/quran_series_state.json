@@ -71,6 +71,7 @@
   71,
   72,
   73,
+  74,
   76,
   78,
   87,
@@ -747,6 +748,12 @@
      "surah": 73,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/073_al-muzzammil_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 74,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/074_al-muddaththir_shorts.mp4",
      "failed": []
     }
    ]
