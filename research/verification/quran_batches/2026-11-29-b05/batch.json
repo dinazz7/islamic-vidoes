@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b05",
+ "surahs": [
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  57
+ ],
+ "items": [
+  {
+   "surah": 46,
+   "name_en": "Al-Ahqaf",
+   "name_ar": "سُورَةُ الأَحۡقَافِ",
+   "ayahs": 35,
+   "minutes": 15.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "51985065fd692cc9"
+  },
+  {
+   "surah": 47,
+   "name_en": "Muhammad",
+   "name_ar": "سُورَةُ مُحَمَّدٍ",
+   "ayahs": 38,
+   "minutes": 12.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "6628c29877c87537"
+  },
+  {
+   "surah": 48,
+   "name_en": "Al-Fath",
+   "name_ar": "سُورَةُ الفَتۡحِ",
+   "ayahs": 29,
+   "minutes": 11.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 3,
+   "hash": "6cef8642dcfb9992"
+  },
+  {
+   "surah": 49,
+   "name_en": "Al-Hujuraat",
+   "name_ar": "سُورَةُ الحُجُرَاتِ",
+   "ayahs": 18,
+   "minutes": 8.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "a560435f56646f0d"
+  },
+  {
+   "surah": 50,
+   "name_en": "Qaaf",
+   "name_ar": "سُورَةُ قٓ",
+   "ayahs": 45,
+   "minutes": 9.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 9,
+   "hash": "f79701ebffe79b37"
+  },
+  {
+   "surah": 51,
+   "name_en": "Adh-Dhaariyat",
+   "name_ar": "سُورَةُ الذَّارِيَاتِ",
+   "ayahs": 60,
+   "minutes": 9.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 5,
+   "hash": "93abf70646a6bb62"
+  },
+  {
+   "surah": 52,
+   "name_en": "At-Tur",
+   "name_ar": "سُورَةُ الطُّورِ",
+   "ayahs": 49,
+   "minutes": 8.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "e5d93a9dc6db13fe"
+  },
+  {
+   "surah": 53,
+   "name_en": "An-Najm",
+   "name_ar": "سُورَةُ النَّجۡمِ",
+   "ayahs": 62,
+   "minutes": 7.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 6,
+   "hash": "fd46d39a8b3d62fe"
+  },
+  {
+   "surah": 54,
+   "name_en": "Al-Qamar",
+   "name_ar": "سُورَةُ القَمَرِ",
+   "ayahs": 55,
+   "minutes": 8.1,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "814ca3f0aa5d5f2e"
+  },
+  {
+   "surah": 57,
+   "name_en": "Al-Hadid",
+   "name_ar": "سُورَةُ الحَدِيدِ",
+   "ayahs": 29,
+   "minutes": 13.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "92644eb4f3b99ca9"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 03:10:24",
+ "prepared_at": "2026-11-30 03:10:24"
+}

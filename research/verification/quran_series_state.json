@@ -42,6 +42,7 @@
   42,
   43,
   44,
+  45,
   55,
   56,
   67,
@@ -460,7 +461,7 @@
     44,
     45
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 35,
@@ -469,15 +470,15 @@
      "failed": []
     },
     {
-     "surah": 38,
-     "passed": true,
-     "file": "exports/shorts/quran/2026-11-29-b04/038_saad_shorts.mp4",
-     "failed": []
-    },
-    {
      "surah": 37,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/037_as-saaffaat_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 38,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/038_saad_shorts.mp4",
      "failed": []
     },
     {
@@ -515,8 +516,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/044_ad-dukhaan_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 45,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/045_al-jaathiya_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b05": {
+   "surahs": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    57
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {
