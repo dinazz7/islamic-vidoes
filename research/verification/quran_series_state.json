@@ -62,6 +62,7 @@
   62,
   63,
   64,
+  65,
   67,
   76,
   78,
@@ -674,6 +675,12 @@
      "surah": 64,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/064_at-taghaabun_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 65,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/065_at-talaaq_shorts.mp4",
      "failed": []
     }
    ]
