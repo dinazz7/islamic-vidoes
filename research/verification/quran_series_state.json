@@ -69,6 +69,7 @@
   69,
   70,
   71,
+  72,
   76,
   78,
   87,
@@ -733,6 +734,12 @@
      "surah": 71,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/071_nooh_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 72,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/072_al-jinn_shorts.mp4",
      "failed": []
     }
    ]
