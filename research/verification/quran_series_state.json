@@ -79,6 +79,7 @@
   79,
   80,
   81,
+  82,
   87,
   88,
   93,
@@ -806,6 +807,12 @@
      "surah": 81,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/081_at-takwir_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 82,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/082_al-infitaar_shorts.mp4",
      "failed": []
     }
    ]
