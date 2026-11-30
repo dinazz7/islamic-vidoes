@@ -50,6 +50,7 @@
   50,
   51,
   52,
+  53,
   55,
   56,
   67,
@@ -587,6 +588,12 @@
      "surah": 52,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b05/052_at-tur_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 53,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b05/053_an-najm_shorts.mp4",
      "failed": []
     }
    ]
