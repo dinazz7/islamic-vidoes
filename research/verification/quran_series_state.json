@@ -34,6 +34,7 @@
   34,
   35,
   36,
+  38,
   55,
   56,
   67,
@@ -458,6 +459,12 @@
      "surah": 35,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/035_faatir_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 38,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/038_saad_shorts.mp4",
      "failed": []
     }
    ]
