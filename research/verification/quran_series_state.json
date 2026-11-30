@@ -83,6 +83,7 @@
   83,
   84,
   85,
+  86,
   87,
   88,
   93,
@@ -834,6 +835,12 @@
      "surah": 85,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/085_al-burooj_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 86,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/086_at-taariq_shorts.mp4",
      "failed": []
     }
    ]
