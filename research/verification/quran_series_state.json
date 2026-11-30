@@ -81,6 +81,7 @@
   81,
   82,
   83,
+  84,
   87,
   88,
   93,
@@ -820,6 +821,12 @@
      "surah": 83,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/083_al-mutaffifin_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 84,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/084_al-inshiqaaq_shorts.mp4",
      "failed": []
     }
    ]
