@@ -41,6 +41,7 @@
   41,
   42,
   43,
+  44,
   55,
   56,
   67,
@@ -507,6 +508,12 @@
      "surah": 43,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/043_az-zukhruf_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 44,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/044_ad-dukhaan_shorts.mp4",
      "failed": []
     }
    ]
