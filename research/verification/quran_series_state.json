@@ -39,6 +39,7 @@
   39,
   40,
   41,
+  42,
   55,
   56,
   67,
@@ -493,6 +494,12 @@
      "surah": 41,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/041_fussilat_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 42,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/042_ash-shura_shorts.mp4",
      "failed": []
     }
    ]
