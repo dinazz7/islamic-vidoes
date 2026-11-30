@@ -77,6 +77,7 @@
   77,
   78,
   79,
+  80,
   87,
   88,
   93,
@@ -721,7 +722,7 @@
     79,
     80
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 69,
@@ -776,8 +777,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/079_an-naazi-aat_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 80,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/080_abasa_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b08": {
+   "surahs": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    89,
+    90,
+    91,
+    92
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {

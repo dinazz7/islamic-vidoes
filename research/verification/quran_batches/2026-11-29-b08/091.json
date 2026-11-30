@@ -1,0 +1,519 @@
+{
+ "surah": 91,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Ash-Shams",
+ "name_ar": "سُورَةُ الشَّمۡسِ",
+ "meaning_en": "The Sun",
+ "ayah_count": 15,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/091.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/91.mp3",
+ "audio_duration": 73.090612,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "وَٱلشَّمْسِ وَضُحَىٰهَا",
+   "english": "By the sun and its brightness",
+   "words": [
+    "وَٱلشَّمْسِ",
+    "وَضُحَىٰهَا"
+   ],
+   "from": 0.0,
+   "to": 3.11,
+   "segments": [
+    [
+     1,
+     0,
+     1070
+    ],
+    [
+     2,
+     1070,
+     2575
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَٱلْقَمَرِ إِذَا تَلَىٰهَا",
+   "english": "And [by] the moon when it follows it",
+   "words": [
+    "وَٱلْقَمَرِ",
+    "إِذَا",
+    "تَلَىٰهَا"
+   ],
+   "from": 3.11,
+   "to": 6.61,
+   "segments": [
+    [
+     1,
+     2575,
+     3625
+    ],
+    [
+     2,
+     3625,
+     4205
+    ],
+    [
+     3,
+     4205,
+     5670
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "وَٱلنَّهَارِ إِذَا جَلَّىٰهَا",
+   "english": "And [by] the day when it displays it",
+   "words": [
+    "وَٱلنَّهَارِ",
+    "إِذَا",
+    "جَلَّىٰهَا"
+   ],
+   "from": 6.61,
+   "to": 11.36,
+   "segments": [
+    [
+     1,
+     6205,
+     8445
+    ],
+    [
+     2,
+     8445,
+     9075
+    ],
+    [
+     3,
+     9075,
+     10550
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "وَٱلَّيْلِ إِذَا يَغْشَىٰهَا",
+   "english": "And [by] the night when it covers it",
+   "words": [
+    "وَٱلَّيْلِ",
+    "إِذَا",
+    "يَغْشَىٰهَا"
+   ],
+   "from": 11.36,
+   "to": 15.04,
+   "segments": [
+    [
+     1,
+     10945,
+     12075
+    ],
+    [
+     2,
+     12075,
+     12695
+    ],
+    [
+     3,
+     12695,
+     14260
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "وَٱلسَّمَآءِ وَمَا بَنَىٰهَا",
+   "english": "And [by] the sky and He who constructed it",
+   "words": [
+    "وَٱلسَّمَآءِ",
+    "وَمَا",
+    "بَنَىٰهَا"
+   ],
+   "from": 15.04,
+   "to": 20.03,
+   "segments": [
+    [
+     1,
+     14675,
+     17345
+    ],
+    [
+     2,
+     17345,
+     18015
+    ],
+    [
+     3,
+     18015,
+     19250
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "وَٱلْأَرْضِ وَمَا طَحَىٰهَا",
+   "english": "And [by] the earth and He who spread it",
+   "words": [
+    "وَٱلْأَرْضِ",
+    "وَمَا",
+    "طَحَىٰهَا"
+   ],
+   "from": 20.03,
+   "to": 23.37,
+   "segments": [
+    [
+     1,
+     19615,
+     20695
+    ],
+    [
+     2,
+     20695,
+     21265
+    ],
+    [
+     3,
+     21265,
+     22550
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "وَنَفْسٍۢ وَمَا سَوَّىٰهَا",
+   "english": "And [by] the soul and He who proportioned it",
+   "words": [
+    "وَنَفْسٍۢ",
+    "وَمَا",
+    "سَوَّىٰهَا"
+   ],
+   "from": 23.37,
+   "to": 27.71,
+   "segments": [
+    [
+     1,
+     22965,
+     24715
+    ],
+    [
+     2,
+     24715,
+     25225
+    ],
+    [
+     3,
+     25225,
+     26800
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا",
+   "english": "And inspired it [with discernment of] its wickedness and its righteousness,",
+   "words": [
+    "فَأَلْهَمَهَا",
+    "فُجُورَهَا",
+    "وَتَقْوَىٰهَا"
+   ],
+   "from": 27.71,
+   "to": 32.88,
+   "segments": [
+    [
+     1,
+     27205,
+     28665
+    ],
+    [
+     2,
+     28665,
+     29945
+    ],
+    [
+     3,
+     29945,
+     31780
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "arabic": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+   "english": "He has succeeded who purifies it,",
+   "words": [
+    "قَدْ",
+    "أَفْلَحَ",
+    "مَن",
+    "زَكَّىٰهَا"
+   ],
+   "from": 32.88,
+   "to": 37.01,
+   "segments": [
+    [
+     1,
+     32285,
+     32685
+    ],
+    [
+     2,
+     32685,
+     33565
+    ],
+    [
+     3,
+     33565,
+     34505
+    ],
+    [
+     4,
+     34505,
+     35990
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "arabic": "وَقَدْ خَابَ مَن دَسَّىٰهَا",
+   "english": "And he has failed who instills it [with corruption].",
+   "words": [
+    "وَقَدْ",
+    "خَابَ",
+    "مَن",
+    "دَسَّىٰهَا"
+   ],
+   "from": 37.01,
+   "to": 41.35,
+   "segments": [
+    [
+     1,
+     36585,
+     37125
+    ],
+    [
+     2,
+     37125,
+     37875
+    ],
+    [
+     3,
+     37875,
+     38915
+    ],
+    [
+     4,
+     38915,
+     40420
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "arabic": "كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ",
+   "english": "Thamud denied [their prophet] by reason of their transgression,",
+   "words": [
+    "كَذَّبَتْ",
+    "ثَمُودُ",
+    "بِطَغْوَىٰهَآ"
+   ],
+   "from": 41.35,
+   "to": 45.4,
+   "segments": [
+    [
+     1,
+     40845,
+     41895
+    ],
+    [
+     2,
+     41895,
+     42765
+    ],
+    [
+     3,
+     42765,
+     44430
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "arabic": "إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا",
+   "english": "When the most wretched of them was sent forth.",
+   "words": [
+    "إِذِ",
+    "ٱنۢبَعَثَ",
+    "أَشْقَىٰهَا"
+   ],
+   "from": 45.4,
+   "to": 49.21,
+   "segments": [
+    [
+     1,
+     44935,
+     45435
+    ],
+    [
+     2,
+     45435,
+     46905
+    ],
+    [
+     3,
+     46905,
+     48300
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "arabic": "فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَٰهَا",
+   "english": "And the messenger of Allah [Salih] said to them, \"[Do not harm] the she-camel of Allah or [prevent her from] her drink.\"",
+   "words": [
+    "فَقَالَ",
+    "لَهُمْ",
+    "رَسُولُ",
+    "ٱللَّهِ",
+    "نَاقَةَ",
+    "ٱللَّهِ",
+    "وَسُقْيَـٰهَا"
+   ],
+   "from": 49.21,
+   "to": 56.5,
+   "segments": [
+    [
+     1,
+     48765,
+     49625
+    ],
+    [
+     2,
+     49625,
+     50185
+    ],
+    [
+     3,
+     50185,
+     51105
+    ],
+    [
+     4,
+     51105,
+     52035
+    ],
+    [
+     5,
+     52035,
+     52835
+    ],
+    [
+     6,
+     52835,
+     53795
+    ],
+    [
+     7,
+     53795,
+     55510
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "arabic": "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا",
+   "english": "But they denied him and hamstrung her. So their Lord brought down upon them destruction for their sin and made it equal [upon all of them].",
+   "words": [
+    "فَكَذَّبُوهُ",
+    "فَعَقَرُوهَا",
+    "فَدَمْدَمَ",
+    "عَلَيْهِمْ",
+    "رَبُّهُم",
+    "بِذَنۢبِهِمْ",
+    "فَسَوَّىٰهَا"
+   ],
+   "from": 56.5,
+   "to": 67.45,
+   "segments": [
+    [
+     1,
+     55955,
+     57435
+    ],
+    [
+     2,
+     57435,
+     58935
+    ],
+    [
+     3,
+     58935,
+     60035
+    ],
+    [
+     4,
+     60035,
+     61035
+    ],
+    [
+     5,
+     61035,
+     62745
+    ],
+    [
+     6,
+     62745,
+     64635
+    ],
+    [
+     7,
+     64635,
+     66510
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "arabic": "وَلَا يَخَافُ عُقْبَٰهَا",
+   "english": "And He does not fear the consequence thereof.",
+   "words": [
+    "وَلَا",
+    "يَخَافُ",
+    "عُقْبَـٰهَا"
+   ],
+   "from": 67.45,
+   "to": 73.09,
+   "segments": [
+    [
+     1,
+     67055,
+     67575
+    ],
+    [
+     2,
+     67575,
+     68795
+    ],
+    [
+     3,
+     68795,
+     72420
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 4,
+   "similarity": 0.85,
+   "displayed": "And [by] the night when it covers it",
+   "other_edition": "And [by] the night when it covers [i.e., conceals] it"
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/91/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=91",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=91",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/91.mp3"
+ ]
+}

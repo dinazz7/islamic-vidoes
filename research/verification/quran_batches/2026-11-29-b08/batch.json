@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b08",
+ "surahs": [
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  89,
+  90,
+  91,
+  92
+ ],
+ "items": [
+  {
+   "surah": 81,
+   "name_en": "At-Takwir",
+   "name_ar": "سُورَةُ التَّكۡوِيرِ",
+   "ayahs": 29,
+   "minutes": 2.1,
+   "passed": true,
+   "errors": [],
+   "warnings": 7,
+   "hash": "6a0bbd582c81c569"
+  },
+  {
+   "surah": 82,
+   "name_en": "Al-Infitaar",
+   "name_ar": "سُورَةُ الانفِطَارِ",
+   "ayahs": 19,
+   "minutes": 2.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "5bbad1dc3e214208"
+  },
+  {
+   "surah": 83,
+   "name_en": "Al-Mutaffifin",
+   "name_ar": "سُورَةُ المُطَفِّفِينَ",
+   "ayahs": 36,
+   "minutes": 4.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "d7bd55166c3040f2"
+  },
+  {
+   "surah": 84,
+   "name_en": "Al-Inshiqaaq",
+   "name_ar": "سُورَةُ الانشِقَاقِ",
+   "ayahs": 25,
+   "minutes": 2.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 3,
+   "hash": "bdeae807d81b4a91"
+  },
+  {
+   "surah": 85,
+   "name_en": "Al-Burooj",
+   "name_ar": "سُورَةُ البُرُوجِ",
+   "ayahs": 22,
+   "minutes": 3.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "90edc971dbbfc7e6"
+  },
+  {
+   "surah": 86,
+   "name_en": "At-Taariq",
+   "name_ar": "سُورَةُ الطَّارِقِ",
+   "ayahs": 17,
+   "minutes": 1.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 5,
+   "hash": "a060b4c7b6ac8b17"
+  },
+  {
+   "surah": 89,
+   "name_en": "Al-Fajr",
+   "name_ar": "سُورَةُ الفَجۡرِ",
+   "ayahs": 30,
+   "minutes": 3.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "e394ef7d414157df"
+  },
+  {
+   "surah": 90,
+   "name_en": "Al-Balad",
+   "name_ar": "سُورَةُ البَلَدِ",
+   "ayahs": 20,
+   "minutes": 1.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "0a13ac3ae6b16b91"
+  },
+  {
+   "surah": 91,
+   "name_en": "Ash-Shams",
+   "name_ar": "سُورَةُ الشَّمۡسِ",
+   "ayahs": 15,
+   "minutes": 1.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "d51c960da59333e6"
+  },
+  {
+   "surah": 92,
+   "name_en": "Al-Lail",
+   "name_ar": "سُورَةُ اللَّيۡلِ",
+   "ayahs": 21,
+   "minutes": 1.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "79f9c22824992616"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 06:21:53",
+ "prepared_at": "2026-11-30 06:21:53"
+}

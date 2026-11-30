@@ -1,0 +1,607 @@
+{
+ "surah": 86,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "At-Taariq",
+ "name_ar": "سُورَةُ الطَّارِقِ",
+ "meaning_en": "The Morning Star",
+ "ayah_count": 17,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/086.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/86.mp3",
+ "audio_duration": 88.032653,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "وَٱلسَّمَآءِ وَٱلطَّارِقِ",
+   "english": "By the sky and the night comer -",
+   "words": [
+    "وَٱلسَّمَآءِ",
+    "وَٱلطَّارِقِ"
+   ],
+   "from": 0.0,
+   "to": 5.25,
+   "segments": [
+    [
+     1,
+     0,
+     3260
+    ],
+    [
+     2,
+     3260,
+     5165
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ",
+   "english": "And what can make you know what is the night comer?",
+   "words": [
+    "وَمَآ",
+    "أَدْرَىٰكَ",
+    "مَا",
+    "ٱلطَّارِقُ"
+   ],
+   "from": 5.25,
+   "to": 10.34,
+   "segments": [
+    [
+     1,
+     5165,
+     7325
+    ],
+    [
+     2,
+     7325,
+     8405
+    ],
+    [
+     3,
+     8405,
+     8515
+    ],
+    [
+     4,
+     8515,
+     10190
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "ٱلنَّجْمُ ٱلثَّاقِبُ",
+   "english": "It is the piercing star -",
+   "words": [
+    "ٱلنَّجْمُ",
+    "ٱلثَّاقِبُ"
+   ],
+   "from": 10.34,
+   "to": 14.02,
+   "segments": [
+    [
+     1,
+     10275,
+     12235
+    ],
+    [
+     2,
+     12235,
+     13850
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "إِن كُلُّ نَفْسٍۢ لَّمَّا عَلَيْهَا حَافِظٌۭ",
+   "english": "There is no soul but that it has over it a protector.",
+   "words": [
+    "إِن",
+    "كُلُّ",
+    "نَفْسٍۢ",
+    "لَّمَّا",
+    "عَلَيْهَا",
+    "حَافِظٌۭ"
+   ],
+   "from": 14.02,
+   "to": 21.02,
+   "segments": [
+    [
+     1,
+     13915,
+     14815
+    ],
+    [
+     2,
+     14815,
+     15645
+    ],
+    [
+     3,
+     15645,
+     16395
+    ],
+    [
+     4,
+     16395,
+     18265
+    ],
+    [
+     5,
+     18265,
+     19345
+    ],
+    [
+     6,
+     19345,
+     20790
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "فَلْيَنظُرِ ٱلْإِنسَٰنُ مِمَّ خُلِقَ",
+   "english": "So let man observe from what he was created.",
+   "words": [
+    "فَلْيَنظُرِ",
+    "ٱلْإِنسَـٰنُ",
+    "مِمَّ",
+    "خُلِقَ"
+   ],
+   "from": 21.02,
+   "to": 27.99,
+   "segments": [
+    [
+     1,
+     20895,
+     23035
+    ],
+    [
+     2,
+     23035,
+     25055
+    ],
+    [
+     3,
+     25055,
+     26575
+    ],
+    [
+     4,
+     26575,
+     27800
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "خُلِقَ مِن مَّآءٍۢ دَافِقٍۢ",
+   "english": "He was created from a fluid, ejected,",
+   "words": [
+    "خُلِقَ",
+    "مِن",
+    "مَّآءٍۢ",
+    "دَافِقٍۢ"
+   ],
+   "from": 27.99,
+   "to": 34.18,
+   "segments": [
+    [
+     1,
+     27915,
+     28625
+    ],
+    [
+     2,
+     28625,
+     28895
+    ],
+    [
+     3,
+     28895,
+     32735
+    ],
+    [
+     4,
+     32735,
+     33960
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ",
+   "english": "Emerging from between the backbone and the ribs.",
+   "words": [
+    "يَخْرُجُ",
+    "مِنۢ",
+    "بَيْنِ",
+    "ٱلصُّلْبِ",
+    "وَٱلتَّرَآئِبِ"
+   ],
+   "from": 34.18,
+   "to": 41.6,
+   "segments": [
+    [
+     1,
+     34035,
+     34945
+    ],
+    [
+     2,
+     34945,
+     36025
+    ],
+    [
+     3,
+     36025,
+     36705
+    ],
+    [
+     4,
+     36705,
+     37605
+    ],
+    [
+     5,
+     37605,
+     41400
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "إِنَّهُۥ عَلَىٰ رَجْعِهِۦ لَقَادِرٌۭ",
+   "english": "Indeed, Allah, to return him [to life], is Able.",
+   "words": [
+    "إِنَّهُۥ",
+    "عَلَىٰ",
+    "رَجْعِهِۦ",
+    "لَقَادِرٌۭ"
+   ],
+   "from": 41.6,
+   "to": 46.93,
+   "segments": [
+    [
+     1,
+     41545,
+     43395
+    ],
+    [
+     2,
+     43395,
+     44135
+    ],
+    [
+     3,
+     44135,
+     45255
+    ],
+    [
+     4,
+     45255,
+     46820
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "arabic": "يَوْمَ تُبْلَى ٱلسَّرَآئِرُ",
+   "english": "The Day when secrets will be put on trial,",
+   "words": [
+    "يَوْمَ",
+    "تُبْلَى",
+    "ٱلسَّرَآئِرُ"
+   ],
+   "from": 46.93,
+   "to": 51.45,
+   "segments": [
+    [
+     1,
+     46875,
+     47435
+    ],
+    [
+     2,
+     47435,
+     48145
+    ],
+    [
+     3,
+     48145,
+     51320
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "arabic": "فَمَا لَهُۥ مِن قُوَّةٍۢ وَلَا نَاصِرٍۢ",
+   "english": "Then man will have no power or any helper.",
+   "words": [
+    "فَمَا",
+    "لَهُۥ",
+    "مِن",
+    "قُوَّةٍۢ",
+    "وَلَا",
+    "نَاصِرٍۢ"
+   ],
+   "from": 51.45,
+   "to": 57.98,
+   "segments": [
+    [
+     1,
+     51375,
+     51965
+    ],
+    [
+     2,
+     51965,
+     52585
+    ],
+    [
+     3,
+     52585,
+     53935
+    ],
+    [
+     4,
+     53935,
+     55675
+    ],
+    [
+     5,
+     55675,
+     56265
+    ],
+    [
+     6,
+     56265,
+     57760
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "arabic": "وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ",
+   "english": "By the sky which returns [rain]",
+   "words": [
+    "وَٱلسَّمَآءِ",
+    "ذَاتِ",
+    "ٱلرَّجْعِ"
+   ],
+   "from": 57.98,
+   "to": 62.79,
+   "segments": [
+    [
+     1,
+     57835,
+     60515
+    ],
+    [
+     2,
+     60515,
+     61135
+    ],
+    [
+     3,
+     61135,
+     62560
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "arabic": "وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ",
+   "english": "And [by] the earth which cracks open,",
+   "words": [
+    "وَٱلْأَرْضِ",
+    "ذَاتِ",
+    "ٱلصَّدْعِ"
+   ],
+   "from": 62.79,
+   "to": 65.92,
+   "segments": [
+    [
+     1,
+     62705,
+     63835
+    ],
+    [
+     2,
+     63835,
+     64435
+    ],
+    [
+     3,
+     64435,
+     65790
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "arabic": "إِنَّهُۥ لَقَوْلٌۭ فَصْلٌۭ",
+   "english": "Indeed, the Qur'an is a decisive statement,",
+   "words": [
+    "إِنَّهُۥ",
+    "لَقَوْلٌۭ",
+    "فَصْلٌۭ"
+   ],
+   "from": 65.92,
+   "to": 70.7,
+   "segments": [
+    [
+     1,
+     65865,
+     67685
+    ],
+    [
+     2,
+     67685,
+     69585
+    ],
+    [
+     3,
+     69585,
+     70520
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "arabic": "وَمَا هُوَ بِٱلْهَزْلِ",
+   "english": "And it is not amusement.",
+   "words": [
+    "وَمَا",
+    "هُوَ",
+    "بِٱلْهَزْلِ"
+   ],
+   "from": 70.7,
+   "to": 73.26,
+   "segments": [
+    [
+     1,
+     70575,
+     71245
+    ],
+    [
+     2,
+     71245,
+     71655
+    ],
+    [
+     3,
+     71655,
+     72760
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "arabic": "إِنَّهُمْ يَكِيدُونَ كَيْدًۭا",
+   "english": "Indeed, they are planning a plan,",
+   "words": [
+    "إِنَّهُمْ",
+    "يَكِيدُونَ",
+    "كَيْدًۭا"
+   ],
+   "from": 73.26,
+   "to": 78.01,
+   "segments": [
+    [
+     1,
+     72885,
+     74735
+    ],
+    [
+     2,
+     74735,
+     76115
+    ],
+    [
+     3,
+     76115,
+     77140
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "arabic": "وَأَكِيدُ كَيْدًۭا",
+   "english": "But I am planning a plan.",
+   "words": [
+    "وَأَكِيدُ",
+    "كَيْدًۭا"
+   ],
+   "from": 78.01,
+   "to": 80.78,
+   "segments": [
+    [
+     1,
+     77505,
+     78675
+    ],
+    [
+     2,
+     78675,
+     79740
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "arabic": "فَمَهِّلِ ٱلْكَٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا",
+   "english": "So allow time for the disbelievers. Leave them awhile.",
+   "words": [
+    "فَمَهِّلِ",
+    "ٱلْكَـٰفِرِينَ",
+    "أَمْهِلْهُمْ",
+    "رُوَيْدًۢا"
+   ],
+   "from": 80.78,
+   "to": 88.02,
+   "segments": [
+    [
+     1,
+     80245,
+     81315
+    ],
+    [
+     2,
+     81315,
+     82965
+    ],
+    [
+     3,
+     82965,
+     84455
+    ],
+    [
+     4,
+     84455,
+     87120
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 8,
+   "similarity": 0.933,
+   "displayed": "Indeed, Allah, to return him [to life], is Able.",
+   "other_edition": "Indeed, He [i.e., Allāh], to return him [to life], is Able."
+  },
+  {
+   "ayah": 10,
+   "similarity": 0.932,
+   "displayed": "Then man will have no power or any helper.",
+   "other_edition": "Then he [i.e., man] will have no power or any helper."
+  },
+  {
+   "ayah": 11,
+   "similarity": 0.786,
+   "displayed": "By the sky which returns [rain]",
+   "other_edition": "By the sky which sends back"
+  },
+  {
+   "ayah": 12,
+   "similarity": 0.794,
+   "displayed": "And [by] the earth which cracks open,",
+   "other_edition": "And [by] the earth which splits,"
+  },
+  {
+   "ayah": 13,
+   "similarity": 0.93,
+   "displayed": "Indeed, the Qur'an is a decisive statement,",
+   "other_edition": "Indeed, it [i.e., the Qur’ān] is a decisive statement,"
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/86/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=86",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=86",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/86.mp3"
+ ]
+}
