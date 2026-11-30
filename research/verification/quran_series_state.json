@@ -55,6 +55,7 @@
   55,
   56,
   57,
+  58,
   67,
   76,
   78,
@@ -625,7 +626,15 @@
     66,
     68
    ],
-   "status": "approved"
+   "status": "approved",
+   "results": [
+    {
+     "surah": 58,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/058_al-mujaadila_shorts.mp4",
+     "failed": []
+    }
+   ]
   }
  },
  "needs_review": {
