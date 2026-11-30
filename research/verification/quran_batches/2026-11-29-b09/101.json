@@ -1,0 +1,360 @@
+{
+ "surah": 101,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Qaari'a",
+ "name_ar": "سُورَةُ القَارِعَةِ",
+ "meaning_en": "The Calamity",
+ "ayah_count": 11,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/101.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/101.mp3",
+ "audio_duration": 53.263673,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "ٱلْقَارِعَةُ",
+   "english": "The Striking Calamity -",
+   "words": [
+    "ٱلْقَارِعَةُ"
+   ],
+   "from": 0.0,
+   "to": 2.32,
+   "segments": [
+    [
+     1,
+     0,
+     2245
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "مَا ٱلْقَارِعَةُ",
+   "english": "What is the Striking Calamity?",
+   "words": [
+    "مَا",
+    "ٱلْقَارِعَةُ"
+   ],
+   "from": 2.32,
+   "to": 4.62,
+   "segments": [
+    [
+     1,
+     2235,
+     2475
+    ],
+    [
+     2,
+     2475,
+     4450
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+   "english": "And what can make you know what is the Striking Calamity?",
+   "words": [
+    "وَمَآ",
+    "أَدْرَىٰكَ",
+    "مَا",
+    "ٱلْقَارِعَةُ"
+   ],
+   "from": 4.62,
+   "to": 10.21,
+   "segments": [
+    [
+     1,
+     4535,
+     6724
+    ],
+    [
+     2,
+     6725,
+     8175
+    ],
+    [
+     3,
+     8175,
+     8295
+    ],
+    [
+     4,
+     8295,
+     10000
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+   "english": "It is the Day when people will be like moths, dispersed,",
+   "words": [
+    "يَوْمَ",
+    "يَكُونُ",
+    "ٱلنَّاسُ",
+    "كَٱلْفَرَاشِ",
+    "ٱلْمَبْثُوثِ"
+   ],
+   "from": 10.21,
+   "to": 17.99,
+   "segments": [
+    [
+     1,
+     10085,
+     10765
+    ],
+    [
+     2,
+     10765,
+     11665
+    ],
+    [
+     3,
+     11665,
+     13235
+    ],
+    [
+     4,
+     13235,
+     14555
+    ],
+    [
+     5,
+     14555,
+     17440
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+   "english": "And the mountains will be like wool, fluffed up.",
+   "words": [
+    "وَتَكُونُ",
+    "ٱلْجِبَالُ",
+    "كَٱلْعِهْنِ",
+    "ٱلْمَنفُوشِ"
+   ],
+   "from": 17.99,
+   "to": 25.59,
+   "segments": [
+    [
+     1,
+     17555,
+     18675
+    ],
+    [
+     2,
+     18675,
+     19825
+    ],
+    [
+     3,
+     19825,
+     20915
+    ],
+    [
+     4,
+     20915,
+     25090
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+   "english": "Then as for one whose scales are heavy [with good deeds],",
+   "words": [
+    "فَأَمَّا",
+    "مَن",
+    "ثَقُلَتْ",
+    "مَوَٰزِينُهُۥ"
+   ],
+   "from": 25.59,
+   "to": 31.31,
+   "segments": [
+    [
+     1,
+     25525,
+     27525
+    ],
+    [
+     2,
+     27525,
+     28495
+    ],
+    [
+     3,
+     28495,
+     29425
+    ],
+    [
+     4,
+     29425,
+     31180
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ",
+   "english": "He will be in a pleasant life.",
+   "words": [
+    "فَهُوَ",
+    "فِى",
+    "عِيشَةٍۢ",
+    "رَّاضِيَةٍۢ"
+   ],
+   "from": 31.31,
+   "to": 35.18,
+   "segments": [
+    [
+     1,
+     31245,
+     31855
+    ],
+    [
+     2,
+     31855,
+     32405
+    ],
+    [
+     3,
+     32405,
+     33485
+    ],
+    [
+     4,
+     33485,
+     35030
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+   "english": "But as for one whose scales are light,",
+   "words": [
+    "وَأَمَّا",
+    "مَنْ",
+    "خَفَّتْ",
+    "مَوَٰزِينُهُۥ"
+   ],
+   "from": 35.18,
+   "to": 40.25,
+   "segments": [
+    [
+     1,
+     35095,
+     36995
+    ],
+    [
+     2,
+     36995,
+     37365
+    ],
+    [
+     3,
+     37365,
+     38255
+    ],
+    [
+     4,
+     38255,
+     40040
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "arabic": "فَأُمُّهُۥ هَاوِيَةٌۭ",
+   "english": "His refuge will be an abyss.",
+   "words": [
+    "فَأُمُّهُۥ",
+    "هَاوِيَةٌۭ"
+   ],
+   "from": 40.25,
+   "to": 43.72,
+   "segments": [
+    [
+     1,
+     40125,
+     42055
+    ],
+    [
+     2,
+     42055,
+     43460
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+   "english": "And what can make you know what that is?",
+   "words": [
+    "وَمَآ",
+    "أَدْرَىٰكَ",
+    "مَا",
+    "هِيَهْ"
+   ],
+   "from": 43.72,
+   "to": 48.21,
+   "segments": [
+    [
+     1,
+     43575,
+     45575
+    ],
+    [
+     2,
+     45575,
+     46635
+    ],
+    [
+     3,
+     46635,
+     47055
+    ],
+    [
+     4,
+     47055,
+     47990
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "arabic": "نَارٌ حَامِيَةٌۢ",
+   "english": "It is a Fire, intensely hot.",
+   "words": [
+    "نَارٌ",
+    "حَامِيَةٌۢ"
+   ],
+   "from": 48.21,
+   "to": 53.25,
+   "segments": [
+    [
+     1,
+     48135,
+     50635
+    ],
+    [
+     2,
+     50635,
+     52570
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/101/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=101",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=101",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/101.mp3"
+ ]
+}

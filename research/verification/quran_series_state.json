@@ -89,6 +89,7 @@
   89,
   90,
   91,
+  92,
   93,
   94,
   97,
@@ -808,7 +809,7 @@
     91,
     92
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 81,
@@ -863,8 +864,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/091_ash-shams_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 92,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/092_al-lail_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b09": {
+   "surahs": [
+    95,
+    96,
+    98,
+    99,
+    100,
+    101,
+    102,
+    104,
+    105,
+    106
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {

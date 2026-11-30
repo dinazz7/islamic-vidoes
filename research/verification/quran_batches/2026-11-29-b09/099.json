@@ -1,0 +1,334 @@
+{
+ "surah": 99,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Az-Zalzala",
+ "name_ar": "سُورَةُ الزَّلۡزَلَةِ",
+ "meaning_en": "The Earthquake",
+ "ayah_count": 8,
+ "revelation": "Medinan",
+ "audio": "audio/recitation/qdc_afasy/099.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/99.mp3",
+ "audio_duration": 49.92,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+   "english": "When the earth is shaken with its [final] earthquake",
+   "words": [
+    "إِذَا",
+    "زُلْزِلَتِ",
+    "ٱلْأَرْضُ",
+    "زِلْزَالَهَا"
+   ],
+   "from": 0.0,
+   "to": 4.78,
+   "segments": [
+    [
+     1,
+     0,
+     690
+    ],
+    [
+     2,
+     690,
+     1730
+    ],
+    [
+     3,
+     1730,
+     2580
+    ],
+    [
+     4,
+     2580,
+     4295
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+   "english": "And the earth discharges its burdens",
+   "words": [
+    "وَأَخْرَجَتِ",
+    "ٱلْأَرْضُ",
+    "أَثْقَالَهَا"
+   ],
+   "from": 4.78,
+   "to": 9.27,
+   "segments": [
+    [
+     1,
+     4295,
+     5675
+    ],
+    [
+     2,
+     5675,
+     6465
+    ],
+    [
+     3,
+     6465,
+     8160
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+   "english": "And man says, \"What is [wrong] with it?\" -",
+   "words": [
+    "وَقَالَ",
+    "ٱلْإِنسَـٰنُ",
+    "مَا",
+    "لَهَا"
+   ],
+   "from": 9.27,
+   "to": 14.34,
+   "segments": [
+    [
+     1,
+     8645,
+     9575
+    ],
+    [
+     2,
+     9575,
+     11955
+    ],
+    [
+     3,
+     11955,
+     12435
+    ],
+    [
+     4,
+     12435,
+     13140
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "يَوْمَئِذٍۢ تُحَدِّثُ أَخْبَارَهَا",
+   "english": "That Day, it will report its news",
+   "words": [
+    "يَوْمَئِذٍۢ",
+    "تُحَدِّثُ",
+    "أَخْبَارَهَا"
+   ],
+   "from": 14.34,
+   "to": 19.75,
+   "segments": [
+    [
+     1,
+     13765,
+     15945
+    ],
+    [
+     2,
+     15945,
+     16985
+    ],
+    [
+     3,
+     16985,
+     18640
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+   "english": "Because your Lord has commanded it.",
+   "words": [
+    "بِأَنَّ",
+    "رَبَّكَ",
+    "أَوْحَىٰ",
+    "لَهَا"
+   ],
+   "from": 19.75,
+   "to": 24.61,
+   "segments": [
+    [
+     1,
+     19215,
+     20965
+    ],
+    [
+     2,
+     20965,
+     21905
+    ],
+    [
+     3,
+     21905,
+     22775
+    ],
+    [
+     4,
+     22775,
+     23430
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+   "english": "That Day, the people will depart separated [into categories] to be shown [the result of] their deeds.",
+   "words": [
+    "يَوْمَئِذٍۢ",
+    "يَصْدُرُ",
+    "ٱلنَّاسُ",
+    "أَشْتَاتًۭا",
+    "لِّيُرَوْا۟",
+    "أَعْمَـٰلَهُمْ"
+   ],
+   "from": 24.61,
+   "to": 33.28,
+   "segments": [
+    [
+     1,
+     23965,
+     25975
+    ],
+    [
+     2,
+     25975,
+     26795
+    ],
+    [
+     3,
+     26795,
+     28425
+    ],
+    [
+     4,
+     28425,
+     29505
+    ],
+    [
+     5,
+     29505,
+     30525
+    ],
+    [
+     6,
+     30525,
+     32480
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+   "english": "So whoever does an atom's weight of good will see it,",
+   "words": [
+    "فَمَن",
+    "يَعْمَلْ",
+    "مِثْقَالَ",
+    "ذَرَّةٍ",
+    "خَيْرًۭا",
+    "يَرَهُۥ"
+   ],
+   "from": 33.28,
+   "to": 40.39,
+   "segments": [
+    [
+     1,
+     33125,
+     33705
+    ],
+    [
+     2,
+     33705,
+     35265
+    ],
+    [
+     3,
+     35265,
+     36375
+    ],
+    [
+     4,
+     36375,
+     37375
+    ],
+    [
+     5,
+     37375,
+     38175
+    ],
+    [
+     6,
+     38175,
+     40150
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+   "english": "And whoever does an atom's weight of evil will see it.",
+   "words": [
+    "وَمَن",
+    "يَعْمَلْ",
+    "مِثْقَالَ",
+    "ذَرَّةٍۢ",
+    "شَرًّۭا",
+    "يَرَهُۥ"
+   ],
+   "from": 40.39,
+   "to": 49.92,
+   "segments": [
+    [
+     1,
+     40305,
+     40855
+    ],
+    [
+     2,
+     40855,
+     42765
+    ],
+    [
+     3,
+     42765,
+     43945
+    ],
+    [
+     4,
+     43945,
+     45125
+    ],
+    [
+     5,
+     45125,
+     47095
+    ],
+    [
+     6,
+     47095,
+     49620
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 5,
+   "similarity": 0.85,
+   "displayed": "Because your Lord has commanded it.",
+   "other_edition": "Because your Lord has inspired [i.e., commanded] it."
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/99/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=99",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=99",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/99.mp3"
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "surah": 102,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "At-Takaathur",
+ "name_ar": "سُورَةُ التَّكَاثُرِ",
+ "meaning_en": "Competition",
+ "ayah_count": 8,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/102.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/102.mp3",
+ "audio_duration": 52.819592,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+   "english": "Competition in [worldly] increase diverts you",
+   "words": [
+    "أَلْهَىٰكُمُ",
+    "ٱلتَّكَاثُرُ"
+   ],
+   "from": 0.0,
+   "to": 3.42,
+   "segments": [
+    [
+     1,
+     0,
+     1350
+    ],
+    [
+     2,
+     1350,
+     3315
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+   "english": "Until you visit the graveyards.",
+   "words": [
+    "حَتَّىٰ",
+    "زُرْتُمُ",
+    "ٱلْمَقَابِرَ"
+   ],
+   "from": 3.42,
+   "to": 7.44,
+   "segments": [
+    [
+     1,
+     3315,
+     4245
+    ],
+    [
+     2,
+     4245,
+     5115
+    ],
+    [
+     3,
+     5115,
+     7270
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "كَلَّا سَوْفَ تَعْلَمُونَ",
+   "english": "No! You are going to know.",
+   "words": [
+    "كَلَّا",
+    "سَوْفَ",
+    "تَعْلَمُونَ"
+   ],
+   "from": 7.44,
+   "to": 12.82,
+   "segments": [
+    [
+     1,
+     7375,
+     8215
+    ],
+    [
+     2,
+     8215,
+     8945
+    ],
+    [
+     3,
+     8945,
+     12650
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+   "english": "Then no! You are going to know.",
+   "words": [
+    "ثُمَّ",
+    "كَلَّا",
+    "سَوْفَ",
+    "تَعْلَمُونَ"
+   ],
+   "from": 12.82,
+   "to": 19.56,
+   "segments": [
+    [
+     1,
+     12715,
+     14335
+    ],
+    [
+     2,
+     14335,
+     15245
+    ],
+    [
+     3,
+     15245,
+     16035
+    ],
+    [
+     4,
+     16035,
+     19380
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+   "english": "No! If you only knew with knowledge of certainty...",
+   "words": [
+    "كَلَّا",
+    "لَوْ",
+    "تَعْلَمُونَ",
+    "عِلْمَ",
+    "ٱلْيَقِينِ"
+   ],
+   "from": 19.56,
+   "to": 26.14,
+   "segments": [
+    [
+     1,
+     19485,
+     20445
+    ],
+    [
+     2,
+     20445,
+     20755
+    ],
+    [
+     3,
+     20755,
+     22005
+    ],
+    [
+     4,
+     22005,
+     22625
+    ],
+    [
+     5,
+     22625,
+     25990
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+   "english": "You will surely see the Hellfire.",
+   "words": [
+    "لَتَرَوُنَّ",
+    "ٱلْجَحِيمَ"
+   ],
+   "from": 26.14,
+   "to": 32.23,
+   "segments": [
+    [
+     1,
+     26065,
+     28295
+    ],
+    [
+     2,
+     28295,
+     32060
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+   "english": "Then you will surely see it with the eye of certainty.",
+   "words": [
+    "ثُمَّ",
+    "لَتَرَوُنَّهَا",
+    "عَيْنَ",
+    "ٱلْيَقِينِ"
+   ],
+   "from": 32.23,
+   "to": 40.28,
+   "segments": [
+    [
+     1,
+     32135,
+     33235
+    ],
+    [
+     2,
+     33235,
+     36005
+    ],
+    [
+     3,
+     36005,
+     36585
+    ],
+    [
+     4,
+     36585,
+     40130
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+   "english": "Then you will surely be asked that Day about pleasure.",
+   "words": [
+    "ثُمَّ",
+    "لَتُسْـَٔلُنَّ",
+    "يَوْمَئِذٍ",
+    "عَنِ",
+    "ٱلنَّعِيمِ"
+   ],
+   "from": 40.28,
+   "to": 52.82,
+   "segments": [
+    [
+     1,
+     40225,
+     41805
+    ],
+    [
+     2,
+     41805,
+     44064
+    ],
+    [
+     3,
+     44065,
+     45385
+    ],
+    [
+     4,
+     45385,
+     45865
+    ],
+    [
+     5,
+     45865,
+     52100
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/102/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=102",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=102",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/102.mp3"
+ ]
+}

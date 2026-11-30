@@ -1,0 +1,169 @@
+{
+ "surah": 106,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Quraish",
+ "name_ar": "سُورَةُ قُرَيۡشٍ",
+ "meaning_en": "Quraysh",
+ "ayah_count": 4,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/106.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/106.mp3",
+ "audio_duration": 32.992653,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "لِإِيلَٰفِ قُرَيْشٍ",
+   "english": "For the accustomed security of the Quraysh -",
+   "words": [
+    "لِإِيلَـٰفِ",
+    "قُرَيْشٍ"
+   ],
+   "from": 0.0,
+   "to": 4.62,
+   "segments": [
+    [
+     1,
+     0,
+     1290
+    ],
+    [
+     2,
+     1290,
+     4575
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+   "english": "Their accustomed security [in] the caravan of winter and summer -",
+   "words": [
+    "إِۦلَـٰفِهِمْ",
+    "رِحْلَةَ",
+    "ٱلشِّتَآءِ",
+    "وَٱلصَّيْفِ"
+   ],
+   "from": 4.62,
+   "to": 13.48,
+   "segments": [
+    [
+     1,
+     4575,
+     6085
+    ],
+    [
+     2,
+     6085,
+     6865
+    ],
+    [
+     3,
+     6865,
+     9535
+    ],
+    [
+     4,
+     9535,
+     13370
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+   "english": "Let them worship the Lord of this House,",
+   "words": [
+    "فَلْيَعْبُدُوا۟",
+    "رَبَّ",
+    "هَـٰذَا",
+    "ٱلْبَيْتِ"
+   ],
+   "from": 13.48,
+   "to": 19.44,
+   "segments": [
+    [
+     1,
+     13415,
+     14965
+    ],
+    [
+     2,
+     14965,
+     15575
+    ],
+    [
+     3,
+     15575,
+     16185
+    ],
+    [
+     4,
+     16185,
+     18940
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+   "english": "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.",
+   "words": [
+    "ٱلَّذِىٓ",
+    "أَطْعَمَهُم",
+    "مِّن",
+    "جُوعٍۢ",
+    "وَءَامَنَهُم",
+    "مِّنْ",
+    "خَوْفٍۭ"
+   ],
+   "from": 19.44,
+   "to": 33.0,
+   "segments": [
+    [
+     1,
+     19005,
+     21305
+    ],
+    [
+     2,
+     21305,
+     22435
+    ],
+    [
+     3,
+     22435,
+     23585
+    ],
+    [
+     4,
+     23585,
+     26265
+    ],
+    [
+     5,
+     26265,
+     27725
+    ],
+    [
+     6,
+     27725,
+     28945
+    ],
+    [
+     7,
+     28945,
+     31260
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/106/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=106",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=106",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/106.mp3"
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b09",
+ "surahs": [
+  95,
+  96,
+  98,
+  99,
+  100,
+  101,
+  102,
+  104,
+  105,
+  106
+ ],
+ "items": [
+  {
+   "surah": 95,
+   "name_en": "At-Tin",
+   "name_ar": "سُورَةُ التِّينِ",
+   "ayahs": 8,
+   "minutes": 1.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "e15f4d9ef3fd8846"
+  },
+  {
+   "surah": 96,
+   "name_en": "Al-Alaq",
+   "name_ar": "سُورَةُ العَلَقِ",
+   "ayahs": 19,
+   "minutes": 1.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "a773e67e531063a9"
+  },
+  {
+   "surah": 98,
+   "name_en": "Al-Bayyina",
+   "name_ar": "سُورَةُ البَيِّنَةِ",
+   "ayahs": 8,
+   "minutes": 1.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "49bf716d3f7b17fb"
+  },
+  {
+   "surah": 99,
+   "name_en": "Az-Zalzala",
+   "name_ar": "سُورَةُ الزَّلۡزَلَةِ",
+   "ayahs": 8,
+   "minutes": 0.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "f334d9a78fc62ee4"
+  },
+  {
+   "surah": 100,
+   "name_en": "Al-Aadiyaat",
+   "name_ar": "سُورَةُ العَادِيَاتِ",
+   "ayahs": 11,
+   "minutes": 1.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "dd1c4ad2ed04c7a1"
+  },
+  {
+   "surah": 101,
+   "name_en": "Al-Qaari'a",
+   "name_ar": "سُورَةُ القَارِعَةِ",
+   "ayahs": 11,
+   "minutes": 0.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "033681f7239e5769"
+  },
+  {
+   "surah": 102,
+   "name_en": "At-Takaathur",
+   "name_ar": "سُورَةُ التَّكَاثُرِ",
+   "ayahs": 8,
+   "minutes": 0.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "f5d5669ca6bbd1b9"
+  },
+  {
+   "surah": 104,
+   "name_en": "Al-Humaza",
+   "name_ar": "سُورَةُ الهُمَزَةِ",
+   "ayahs": 9,
+   "minutes": 0.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "043f4810aea4b618"
+  },
+  {
+   "surah": 105,
+   "name_en": "Al-Fil",
+   "name_ar": "سُورَةُ الفِيلِ",
+   "ayahs": 5,
+   "minutes": 0.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "fd6a822af4df47c5"
+  },
+  {
+   "surah": 106,
+   "name_en": "Quraish",
+   "name_ar": "سُورَةُ قُرَيۡشٍ",
+   "ayahs": 4,
+   "minutes": 0.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "fb14d23742d506c0"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 06:43:09",
+ "prepared_at": "2026-11-30 06:43:09"
+}

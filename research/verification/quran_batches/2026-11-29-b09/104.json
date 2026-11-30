@@ -1,0 +1,327 @@
+{
+ "surah": 104,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Humaza",
+ "name_ar": "سُورَةُ الهُمَزَةِ",
+ "meaning_en": "The Traducer",
+ "ayah_count": 9,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/104.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/104.mp3",
+ "audio_duration": 47.673469,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ",
+   "english": "Woe to every scorner and mocker",
+   "words": [
+    "وَيْلٌۭ",
+    "لِّكُلِّ",
+    "هُمَزَةٍۢ",
+    "لُّمَزَةٍ"
+   ],
+   "from": 0.0,
+   "to": 4.6,
+   "segments": [
+    [
+     1,
+     0,
+     690
+    ],
+    [
+     2,
+     690,
+     1860
+    ],
+    [
+     3,
+     1860,
+     2810
+    ],
+    [
+     4,
+     2810,
+     4535
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ",
+   "english": "Who collects wealth and [continuously] counts it.",
+   "words": [
+    "ٱلَّذِى",
+    "جَمَعَ",
+    "مَالًۭا",
+    "وَعَدَّدَهُۥ"
+   ],
+   "from": 4.6,
+   "to": 9.98,
+   "segments": [
+    [
+     1,
+     4535,
+     5655
+    ],
+    [
+     2,
+     5655,
+     6365
+    ],
+    [
+     3,
+     6365,
+     7485
+    ],
+    [
+     4,
+     7485,
+     9840
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+   "english": "He thinks that his wealth will make him immortal.",
+   "words": [
+    "يَحْسَبُ",
+    "أَنَّ",
+    "مَالَهُۥٓ",
+    "أَخْلَدَهُۥ"
+   ],
+   "from": 9.98,
+   "to": 16.64,
+   "segments": [
+    [
+     1,
+     9905,
+     10815
+    ],
+    [
+     2,
+     10815,
+     12315
+    ],
+    [
+     3,
+     12315,
+     14795
+    ],
+    [
+     4,
+     14795,
+     16480
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+   "english": "No! He will surely be thrown into the Crusher.",
+   "words": [
+    "كَلَّا ۖ",
+    "لَيُنۢبَذَنَّ",
+    "فِى",
+    "ٱلْحُطَمَةِ"
+   ],
+   "from": 16.64,
+   "to": 23.38,
+   "segments": [
+    [
+     1,
+     16555,
+     17525
+    ],
+    [
+     2,
+     17525,
+     21355
+    ],
+    [
+     3,
+     21355,
+     21645
+    ],
+    [
+     4,
+     21645,
+     23220
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+   "english": "And what can make you know what is the Crusher?",
+   "words": [
+    "وَمَآ",
+    "أَدْرَىٰكَ",
+    "مَا",
+    "ٱلْحُطَمَةُ"
+   ],
+   "from": 23.38,
+   "to": 28.4,
+   "segments": [
+    [
+     1,
+     23305,
+     25295
+    ],
+    [
+     2,
+     25295,
+     26425
+    ],
+    [
+     3,
+     26425,
+     26615
+    ],
+    [
+     4,
+     26615,
+     28250
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+   "english": "It is the fire of Allah, [eternally] fueled,",
+   "words": [
+    "نَارُ",
+    "ٱللَّهِ",
+    "ٱلْمُوقَدَةُ"
+   ],
+   "from": 28.4,
+   "to": 31.9,
+   "segments": [
+    [
+     1,
+     28325,
+     29025
+    ],
+    [
+     2,
+     29025,
+     29965
+    ],
+    [
+     3,
+     29965,
+     31750
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+   "english": "Which mounts directed at the hearts.",
+   "words": [
+    "ٱلَّتِى",
+    "تَطَّلِعُ",
+    "عَلَى",
+    "ٱلْأَفْـِٔدَةِ"
+   ],
+   "from": 31.9,
+   "to": 36.34,
+   "segments": [
+    [
+     1,
+     31825,
+     32925
+    ],
+    [
+     2,
+     32925,
+     34035
+    ],
+    [
+     3,
+     34035,
+     34375
+    ],
+    [
+     4,
+     34375,
+     36140
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "arabic": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ",
+   "english": "Indeed, Hellfire will be closed down upon them",
+   "words": [
+    "إِنَّهَا",
+    "عَلَيْهِم",
+    "مُّؤْصَدَةٌۭ"
+   ],
+   "from": 36.34,
+   "to": 42.01,
+   "segments": [
+    [
+     1,
+     36215,
+     38065
+    ],
+    [
+     2,
+     38065,
+     39505
+    ],
+    [
+     3,
+     39505,
+     41800
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "arabic": "فِى عَمَدٍۢ مُّمَدَّدَةٍۭ",
+   "english": "In extended columns.",
+   "words": [
+    "فِى",
+    "عَمَدٍۢ",
+    "مُّمَدَّدَةٍۭ"
+   ],
+   "from": 42.01,
+   "to": 47.68,
+   "segments": [
+    [
+     1,
+     41925,
+     42375
+    ],
+    [
+     2,
+     42375,
+     43025
+    ],
+    [
+     3,
+     43025,
+     46790
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [
+  {
+   "ayah": 8,
+   "similarity": 0.938,
+   "displayed": "Indeed, Hellfire will be closed down upon them",
+   "other_edition": "Indeed, it [i.e., Hellfire] will be closed down upon them"
+  }
+ ],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/104/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=104",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=104",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/104.mp3"
+ ]
+}
