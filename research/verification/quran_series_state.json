@@ -56,6 +56,7 @@
   56,
   57,
   58,
+  59,
   67,
   76,
   78,
@@ -632,6 +633,12 @@
      "surah": 58,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/058_al-mujaadila_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 59,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/059_al-hashr_shorts.mp4",
      "failed": []
     }
    ]
