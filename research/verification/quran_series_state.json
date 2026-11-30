@@ -54,6 +54,7 @@
   54,
   55,
   56,
+  57,
   67,
   76,
   78,
@@ -547,7 +548,7 @@
     54,
     57
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 46,
@@ -602,8 +603,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b05/054_al-qamar_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 57,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b05/057_al-hadid_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b06": {
+   "surahs": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    68
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {

@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b06",
+ "surahs": [
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  68
+ ],
+ "items": [
+  {
+   "surah": 58,
+   "name_en": "Al-Mujaadila",
+   "name_ar": "سُورَةُ المُجَادلَةِ",
+   "ayahs": 22,
+   "minutes": 10.1,
+   "passed": true,
+   "errors": [],
+   "warnings": 3,
+   "hash": "cc052032e6f68dc1"
+  },
+  {
+   "surah": 59,
+   "name_en": "Al-Hashr",
+   "name_ar": "سُورَةُ الحَشۡرِ",
+   "ayahs": 24,
+   "minutes": 10.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "63acf13afdc68fa4"
+  },
+  {
+   "surah": 60,
+   "name_en": "Al-Mumtahana",
+   "name_ar": "سُورَةُ المُمۡتَحنَةِ",
+   "ayahs": 13,
+   "minutes": 7.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "4fc5b11fd48b64b2"
+  },
+  {
+   "surah": 61,
+   "name_en": "As-Saff",
+   "name_ar": "سُورَةُ الصَّفِّ",
+   "ayahs": 14,
+   "minutes": 4.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "70fe7223b78f8e3b"
+  },
+  {
+   "surah": 62,
+   "name_en": "Al-Jumu'a",
+   "name_ar": "سُورَةُ الجُمُعَةِ",
+   "ayahs": 11,
+   "minutes": 3.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "a85ab7168ab3f7ab"
+  },
+  {
+   "surah": 63,
+   "name_en": "Al-Munaafiqoon",
+   "name_ar": "سُورَةُ المُنَافِقُونَ",
+   "ayahs": 11,
+   "minutes": 4.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "289dc214c151e43e"
+  },
+  {
+   "surah": 64,
+   "name_en": "At-Taghaabun",
+   "name_ar": "سُورَةُ التَّغَابُنِ",
+   "ayahs": 18,
+   "minutes": 5.3,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "14ef23f4580e3b5e"
+  },
+  {
+   "surah": 65,
+   "name_en": "At-Talaaq",
+   "name_ar": "سُورَةُ الطَّلَاقِ",
+   "ayahs": 12,
+   "minutes": 5.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "fcbc5305b238a2fe"
+  },
+  {
+   "surah": 66,
+   "name_en": "At-Tahrim",
+   "name_ar": "سُورَةُ التَّحۡرِيمِ",
+   "ayahs": 12,
+   "minutes": 5.9,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "0d1d512e5b69a4fc"
+  },
+  {
+   "surah": 68,
+   "name_en": "Al-Qalam",
+   "name_ar": "سُورَةُ القَلَمِ",
+   "ayahs": 52,
+   "minutes": 7.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "e9e8f59015148b7d"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 04:38:55",
+ "prepared_at": "2026-11-30 04:38:55"
+}
