@@ -82,6 +82,7 @@
   82,
   83,
   84,
+  85,
   87,
   88,
   93,
@@ -827,6 +828,12 @@
      "surah": 84,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/084_al-inshiqaaq_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 85,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/085_al-burooj_shorts.mp4",
      "failed": []
     }
    ]
