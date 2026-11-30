@@ -67,6 +67,7 @@
   67,
   68,
   69,
+  70,
   76,
   78,
   87,
@@ -719,6 +720,12 @@
      "surah": 69,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/069_al-haaqqa_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 70,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/070_al-ma-aarij_shorts.mp4",
      "failed": []
     }
    ]
