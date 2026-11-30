@@ -1,0 +1,35 @@
+{
+ "day": "2026-11-29-b10",
+ "surahs": [
+  107,
+  111
+ ],
+ "items": [
+  {
+   "surah": 107,
+   "name_en": "Al-Maa'un",
+   "name_ar": "سُورَةُ المَاعُونِ",
+   "ayahs": 7,
+   "minutes": 0.8,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "20396f8044083527"
+  },
+  {
+   "surah": 111,
+   "name_en": "Al-Masad",
+   "name_ar": "سُورَةُ المَسَدِ",
+   "ayahs": 5,
+   "minutes": 0.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "deb3321351f40f24"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 06:52:53",
+ "prepared_at": "2026-11-30 06:52:53"
+}

@@ -1,0 +1,250 @@
+{
+ "surah": 107,
+ "basmala_en": "In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+ "name_en": "Al-Maa'un",
+ "name_ar": "سُورَةُ المَاعُونِ",
+ "meaning_en": "Almsgiving",
+ "ayah_count": 7,
+ "revelation": "Meccan",
+ "audio": "audio/recitation/qdc_afasy/107.mp3",
+ "audio_url": "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/107.mp3",
+ "audio_duration": 48.169796,
+ "ayahs": [
+  {
+   "n": 1,
+   "arabic": "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
+   "english": "Have you seen the one who denies the Recompense?",
+   "words": [
+    "أَرَءَيْتَ",
+    "ٱلَّذِى",
+    "يُكَذِّبُ",
+    "بِٱلدِّينِ"
+   ],
+   "from": 0.0,
+   "to": 6.27,
+   "segments": [
+    [
+     1,
+     0,
+     1010
+    ],
+    [
+     2,
+     1010,
+     1670
+    ],
+    [
+     3,
+     1670,
+     2990
+    ],
+    [
+     4,
+     2990,
+     6185
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "arabic": "فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ",
+   "english": "For that is the one who drives away the orphan",
+   "words": [
+    "فَذَٰلِكَ",
+    "ٱلَّذِى",
+    "يَدُعُّ",
+    "ٱلْيَتِيمَ"
+   ],
+   "from": 6.27,
+   "to": 12.8,
+   "segments": [
+    [
+     1,
+     6185,
+     7335
+    ],
+    [
+     2,
+     7335,
+     8185
+    ],
+    [
+     3,
+     8185,
+     8955
+    ],
+    [
+     4,
+     8955,
+     12620
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "arabic": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ",
+   "english": "And does not encourage the feeding of the poor.",
+   "words": [
+    "وَلَا",
+    "يَحُضُّ",
+    "عَلَىٰ",
+    "طَعَامِ",
+    "ٱلْمِسْكِينِ"
+   ],
+   "from": 12.8,
+   "to": 20.01,
+   "segments": [
+    [
+     1,
+     12705,
+     13465
+    ],
+    [
+     2,
+     13465,
+     14435
+    ],
+    [
+     3,
+     14435,
+     14945
+    ],
+    [
+     4,
+     14945,
+     15855
+    ],
+    [
+     5,
+     15855,
+     19850
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "arabic": "فَوَيْلٌۭ لِّلْمُصَلِّينَ",
+   "english": "So woe to those who pray",
+   "words": [
+    "فَوَيْلٌۭ",
+    "لِّلْمُصَلِّينَ"
+   ],
+   "from": 20.01,
+   "to": 25.73,
+   "segments": [
+    [
+     1,
+     19945,
+     20875
+    ],
+    [
+     2,
+     20875,
+     25310
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "arabic": "ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ",
+   "english": "[But] who are heedless of their prayer -",
+   "words": [
+    "ٱلَّذِينَ",
+    "هُمْ",
+    "عَن",
+    "صَلَاتِهِمْ",
+    "سَاهُونَ"
+   ],
+   "from": 25.73,
+   "to": 33.28,
+   "segments": [
+    [
+     1,
+     25375,
+     26665
+    ],
+    [
+     2,
+     26665,
+     27055
+    ],
+    [
+     3,
+     27055,
+     27805
+    ],
+    [
+     4,
+     27805,
+     29465
+    ],
+    [
+     5,
+     29465,
+     32850
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "arabic": "ٱلَّذِينَ هُمْ يُرَآءُونَ",
+   "english": "Those who make show [of their deeds]",
+   "words": [
+    "ٱلَّذِينَ",
+    "هُمْ",
+    "يُرَآءُونَ"
+   ],
+   "from": 33.28,
+   "to": 40.91,
+   "segments": [
+    [
+     1,
+     33205,
+     34435
+    ],
+    [
+     2,
+     34435,
+     34895
+    ],
+    [
+     3,
+     34895,
+     40660
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "arabic": "وَيَمْنَعُونَ ٱلْمَاعُونَ",
+   "english": "And withhold [simple] assistance.",
+   "words": [
+    "وَيَمْنَعُونَ",
+    "ٱلْمَاعُونَ"
+   ],
+   "from": 40.91,
+   "to": 48.17,
+   "segments": [
+    [
+     1,
+     40735,
+     42235
+    ],
+    [
+     2,
+     42235,
+     47260
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "warnings": [],
+ "passed": true,
+ "provenance": [
+  "https://api.alquran.cloud/v1/surah/107/editions/quran-uthmani,en.sahih",
+  "https://api.quran.com/api/v4/quran/verses/uthmani?chapter_number=107",
+  "https://api.quran.com/api/v4/quran/translations/20?chapter_number=107",
+  "https://download.quranicaudio.com/qdc/mishari_al_afasy/murattal/107.mp3"
+ ]
+}

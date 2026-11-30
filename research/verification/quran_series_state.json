@@ -93,8 +93,17 @@
   93,
   94,
   95,
+  96,
   97,
+  98,
+  99,
+  100,
+  101,
+  102,
   103,
+  104,
+  105,
+  106,
   108,
   109,
   110,
@@ -887,15 +896,76 @@
     105,
     106
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 95,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b09/095_at-tin_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 96,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/096_al-alaq_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 98,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/098_al-bayyina_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 99,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/099_az-zalzala_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 100,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/100_al-aadiyaat_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 101,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/101_al-qaari-a_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 102,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/102_at-takaathur_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 104,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/104_al-humaza_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 105,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/105_al-fil_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 106,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b09/106_quraish_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b10": {
+   "surahs": [
+    107,
+    111
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {
