@@ -76,6 +76,7 @@
   76,
   77,
   78,
+  79,
   87,
   88,
   93,
@@ -768,6 +769,12 @@
      "surah": 77,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/077_al-mursalaat_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 79,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/079_an-naazi-aat_shorts.mp4",
      "failed": []
     }
    ]
