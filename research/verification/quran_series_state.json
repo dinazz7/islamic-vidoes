@@ -44,6 +44,7 @@
   44,
   45,
   46,
+  47,
   55,
   56,
   67,
@@ -545,6 +546,12 @@
      "surah": 46,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b05/046_al-ahqaf_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 47,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b05/047_muhammad_shorts.mp4",
      "failed": []
     }
    ]
