@@ -86,6 +86,7 @@
   86,
   87,
   88,
+  89,
   93,
   94,
   97,
@@ -841,6 +842,12 @@
      "surah": 86,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b08/086_at-taariq_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 89,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b08/089_al-fajr_shorts.mp4",
      "failed": []
     }
    ]
