@@ -266,15 +266,18 @@ def title_card(fmt: str, title_ar: str, title_en: str, kicker: str = "") -> Card
         fen, en_lines, _ = _fit(probe, title_en.upper(), "english", int(52 * k), int(34 * k), max_w, 3, False)
         h = _block_height(d, ar_lines, far, True, 1.25) + int(60 * k) + _block_height(d, en_lines, fen, False, 1.3)
         if kicker:
-            h += int(56 * k)
+            # long surah meanings make this line wider than the safe area; shrink, then wrap to 2 lines
+            fk, k_lines, _ = _fit(probe, kicker.upper(), "english_sans", int(26 * k), int(22 * k), max_w, 1, False)
+            k_lh = int(sum(fk.getmetrics()) * 1.3)
+            h += int(56 * k) + k_lh * (len(k_lines) - 1)
         portrait = H > W
         y = (sy0 + int((sy1 - sy0) * (0.66 if portrait else 0.58))) - h // 2
         top, boxes = y, []
         if kicker:
-            fk = font("english_sans", int(26 * k))
-            d.text((cx, y), kicker.upper(), font=fk, fill=_rgb(pal["gold"]), anchor="ma")
-            boxes.append(d.textbbox((cx, y), kicker.upper(), font=fk, anchor="ma"))
-            y += int(56 * k)
+            for i, line in enumerate(k_lines):
+                d.text((cx, y), line, font=fk, fill=_rgb(pal["gold"]), anchor="ma")
+                boxes.append(d.textbbox((cx, y), line, font=fk, anchor="ma"))
+                y += k_lh if i < len(k_lines) - 1 else int(56 * k)
         y, b = _draw_lines(d, ar_lines, far, cx, y, _rgb(pal["soft_white"]), True, 1.25, shadow)
         boxes += b
         _ornament(d, cx, y + int(26 * k), int(max_w * 0.22), _rgb(pal["gold"]))
