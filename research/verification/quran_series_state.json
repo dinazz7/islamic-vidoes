@@ -74,6 +74,7 @@
   74,
   75,
   76,
+  77,
   78,
   87,
   88,
@@ -761,6 +762,12 @@
      "surah": 75,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b07/075_al-qiyaama_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 77,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b07/077_al-mursalaat_shorts.mp4",
      "failed": []
     }
    ]
