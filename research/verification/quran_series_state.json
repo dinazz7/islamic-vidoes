@@ -37,6 +37,7 @@
   37,
   38,
   39,
+  40,
   55,
   56,
   67,
@@ -479,6 +480,12 @@
      "surah": 39,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/039_az-zumar_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 40,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/040_ghafir_shorts.mp4",
      "failed": []
     }
    ]
