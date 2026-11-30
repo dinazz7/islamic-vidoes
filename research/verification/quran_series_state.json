@@ -34,6 +34,7 @@
   34,
   35,
   36,
+  37,
   38,
   55,
   56,
@@ -465,6 +466,12 @@
      "surah": 38,
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b04/038_saad_shorts.mp4",
+     "failed": []
+    },
+    {
+     "surah": 37,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b04/037_as-saaffaat_shorts.mp4",
      "failed": []
     }
    ]
