@@ -65,6 +65,7 @@
   65,
   66,
   67,
+  68,
   76,
   78,
   87,
@@ -634,7 +635,7 @@
     66,
     68
    ],
-   "status": "approved",
+   "status": "produced",
    "results": [
     {
      "surah": 58,
@@ -689,8 +690,29 @@
      "passed": true,
      "file": "exports/shorts/quran/2026-11-29-b06/066_at-tahrim_shorts.mp4",
      "failed": []
+    },
+    {
+     "surah": 68,
+     "passed": true,
+     "file": "exports/shorts/quran/2026-11-29-b06/068_al-qalam_shorts.mp4",
+     "failed": []
     }
    ]
+  },
+  "2026-11-29-b07": {
+   "surahs": [
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    77,
+    79,
+    80
+   ],
+   "status": "approved"
   }
  },
  "needs_review": {

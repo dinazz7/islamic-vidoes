@@ -1,0 +1,131 @@
+{
+ "day": "2026-11-29-b07",
+ "surahs": [
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  77,
+  79,
+  80
+ ],
+ "items": [
+  {
+   "surah": 69,
+   "name_en": "Al-Haaqqa",
+   "name_ar": "سُورَةُ الحَاقَّةِ",
+   "ayahs": 52,
+   "minutes": 6.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 7,
+   "hash": "d9d3319edd096cde"
+  },
+  {
+   "surah": 70,
+   "name_en": "Al-Ma'aarij",
+   "name_ar": "سُورَةُ المَعَارِجِ",
+   "ayahs": 44,
+   "minutes": 5.2,
+   "passed": true,
+   "errors": [],
+   "warnings": 1,
+   "hash": "088bb485b233a2a8"
+  },
+  {
+   "surah": 71,
+   "name_en": "Nooh",
+   "name_ar": "سُورَةُ نُوحٍ",
+   "ayahs": 28,
+   "minutes": 4.6,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "97ace6c86767f606"
+  },
+  {
+   "surah": 72,
+   "name_en": "Al-Jinn",
+   "name_ar": "سُورَةُ الجِنِّ",
+   "ayahs": 28,
+   "minutes": 5.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "008f6c517f51494b"
+  },
+  {
+   "surah": 73,
+   "name_en": "Al-Muzzammil",
+   "name_ar": "سُورَةُ المُزَّمِّلِ",
+   "ayahs": 20,
+   "minutes": 4.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 0,
+   "hash": "bfacd1bf934722df"
+  },
+  {
+   "surah": 74,
+   "name_en": "Al-Muddaththir",
+   "name_ar": "سُورَةُ المُدَّثِّرِ",
+   "ayahs": 56,
+   "minutes": 5.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "29de867f1050889a"
+  },
+  {
+   "surah": 75,
+   "name_en": "Al-Qiyaama",
+   "name_ar": "سُورَةُ القِيَامَةِ",
+   "ayahs": 40,
+   "minutes": 3.5,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "7638658c9c1b2980"
+  },
+  {
+   "surah": 77,
+   "name_en": "Al-Mursalaat",
+   "name_ar": "سُورَةُ المُرۡسَلَاتِ",
+   "ayahs": 50,
+   "minutes": 4.7,
+   "passed": true,
+   "errors": [],
+   "warnings": 2,
+   "hash": "a022e1cd1b0ec8aa"
+  },
+  {
+   "surah": 79,
+   "name_en": "An-Naazi'aat",
+   "name_ar": "سُورَةُ النَّازِعَاتِ",
+   "ayahs": 46,
+   "minutes": 4.0,
+   "passed": true,
+   "errors": [],
+   "warnings": 4,
+   "hash": "cc6772c66d1da75a"
+  },
+  {
+   "surah": 80,
+   "name_en": "Abasa",
+   "name_ar": "سُورَةُ عَبَسَ",
+   "ayahs": 42,
+   "minutes": 3.4,
+   "passed": true,
+   "errors": [],
+   "warnings": 6,
+   "hash": "b28d1ccbabca2f2d"
+  }
+ ],
+ "approved": true,
+ "approved_by": "dinaz (approved all remaining batches in advance, in chat 2026-11-29)",
+ "approved_at": "2026-11-30 05:41:39",
+ "prepared_at": "2026-11-30 05:41:39"
+}
